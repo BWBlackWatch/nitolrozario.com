@@ -1,13 +1,27 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { getProjects } from "@/lib/getProjects";
-import { pad2, site } from "@/lib/site";
+import { isWorkInProgress, pad2, site } from "@/lib/site";
 import Intro from "@/components/Intro";
 import TopBar from "@/components/TopBar";
 import CopyEmail from "@/components/CopyEmail";
 import Footer from "@/components/Footer";
 
 export default function HomePage() {
+  if (isWorkInProgress) {
+    return (
+      <>
+        <Intro />
+        <main className="flex min-h-svh items-center justify-center px-4">
+          <h1 className="label flex items-center gap-3 text-[color:var(--muted-dark)]">
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[color:var(--red)]" />
+            Work in progress
+          </h1>
+        </main>
+      </>
+    );
+  }
+
   const projects = getProjects();
   const total = pad2(projects.length);
   const lead = projects[0];

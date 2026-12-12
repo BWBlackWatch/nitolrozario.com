@@ -18,3 +18,6 @@ export function youTubeId(url?: string): string | null {
 }
 
 export const pad2 = (n: number) => String(n).padStart(2, "0");
+
+// True on the live site while the portfolio is still being finished (see next.config.ts).
+export const isWorkInProgress = process.env.NVR_WIP === "1";
