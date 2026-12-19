@@ -165,7 +165,7 @@ export const projectsData = {
       "subtitle": "Comedic TVC, fully CG desert set and virtual production",
       "type": "CGI / TVC",
       "year": 2025,
-      "role": "Environment Design, 3D Modeling, Lighting & Rendering, Rotoscoping Lead",
+      "role": "Set Extension, CG Environment, Rotoscoping, Camera Tracking",
       "client": "Akij Bakers Limited",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",

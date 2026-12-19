@@ -8,7 +8,8 @@ import Film from "@/components/Film";
 import Footer from "@/components/Footer";
 import SiteHeader from "@/components/SiteHeader";
 
-export const dynamicParams = false;
+// Unknown ids still 404 via notFound(); known ones render on demand if the
+// prerendered copy is not in the Worker cache.
 
 export function generateStaticParams() {
   return getProjects().map((p) => ({ id: p.id }));
