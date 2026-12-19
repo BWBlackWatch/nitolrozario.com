@@ -45,13 +45,13 @@ export default function HomePage() {
       <Intro />
       <SiteHeader />
 
-      <main>
+      <main id="main">
         {/* Hero: a cut-down reel of the work */}
         <section className="relative h-[calc(100svh-64px)] min-h-[520px] w-full overflow-hidden bg-black">
-          <LoopMedia loop="/media/reel-loop.mp4" poster="/media/reel-poster.jpg" eager />
+          <LoopMedia loop="/media/reel-loop.mp4" poster="/media/reel-poster.jpg" eager controls />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"
+            className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/0"
           />
           <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1440px] px-5 pb-10 md:px-10 md:pb-14">
             <h1 className="display m-0 text-[clamp(56px,11vw,168px)]">

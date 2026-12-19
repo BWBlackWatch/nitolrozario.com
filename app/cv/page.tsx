@@ -108,7 +108,7 @@ export default function CvPage() {
   return (
     <>
       <SiteHeader />
-      <main className="mx-auto max-w-[1100px] px-5 pb-24 pt-12 md:px-10 md:pt-16">
+      <main id="main" className="mx-auto max-w-[1100px] px-5 pb-24 pt-12 md:px-10 md:pt-16">
         <header className="pb-10">
           <h1 className="display m-0 text-[clamp(44px,6vw,76px)]">
             Nitol Vincent Rozario

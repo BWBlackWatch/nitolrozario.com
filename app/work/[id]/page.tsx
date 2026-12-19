@@ -50,7 +50,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
       <SiteHeader />
       <div className="mx-auto max-w-[1200px] px-5 md:px-8">
 
-        <main>
+        <main id="main">
           <section className="pb-12 pt-12 md:pt-16">
             <Link href="/#work" className="text-[13px] text-[color:var(--muted-dark)]">
               All work
@@ -65,7 +65,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
             </div>
           </section>
 
-          <dl className="m-0 mb-12 grid grid-cols-2 gap-6 border-t border-[color:var(--line-dark)] pt-4 md:grid-cols-4">
+          <dl className="m-0 mb-12 grid grid-cols-1 gap-5 border-t sm:grid-cols-2 border-[color:var(--line-dark)] pt-4 md:grid-cols-4">
             {facts.map(([k, v]) => (
               <div key={k}>
                 <dt className="text-[13px] text-[color:var(--muted-dark)]">{k}</dt>

@@ -165,6 +165,105 @@ projects:
   slides:
   - title: Brief
     description: 'An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio.'
+- id: center-animation-game-dev
+  title: Center for Animation, Game Dev & eSport
+  subtitle: Architectural Conceptual Animation
+  type: Architecture / Animation
+  year: 2023
+  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
+  client: Academic / Competition
+  location: Bangladesh
+  status: Completed
+  link: https://youtu.be/45pP7vBZ1aI
+  tags:
+  - Architecture
+  - BIM
+  - Animation
+  - Cultural
+  - Conceptual
+  cover_color: '#1A3A5C'
+  featured_image: /media/center-animation-game-dev/film-poster.jpg
+  slides:
+  - image: https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg
+    title: Creative Hub
+    subtitle: Digital Industries
+    description: An architectural concept for a dedicated center serving the digital creative industries — designed as a hub for animation studios, game developers, and eSport facilities.
+  - image: https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg
+    title: Architectural Identity
+    subtitle: Spatial Arrangements
+    description: 'Designed and animated a comprehensive architectural proposal for a Center dedicated to the digital creative economy. The design language reflects the digital nature of its occupants: dynamic, layered, and expressive.'
+  - image: https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg
+    title: Cinematic Film
+    subtitle: Human Experience
+    description: As both Project Architect and Animation Director, I built the full BIM model and then translated it into a cinematic architectural film using Blender, Lumion, and After Effects. The animation follows the human experience through the building.
+  film: /media/center-animation-game-dev/film.mp4
+  loop: /media/center-animation-game-dev/loop.mp4
+  stills:
+  - /media/center-animation-game-dev/still-1.jpg
+  - /media/center-animation-game-dev/still-2.jpg
+  - /media/center-animation-game-dev/still-3.jpg
+  - /media/center-animation-game-dev/still-4.jpg
+- id: crimson-strata
+  title: Crimson Strata
+  subtitle: Mixed-Use Urban Habitat — Architectural Concept
+  type: Architecture / Animation
+  year: 2024
+  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
+  client: Academic / Personal
+  location: Bangladesh
+  status: Completed
+  link: https://youtu.be/9aYZlVenmEo
+  tags:
+  - Architecture
+  - BIM
+  - Animation
+  - Urban Design
+  - Conceptual
+  cover_color: '#8B2020'
+  featured_image: /media/crimson-strata/film-poster.jpg
+  slides:
+  - image: https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg
+    title: Urban Habitat
+    subtitle: Stratified Living
+    description: A conceptual mixed-use urban habitat exploring stratified living — layering residential, commercial, and green space across a vertical urban form.
+  - image: https://img.youtube.com/vi/9aYZlVenmEo/maxresdefault.jpg
+    title: Vertical Urbanism
+    subtitle: Architectural Design
+    description: Crimson Strata is an architectural conceptual project exploring the theme of vertical urbanism and layered living typologies. As Project Architect and Animation Lead, I was responsible for the complete design workflow.
+  - image: https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg
+    title: BIM & Visualization
+    subtitle: Cinematic Walkthrough
+    description: BIM modeling in Revit established the technical documentation while Blender handled the cinematic animation, capturing the building's spatial qualities through carefully choreographed camera sequences.
+  film: /media/crimson-strata/film.mp4
+  loop: /media/crimson-strata/loop.mp4
+  stills:
+  - /media/crimson-strata/still-1.jpg
+  - /media/crimson-strata/still-2.jpg
+  - /media/crimson-strata/still-3.jpg
+- id: riverside-concept
+  title: Riverside Concept
+  subtitle: Architectural Concept Animation
+  type: Architecture / Animation
+  year: 2026
+  role: Concept Animation, 3D Modeling, Diagram Animation, Compositing
+  client: Academic / Personal
+  location: Bangladesh
+  status: Completed
+  tags:
+  - Architecture
+  - Animation
+  - Diagram
+  cover_color: '#DADAD5'
+  film: /media/riverside-concept/film.mp4
+  featured_image: /media/riverside-concept/film-poster.jpg
+  loop: /media/riverside-concept/loop.mp4
+  stills:
+  - /media/riverside-concept/still-1.jpg
+  - /media/riverside-concept/still-2.jpg
+  - /media/riverside-concept/still-3.jpg
+  slides:
+  - title: Brief
+    description: 'A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting.'
 - id: bkash-eid-festival
   title: Bkash Eid Festival
   subtitle: CGI Advertisement Campaign
@@ -287,105 +386,6 @@ projects:
     title: Cinematic Lighting
     subtitle: Form Language
     description: The animation work required careful planning of camera choreography, vehicle motion dynamics, and environmental integration. Lighting was designed to showcase the vehicle's form language and premium finish.
-- id: center-animation-game-dev
-  title: Center for Animation, Game Dev & eSport
-  subtitle: Architectural Conceptual Animation
-  type: Architecture / Animation
-  year: 2023
-  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
-  client: Academic / Competition
-  location: Bangladesh
-  status: Completed
-  link: https://youtu.be/45pP7vBZ1aI
-  tags:
-  - Architecture
-  - BIM
-  - Animation
-  - Cultural
-  - Conceptual
-  cover_color: '#1A3A5C'
-  featured_image: /media/center-animation-game-dev/film-poster.jpg
-  slides:
-  - image: https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg
-    title: Creative Hub
-    subtitle: Digital Industries
-    description: An architectural concept for a dedicated center serving the digital creative industries — designed as a hub for animation studios, game developers, and eSport facilities.
-  - image: https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg
-    title: Architectural Identity
-    subtitle: Spatial Arrangements
-    description: 'Designed and animated a comprehensive architectural proposal for a Center dedicated to the digital creative economy. The design language reflects the digital nature of its occupants: dynamic, layered, and expressive.'
-  - image: https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg
-    title: Cinematic Film
-    subtitle: Human Experience
-    description: As both Project Architect and Animation Director, I built the full BIM model and then translated it into a cinematic architectural film using Blender, Lumion, and After Effects. The animation follows the human experience through the building.
-  film: /media/center-animation-game-dev/film.mp4
-  loop: /media/center-animation-game-dev/loop.mp4
-  stills:
-  - /media/center-animation-game-dev/still-1.jpg
-  - /media/center-animation-game-dev/still-2.jpg
-  - /media/center-animation-game-dev/still-3.jpg
-  - /media/center-animation-game-dev/still-4.jpg
-- id: crimson-strata
-  title: Crimson Strata
-  subtitle: Mixed-Use Urban Habitat — Architectural Concept
-  type: Architecture / Animation
-  year: 2024
-  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
-  client: Academic / Personal
-  location: Bangladesh
-  status: Completed
-  link: https://youtu.be/9aYZlVenmEo
-  tags:
-  - Architecture
-  - BIM
-  - Animation
-  - Urban Design
-  - Conceptual
-  cover_color: '#8B2020'
-  featured_image: /media/crimson-strata/film-poster.jpg
-  slides:
-  - image: https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg
-    title: Urban Habitat
-    subtitle: Stratified Living
-    description: A conceptual mixed-use urban habitat exploring stratified living — layering residential, commercial, and green space across a vertical urban form.
-  - image: https://img.youtube.com/vi/9aYZlVenmEo/maxresdefault.jpg
-    title: Vertical Urbanism
-    subtitle: Architectural Design
-    description: Crimson Strata is an architectural conceptual project exploring the theme of vertical urbanism and layered living typologies. As Project Architect and Animation Lead, I was responsible for the complete design workflow.
-  - image: https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg
-    title: BIM & Visualization
-    subtitle: Cinematic Walkthrough
-    description: BIM modeling in Revit established the technical documentation while Blender handled the cinematic animation, capturing the building's spatial qualities through carefully choreographed camera sequences.
-  film: /media/crimson-strata/film.mp4
-  loop: /media/crimson-strata/loop.mp4
-  stills:
-  - /media/crimson-strata/still-1.jpg
-  - /media/crimson-strata/still-2.jpg
-  - /media/crimson-strata/still-3.jpg
-- id: riverside-concept
-  title: Riverside Concept
-  subtitle: Architectural Concept Animation
-  type: Architecture / Animation
-  year: 2026
-  role: Concept Animation, 3D Modeling, Diagram Animation, Compositing
-  client: Academic / Personal
-  location: Bangladesh
-  status: Completed
-  tags:
-  - Architecture
-  - Animation
-  - Diagram
-  cover_color: '#DADAD5'
-  film: /media/riverside-concept/film.mp4
-  featured_image: /media/riverside-concept/film-poster.jpg
-  loop: /media/riverside-concept/loop.mp4
-  stills:
-  - /media/riverside-concept/still-1.jpg
-  - /media/riverside-concept/still-2.jpg
-  - /media/riverside-concept/still-3.jpg
-  slides:
-  - title: Brief
-    description: 'A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting.'
 - id: saladology-debut
   title: Saladology Debut Event
   subtitle: CG Visualization & Advertisement
