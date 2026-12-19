@@ -9,6 +9,8 @@ export interface ProjectSlide {
   figures?: { src: string; alt: string }[];
   /** Show this step right after the Brief instead of in Process */
   featured?: boolean;
+  /** Featured figures stack full width instead of a 2-column grid */
+  stack?: boolean;
 }
 
 export interface Project {

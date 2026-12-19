@@ -126,13 +126,18 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                   </p>
                 )}
               </div>
-              <div className="mt-10 flex flex-col gap-4">
+              <div className={`mt-10 grid gap-4 ${s.stack ? "" : "md:grid-cols-2"}`}>
                 {s.figures?.map((f) => (
                   <img
                     key={f.src}
                     src={f.src}
                     alt={f.alt}
-                    className="block w-full rounded-[2px] bg-white"
+                    loading="lazy"
+                    className={
+                      s.stack
+                        ? "block w-full rounded-[2px] bg-white"
+                        : "block aspect-video w-full rounded-[2px] bg-[#1e1e1e] object-cover"
+                    }
                   />
                 ))}
               </div>
