@@ -1,22 +1,37 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
-// Poster with a play button; swaps to the YouTube player when pressed.
+// Poster with a play button. Plays a self-hosted file (src) in place,
+// or swaps to the YouTube player (videoId) when pressed.
 export default function Film({
+  src,
   videoId,
   poster,
   title,
 }: {
-  videoId: string;
+  src?: string;
+  videoId?: string | null;
   poster?: string;
   title: string;
 }) {
   const [playing, setPlaying] = useState(false);
+  const video = useRef<HTMLVideoElement>(null);
 
   return (
     <div className="relative aspect-video overflow-hidden rounded-[2px] bg-[#1e1e1e]">
-      {playing ? (
+      {playing && src ? (
+        <video
+          ref={video}
+          className="absolute inset-0 h-full w-full bg-black object-contain"
+          src={src}
+          poster={poster}
+          controls
+          autoPlay
+          playsInline
+          title={title}
+        />
+      ) : playing && videoId ? (
         <iframe
           className="absolute inset-0 h-full w-full"
           src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}

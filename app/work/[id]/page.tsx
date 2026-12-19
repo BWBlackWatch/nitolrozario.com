@@ -87,8 +87,8 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
           </dl>
 
           <figure className="m-0 mb-4">
-            {videoId ? (
-              <Film videoId={videoId} poster={p.featured_image} title={p.title} />
+            {p.film || videoId ? (
+              <Film src={p.film} videoId={videoId} poster={p.featured_image} title={p.title} />
             ) : (
               <div className="relative aspect-video overflow-hidden rounded-[2px] bg-[#1e1e1e]">
                 {p.featured_image && (
@@ -101,8 +101,8 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
               </div>
             )}
             <figcaption className="mt-3 flex justify-between text-[13px] text-[color:var(--muted-dark)]">
-              <span>{videoId ? "Final film" : p.subtitle}</span>
-              {p.link && (
+              <span>{p.film || videoId ? "Final film" : p.subtitle}</span>
+              {p.link && !p.film && (
                 <a href={p.link} target="_blank" rel="noopener noreferrer">
                   Watch on YouTube ↗
                 </a>
@@ -121,8 +121,49 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
             </section>
           )}
 
+          {(p.extra_films?.length ?? 0) > 0 && (
+            <section aria-label="More films" className="pt-12">
+              <div className="mb-6 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
+                <span>More films</span>
+                <span>{p.extra_films!.length}</span>
+              </div>
+              <div className="grid gap-8 md:grid-cols-2">
+                {p.extra_films!.map((f) => (
+                  <figure key={f.src} className="m-0">
+                    <Film src={f.src} poster={f.poster} title={`${p.title}: ${f.title}`} />
+                    <figcaption className="mt-3 text-[13px] text-[color:var(--muted-dark)]">
+                      {f.title}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {(p.stills?.length ?? 0) > 0 && (
+            <section aria-label="Stills" className="pt-12">
+              <div className="mb-6 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
+                <span>Stills</span>
+                <span>{p.stills!.length}</span>
+              </div>
+              <div className="grid gap-4 md:grid-cols-2">
+                {p.stills!.map((src, i) => (
+                  <img
+                    key={src}
+                    src={src}
+                    alt={`${p.title}, still ${i + 1}`}
+                    loading="lazy"
+                    className={`w-full rounded-[2px] bg-[#1e1e1e] ${
+                      i === 0 && p.stills!.length % 2 === 1 ? "md:col-span-2" : ""
+                    }`}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
+
           {stills.length > 0 && (
-            <section aria-label="Process" className="pb-24">
+            <section aria-label="Process" className="pb-24 pt-12">
               <div className="mb-8 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
                 <span>Process</span>
                 <span>

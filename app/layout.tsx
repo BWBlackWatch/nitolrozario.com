@@ -15,23 +15,24 @@ const spaceMono = Space_Mono({
 });
 
 const description =
-  "Portfolio of Nitol Vincent Rozario (NVR): architect, 3D generalist and CGI artist based in Dhaka, Bangladesh.";
+  "Portfolio of Nitol Vincent Rozario (NVR): 3D artist for film, ads and products, based near Berlin. CG sets, product animation, explainers and VFX.";
 
 export const metadata: Metadata = {
-  title: "NVR — Nitol Rozario, Architect & 3D Generalist",
+  title: "NVR — Nitol Rozario, 3D Artist",
   description,
   keywords: [
-    "architecture",
-    "3D generalist",
+    "3D artist",
     "CGI",
-    "visualization",
+    "product animation",
+    "VFX",
     "Blender",
-    "Bangladesh",
+    "Unreal Engine",
+    "Berlin",
     "portfolio",
   ],
   authors: [{ name: "Nitol Vincent Rozario" }],
   openGraph: {
-    title: "NVR — Nitol Rozario, Architect & 3D Generalist",
+    title: "NVR — Nitol Rozario, 3D Artist",
     description,
     type: "website",
   },

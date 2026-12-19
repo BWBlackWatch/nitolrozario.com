@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { getProjects } from "@/lib/getProjects";
 import { pad2, site } from "@/lib/site";
@@ -6,6 +5,7 @@ import Intro from "@/components/Intro";
 import TopBar from "@/components/TopBar";
 import CopyEmail from "@/components/CopyEmail";
 import Footer from "@/components/Footer";
+import LoopMedia from "@/components/LoopMedia";
 
 export default function HomePage() {
   const projects = getProjects();
@@ -29,13 +29,7 @@ export default function HomePage() {
             aria-label={`${lead.title}, open project`}
             className="zoom relative block aspect-video max-h-[88vh] w-full overflow-hidden bg-[#2a2826]"
           >
-            {lead.featured_image && (
-              <img
-                src={lead.featured_image}
-                alt=""
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-            )}
+            <LoopMedia loop={lead.loop} poster={lead.featured_image} eager />
             <div
               aria-hidden="true"
               className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"
@@ -48,7 +42,7 @@ export default function HomePage() {
                 <span className="text-[36px] font-bold leading-[0.95] tracking-[-0.04em] md:text-[56px]">
                   Nitol Rozario.
                   <br />
-                  Architect and 3D generalist.
+                  3D artist for film, ads and products.
                 </span>
               </div>
               <svg
@@ -97,14 +91,7 @@ export default function HomePage() {
                   className="zoom relative block aspect-video w-full overflow-hidden md:w-auto md:flex-[1_1_58%]"
                   style={{ background: p.cover_color }}
                 >
-                  {p.featured_image && (
-                    <img
-                      src={p.featured_image}
-                      alt=""
-                      loading="lazy"
-                      className="absolute inset-0 h-full w-full object-cover"
-                    />
-                  )}
+                  <LoopMedia loop={p.loop} poster={p.featured_image} />
                 </Link>
                 <div className="flex w-full flex-col gap-7 md:w-auto md:flex-[1_1_42%]">
                   <div className="flex flex-col gap-2.5">
@@ -184,10 +171,12 @@ export default function HomePage() {
           </h2>
           <div className="flex max-w-[640px] flex-1 flex-col gap-5">
             <p className="m-0 text-[22px] leading-[1.4]">
-              Nitol Vincent Rozario is an architect and 3D generalist in Dhaka.
-              He builds CG sets, product animation and VFX for national ad
-              campaigns, and architectural visualization for clients from
-              Bangladesh to Canada.
+              I&rsquo;m Nitol Vincent Rozario, a 3D artist trained as an
+              architect, now based near Berlin. I build CG sets, product
+              animation, technical explainers and VFX for ad campaigns and
+              brands from Bangladesh to Canada, and I&rsquo;m studying
+              Interactive Media (M.Sc.) at TH Brandenburg. Open to full-time
+              and Werkstudent roles in Berlin, Potsdam or remote.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <CopyEmail email={site.email} />
