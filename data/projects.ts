@@ -160,34 +160,107 @@ export const projectsData = {
       ]
     },
     {
-      "id": "hebby-energy",
-      "title": "Hebby Energy",
-      "subtitle": "Thematic TVC, CG Environment + Live Action",
+      "id": "funtastic-energy-biscuit",
+      "title": "Funtastic Hebby Energy Biscuits",
+      "subtitle": "Comedic TVC, fully CG desert set and virtual production",
       "type": "CGI / TVC",
       "year": 2025,
-      "role": "CG Environment, Set Extension, Compositing",
-      "client": "Hebby Energy",
+      "role": "Environment Design, 3D Modeling, Lighting & Rendering, Rotoscoping Lead",
+      "client": "Akij Bakers Limited",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",
+      "link": "https://youtu.be/w9cVQAr7cxY",
       "tags": [
         "CGI",
         "TVC",
-        "VFX",
+        "Environment Design",
         "Compositing"
       ],
       "cover_color": "#C49A6C",
-      "film": "/media/hebby-energy/film.mp4",
-      "featured_image": "/media/hebby-energy/film-poster.jpg",
-      "loop": "/media/hebby-energy/loop.mp4",
+      "featured_image": "/media/funtastic-energy-biscuit/fc-poster.jpg",
+      "loop": "/media/funtastic-energy-biscuit/loop.mp4",
       "stills": [
-        "/media/hebby-energy/still-1.jpg",
-        "/media/hebby-energy/still-2.jpg",
-        "/media/hebby-energy/still-3.jpg"
+        "/media/funtastic-energy-biscuit/fc-1.jpg",
+        "/media/funtastic-energy-biscuit/fc-2.jpg",
+        "/media/funtastic-energy-biscuit/fc-3.jpg",
+        "/media/funtastic-energy-biscuit/fc-4.jpg",
+        "/media/funtastic-energy-biscuit/fc-5.jpg",
+        "/media/funtastic-energy-biscuit/fc-6.jpg",
+        "/media/funtastic-energy-biscuit/fc-7.jpg"
       ],
       "slides": [
         {
           "title": "Brief",
-          "description": "A 70 second action TVC. Live action was shot against green screen and placed into a CG desert quarry set with vehicles, towers and dust."
+          "description": "A comedic TVC for Akij's new energy biscuit. The live-action cast was shot on greenscreen and placed into a fully digital desert world, a complete virtual production."
+        },
+        {
+          "subtitle": "3D set",
+          "title": "A desert built in 3D",
+          "description": "The landscapes, set design, vehicles and towers were all built in 3D. The terrain was generated in Gaea, then rendered in Blender Cycles and finished in DaVinci Resolve and After Effects."
+        },
+        {
+          "subtitle": "CG animal",
+          "title": "The black panther",
+          "description": "The panther is fully CG, with groomed fur and hand-animated facial expressions."
+        },
+        {
+          "subtitle": "Compositing",
+          "title": "From greenscreen to desert",
+          "description": "The cast was rotoscoped out of the greenscreen plates and composited into the CG world. The action and cameras were planned with previz animatics before the shoot."
+        },
+        {
+          "subtitle": "Product",
+          "title": "3D infographic",
+          "description": "The biscuit and pack animation was made in Blender and finished in After Effects."
+        }
+      ]
+    },
+    {
+      "id": "vue-gaming-tv",
+      "title": "The VUE Gaming TV",
+      "subtitle": "Cinematic gaming TV commercial",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "Product Animation, Audio Showcase Scene, Character Mocap, Animation & Cleanup",
+      "client": "The VUE",
+      "location": "United Kingdom",
+      "status": "Completed",
+      "link": "https://youtu.be/QKkRAUukR9w",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Environment Design"
+      ],
+      "cover_color": "#7A5A3A",
+      "featured_image": "/media/vue-gaming-tv/poster.jpg",
+      "stills": [
+        "/media/vue-gaming-tv/still-1.jpg",
+        "/media/vue-gaming-tv/still-2.jpg",
+        "/media/vue-gaming-tv/still-3.jpg",
+        "/media/vue-gaming-tv/still-4.jpg",
+        "/media/vue-gaming-tv/still-5.jpg",
+        "/media/vue-gaming-tv/still-6.jpg",
+        "/media/vue-gaming-tv/still-7.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A cinematic commercial for VUE's new gaming TV, set in an original game world with no existing game titles. The world-building went so well that the client expanded the 30-second brief into a full 60-second commercial."
+        },
+        {
+          "subtitle": "My part",
+          "title": "Product animation and audio scene",
+          "description": "I animated the TV product shots and made the audio showcase scene, with sound waves built in geometry nodes. I also helped with the character mocap, animation and cleanup."
+        },
+        {
+          "subtitle": "Product",
+          "title": "The television",
+          "description": "The TV was modeled from scratch with clean quad topology, so it holds up in close-up detail shots."
+        },
+        {
+          "subtitle": "World",
+          "title": "Environments",
+          "description": "The terrain was made in Gaea and re-textured in Blender. The sci-fi interiors were kitbashed with collection instances, and the aircraft were animated on curves with geometry-node micro animation."
         }
       ]
     },
@@ -219,6 +292,43 @@ export const projectsData = {
         {
           "title": "Brief",
           "description": "An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio."
+        }
+      ]
+    },
+    {
+      "id": "bkash-tour-travel",
+      "title": "bKash Tour & Travel Offers",
+      "subtitle": "Live-action TVC with CG airplane and cloudscape",
+      "type": "CGI / VFX / TVC",
+      "year": 2025,
+      "role": "Set Extensions, CG Airplane Scene, Rotoscoping, GenAI Video",
+      "client": "bKash Limited",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/L2p8qu4YknE",
+      "tags": [
+        "CGI",
+        "VFX",
+        "Rotoscoping",
+        "GenAI"
+      ],
+      "cover_color": "#8FB3D9",
+      "featured_image": "/media/bkash-tour-travel/poster.jpg",
+      "stills": [
+        "/media/bkash-tour-travel/still-1.jpg",
+        "/media/bkash-tour-travel/still-2.jpg",
+        "/media/bkash-tour-travel/still-3.jpg",
+        "/media/bkash-tour-travel/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set and placed into a 3D airplane cabin, a cloudscape and a hotel lobby."
+        },
+        {
+          "subtitle": "My part",
+          "title": "Set extensions and the CG airplane",
+          "description": "I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions."
         }
       ]
     },
@@ -320,6 +430,47 @@ export const projectsData = {
       ]
     },
     {
+      "id": "bkash-eid-festival",
+      "title": "bKash Eid Offers",
+      "subtitle": "Hybrid 3D and GenAI shopping environment",
+      "type": "CGI / VFX / TVC",
+      "year": 2025,
+      "role": "3D Environments, Animation & Layout, Rotoscoping",
+      "client": "bKash Limited",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/e-Pf023WtUg",
+      "tags": [
+        "CGI",
+        "VFX",
+        "Rotoscoping",
+        "GenAI"
+      ],
+      "cover_color": "#C8A96E",
+      "featured_image": "/media/bkash-eid-festival/poster.jpg",
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TVC for bKash's Eid offers. The cast was shot on set and composited into shopping streets and malls built with a hybrid 3D and GenAI workflow."
+        },
+        {
+          "subtitle": "Workflow",
+          "title": "Hybrid 3D and GenAI",
+          "description": "The environments were modeled in Blender, then several generated texture projections were merged over the meshes and animated to make seamless sets and transitions. It cut production time a lot."
+        },
+        {
+          "subtitle": "Compositing",
+          "title": "Rotoscoping",
+          "description": "I rotoscoped the cast out of the live-action plates so they could be placed into the digital environments. The end card is a 3D city built in Blender."
+        }
+      ],
+      "stills": [
+        "/media/bkash-eid-festival/still-1.jpg",
+        "/media/bkash-eid-festival/still-2.jpg",
+        "/media/bkash-eid-festival/still-3.jpg"
+      ]
+    },
+    {
       "id": "riverside-concept",
       "title": "Riverside Concept",
       "subtitle": "Architectural Concept Animation",
@@ -351,83 +502,37 @@ export const projectsData = {
       ]
     },
     {
-      "id": "bkash-eid-festival",
-      "title": "Bkash Eid Festival",
-      "subtitle": "CGI Advertisement Campaign",
-      "type": "CGI / Advertisement",
+      "id": "saladology-debut",
+      "title": "Saladology",
+      "subtitle": "3D restaurant and smart farm animation",
+      "type": "CGI / Animation",
       "year": 2025,
-      "role": "CG Set Planning & Modeling, Rotoscoping Lead, Lighting & Rendering",
-      "client": "Bkash",
-      "location": "Dhaka, Bangladesh",
+      "role": "Character Mocap & Cleanup",
+      "client": "Saladology",
+      "location": "London, UK",
       "status": "Completed",
-      "link": "https://youtu.be/coybV16neaM",
+      "link": "https://youtu.be/4deI5Zl_28c",
       "tags": [
         "CGI",
-        "Advertisement",
-        "Compositing",
-        "Blender",
-        "VFX"
+        "Animation",
+        "Motion Capture"
       ],
-      "cover_color": "#C8A96E",
-      "featured_image": "https://img.youtube.com/vi/coybV16neaM/maxresdefault.jpg",
+      "cover_color": "#4A8C5C",
+      "featured_image": "/media/saladology-debut/poster.jpg",
+      "stills": [
+        "/media/saladology-debut/still-1.jpg",
+        "/media/saladology-debut/still-2.jpg",
+        "/media/saladology-debut/still-3.jpg"
+      ],
       "slides": [
         {
-          "image": "https://img.youtube.com/vi/coybV16neaM/hqdefault.jpg",
-          "title": "National Eid Festival",
-          "subtitle": "CGI Advertisement",
-          "description": "National Eid festival advertisement for Bkash — Bangladesh's leading mobile financial service. A large-scale CGI production blending digital environments with live-action footage."
+          "title": "Brief",
+          "description": "A 3D animation for a restaurant pitch in London. The restaurant interior was modeled from the blueprint and filled with animated staff and guests. The smart farm exterior was built with Blender GIS data."
         },
         {
-          "image": "https://img.youtube.com/vi/coybV16neaM/maxresdefault.jpg",
-          "title": "Photorealistic Environments",
-          "subtitle": "CG Set Planning",
-          "description": "Led the complete CG set design and modeling pipeline for Bkash's high-profile Eid Festival campaign. The project required building photorealistic digital environments from scratch, integrating seamlessly with live-action footage through advanced rotoscoping and chroma-key compositing."
-        },
-        {
-          "image": "https://img.youtube.com/vi/coybV16neaM/hqdefault.jpg",
-          "title": "VFX & Compositing",
-          "subtitle": "Rotoscoping Lead",
-          "description": "As Rotoscoping Lead, I oversaw the extraction and integration of talent from green screen environments into the fully digital world, ensuring pixel-perfect edges and motion-consistent compositing throughout. Lighting and rendering were executed using Blender Cycles with custom HDRI environments."
-        }
-      ]
-    },
-    {
-      "id": "funtastic-energy-biscuit",
-      "title": "Funtastic Energy Biscuit",
-      "subtitle": "CGI Cinematic + Live Action",
-      "type": "CGI / Product Animation",
-      "year": 2025,
-      "role": "Environment Design, 3D Modeling, Lighting & Rendering, Rotoscoping Lead",
-      "client": "Funtastic",
-      "location": "Dhaka, Bangladesh",
-      "status": "Completed",
-      "link": "https://youtu.be/w9cVQAr7cxY",
-      "tags": [
-        "CGI",
-        "Product Animation",
-        "Environment Design",
-        "Compositing"
-      ],
-      "cover_color": "#E8C547",
-      "featured_image": "https://img.youtube.com/vi/w9cVQAr7cxY/maxresdefault.jpg",
-      "slides": [
-        {
-          "image": "https://img.youtube.com/vi/w9cVQAr7cxY/hqdefault.jpg",
-          "title": "Product Launch Cinematic",
-          "subtitle": "Dynamic Animation",
-          "description": "A dynamic product launch cinematic combining photorealistic 3D environments with live-action performance — shot with full chroma-key production."
-        },
-        {
-          "image": "https://img.youtube.com/vi/w9cVQAr7cxY/maxresdefault.jpg",
-          "title": "Environment Design",
-          "subtitle": "Immersive World",
-          "description": "Designed and built the complete 3D environment for this product launch campaign, creating an immersive world that surrounds and elevates the Funtastic brand narrative. The production pipeline involved close collaboration with the live-action film crew."
-        },
-        {
-          "image": "https://img.youtube.com/vi/w9cVQAr7cxY/hqdefault.jpg",
-          "title": "Compositing",
-          "subtitle": "Color Science",
-          "description": "Chroma-key extraction and rotoscoping were critical to blending talent naturally into the digital world. Final compositing was done in DaVinci Resolve with careful attention to grain matching and color science."
+          "subtitle": "My part",
+          "title": "Character mocap and cleanup",
+          "description": "I worked on the character motion capture and cleaned up the animation for the people in the restaurant and farm scenes."
         }
       ]
     },
@@ -511,40 +616,6 @@ export const projectsData = {
           "description": "The animation work required careful planning of camera choreography, vehicle motion dynamics, and environmental integration. Lighting was designed to showcase the vehicle's form language and premium finish."
         }
       ]
-    },
-    {
-      "id": "saladology-debut",
-      "title": "Saladology Debut Event",
-      "subtitle": "CG Visualization & Advertisement",
-      "type": "CGI / Architectural Visualization",
-      "year": 2025,
-      "role": "Look Development, Architectural Consultancy, 3D Modeling, Environment Modeling, Rendering",
-      "client": "Saladology",
-      "location": "Dhaka, Bangladesh",
-      "status": "Completed",
-      "tags": [
-        "CGI",
-        "Architectural Visualization",
-        "Brand",
-        "Environment Design"
-      ],
-      "cover_color": "#4A8C5C",
-      "featured_image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop",
-      "slides": [
-        {
-          "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1974&auto=format&fit=crop",
-          "title": "Event Visualization",
-          "subtitle": "Debut Campaign",
-          "description": "Debut event visualization for Saladology — combining architectural consultancy with photorealistic 3D environment design to present the brand's vision before launch."
-        },
-        {
-          "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2053&auto=format&fit=crop",
-          "title": "Look Development",
-          "subtitle": "Brand Aesthetic",
-          "description": "Served as Architectural Consultant and Lead 3D Artist for Saladology's debut event campaign. Look development involved extensive material research and reference gathering to establish the fresh, premium aesthetic."
-        }
-      ],
-      "hidden": true
     }
   ]
 };

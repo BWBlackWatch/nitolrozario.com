@@ -21,7 +21,7 @@ export async function generateMetadata({
   const p = getProjectById(id);
   if (!p) return {};
   return {
-    title: `${p.title} — NVR`,
+    title: `${p.title} — Nitol Vincent Rozario`,
     description: `${p.subtitle}. ${p.role}.`,
   };
 }
@@ -90,7 +90,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
             )}
             <figcaption className="mt-3 flex justify-between text-[13px] text-[color:var(--muted-dark)]">
               <span>{p.film || videoId ? "Final film" : p.subtitle}</span>
-              {p.link && !p.film && (
+              {videoId && (
                 <a href={p.link} target="_blank" rel="noopener noreferrer">
                   Watch on YouTube
                 </a>
@@ -139,7 +139,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                     src={src}
                     alt={`${p.title}, still ${i + 1}`}
                     loading="lazy"
-                    className={`w-full rounded-[2px] bg-[#1e1e1e] ${
+                    className={`aspect-video w-full rounded-[2px] bg-[#1e1e1e] object-cover ${
                       i === 0 && p.stills!.length % 2 === 1 ? "md:col-span-2" : ""
                     }`}
                   />

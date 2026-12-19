@@ -5,7 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "CV — Nitol Rozario",
+  title: "CV — Nitol Vincent Rozario",
   description:
     "CV of Nitol Vincent Rozario, 3D generalist and CGI artist based near Berlin.",
 };

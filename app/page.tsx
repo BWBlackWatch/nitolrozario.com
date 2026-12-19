@@ -54,8 +54,8 @@ export default function HomePage() {
             className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/0"
           />
           <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1440px] px-5 pb-10 md:px-10 md:pb-14">
-            <h1 className="display m-0 text-[clamp(56px,11vw,168px)]">
-              Nitol
+            <h1 className="display m-0 text-[clamp(48px,8.6vw,140px)]">
+              Nitol Vincent
               <br />
               Rozario
             </h1>
@@ -142,7 +142,7 @@ export default function HomePage() {
             <div className="mt-10 flex flex-wrap items-center gap-5">
               <a
                 href={`mailto:${site.email}`}
-                className="text-[20px] underline underline-offset-[6px] md:text-[25px]"
+                className="text-[20px] text-[color:var(--red)] underline decoration-[color:var(--red)] underline-offset-[6px] md:text-[25px]"
               >
                 {site.email}
               </a>

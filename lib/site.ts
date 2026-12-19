@@ -1,6 +1,6 @@
 // Contact details and links shown across the site.
 export const site = {
-  name: "Nitol Rozario",
+  name: "Nitol Vincent Rozario",
   monogram: "NVR",
   email: "nitolrozario@gmail.com",
   socials: [

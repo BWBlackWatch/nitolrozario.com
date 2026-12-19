@@ -11,6 +11,8 @@
   --muted-dark: #8e8d88;
   --line-dark: #222222;
   --frame: #141414;
+  /* Accent: actions and states only (~5% of any screen). 5.9:1 on black. */
+  --red: #ff3b1f;
 }
 
 @layer base {
@@ -32,14 +34,21 @@
     text-decoration: none;
   }
   a:hover {
-    opacity: 0.75;
+    text-decoration: underline;
+    text-decoration-color: var(--red);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+  a.group:hover,
+  a.btn-accent:hover {
+    text-decoration: none;
   }
   ::selection {
-    background: var(--paper);
+    background: var(--red);
     color: var(--ink);
   }
   :focus-visible {
-    outline: 2px solid var(--paper);
+    outline: 2px solid var(--red);
     outline-offset: 3px;
   }
 }
@@ -123,6 +132,46 @@
 
 
 /* Project cards: the film preview is the hover feedback, so no dimming */
-a.group:hover {
-  opacity: 1;
+
+
+/* The one solid accent button (header Contact). */
+.btn-accent {
+  background: var(--red);
+  color: var(--ink);
+  font-weight: 600;
+  border-radius: 2px;
+  padding: 0 16px;
+  transition: background-color 0.15s;
+}
+.btn-accent:hover {
+  background: #ff5a42;
+}
+
+/* Video popup (native <dialog>: focus stays inside, Esc closes). */
+.film-modal {
+  margin: 0;
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  padding: 0 4vw;
+  border: 0;
+  background: transparent;
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.film-modal::backdrop {
+  background: rgba(0, 0, 0, 0.92);
+}
+.film-modal > div {
+  animation: film-in 0.2s ease-out;
+}
+@keyframes film-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film-modal > div { animation: none; }
 }
