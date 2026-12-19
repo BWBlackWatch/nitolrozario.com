@@ -3,6 +3,226 @@
 export const projectsData = {
   "projects": [
     {
+      "id": "anybxp-router",
+      "title": "AnyBXP Router Launch",
+      "subtitle": "Product Launch CGI Animation",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "Hard Surface Modeling, Look Development, Animation, Lighting & Rendering",
+      "client": "AnyBXP",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Hard Surface",
+        "Blender"
+      ],
+      "cover_color": "#1A1626",
+      "film": "/media/anybxp-router/film.mp4",
+      "featured_image": "/media/anybxp-router/film-poster.jpg",
+      "loop": "/media/anybxp-router/loop.mp4",
+      "stills": [
+        "/media/anybxp-router/still-1.jpg",
+        "/media/anybxp-router/still-2.jpg",
+        "/media/anybxp-router/still-3.jpg"
+      ],
+      "extra_films": [
+        {
+          "src": "/media/anybxp-router/unboxing.mp4",
+          "poster": "/media/anybxp-router/unboxing-poster.jpg",
+          "title": "Unboxing film"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "Launch films for the AnyBXP home router: a studio hero film that shows the design, ports and internals, and an unboxing film set in a warm living room."
+        },
+        {
+          "title": "Studio hero film",
+          "subtitle": "Product reveal",
+          "description": "Spotlit reveal, macro passes over the LED, ports and labels, and an exploded view of the board and housing."
+        },
+        {
+          "title": "Unboxing film",
+          "subtitle": "Lifestyle",
+          "description": "A full interior set built around the packaging, so the router lands in a home context with the box, phone and accessories."
+        }
+      ]
+    },
+    {
+      "id": "shahjalal-snacks-rebranding",
+      "title": "Shahjalal Snacks Rebranding",
+      "subtitle": "Product Launch CGI Animation",
+      "type": "CGI / Branding Animation",
+      "year": 2025,
+      "role": "Animation Lead, Organic Product Modeling, Keyframe Animation, Compositing & Video Editing",
+      "client": "Shahjalal Snacks",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/R_NjxhITZdw",
+      "tags": [
+        "CGI",
+        "Branding",
+        "Food Visualization",
+        "Animation",
+        "Compositing"
+      ],
+      "cover_color": "#D4522A",
+      "featured_image": "/media/shahjalal-snacks-rebranding/film-poster.jpg",
+      "slides": [
+        {
+          "image": "https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg",
+          "title": "Brand Relaunch",
+          "subtitle": "Signature Campaign",
+          "description": "Led the full animation and conceptualization of this brand relaunch — featuring organic food product modeling and dynamic keyframe animation for a signature campaign."
+        },
+        {
+          "image": "https://img.youtube.com/vi/R_NjxhITZdw/maxresdefault.jpg",
+          "title": "Organic Modeling",
+          "subtitle": "Tactile Qualities",
+          "description": "Conceptualized and led the complete animation strategy for Shahjalal Snacks' brand relaunch. Built detailed organic food product models using Blender's sculpting and geometry nodes tools, ensuring textures and materials conveyed authentic tactile qualities."
+        },
+        {
+          "image": "https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg",
+          "title": "Dynamic Animation",
+          "subtitle": "Flavor Demonstrations",
+          "description": "Designed and executed complex keyframe animation sequences for product reveals, flavor demonstrations, and brand identity moments. Final output was composited with motion typography."
+        }
+      ],
+      "film": "/media/shahjalal-snacks-rebranding/film.mp4",
+      "loop": "/media/shahjalal-snacks-rebranding/loop.mp4",
+      "stills": [
+        "/media/shahjalal-snacks-rebranding/still-1.jpg",
+        "/media/shahjalal-snacks-rebranding/still-2.jpg",
+        "/media/shahjalal-snacks-rebranding/still-3.jpg",
+        "/media/shahjalal-snacks-rebranding/still-4.jpg"
+      ]
+    },
+    {
+      "id": "wubblesnow-box",
+      "title": "Wubblesnow Box",
+      "subtitle": "Concept Film & Process Breakdown",
+      "type": "CGI / Concept Film",
+      "year": 2024,
+      "role": "Environment Design, 3D Modeling, Animation, Lighting & Rendering, Compositing",
+      "client": "Wubblesnow Box",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Environment",
+        "Unreal Engine",
+        "Concept Film"
+      ],
+      "cover_color": "#9FB7C9",
+      "film": "/media/wubblesnow-box/film.mp4",
+      "featured_image": "/media/wubblesnow-box/film-poster.jpg",
+      "loop": "/media/wubblesnow-box/loop.mp4",
+      "stills": [
+        "/media/wubblesnow-box/still-1.jpg",
+        "/media/wubblesnow-box/still-2.jpg",
+        "/media/wubblesnow-box/still-3.jpg"
+      ],
+      "extra_films": [
+        {
+          "src": "/media/wubblesnow-box/ski.mp4",
+          "poster": "/media/wubblesnow-box/ski-poster.jpg",
+          "title": "Ski resort film"
+        },
+        {
+          "src": "/media/wubblesnow-box/breakdown.mp4",
+          "poster": "/media/wubblesnow-box/breakdown-poster.jpg",
+          "title": "Process breakdown"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A concept film for Wubblesnow Box, a container-based snow station for mountain resorts. It goes from orbit down to the slope, then walks guests through the boxes and onto the lifts."
+        },
+        {
+          "title": "Orbit to slope",
+          "subtitle": "Network film",
+          "description": "Earth, cloud and mountain shots that connect each snow box in the network."
+        },
+        {
+          "title": "Resort walkthrough",
+          "subtitle": "Ski film",
+          "description": "Crowds, lifts and a full alpine resort built and animated as one environment."
+        },
+        {
+          "title": "Breakdown",
+          "subtitle": "Process",
+          "description": "Blockout to final: layout, modeling, lighting and the finished shots side by side."
+        }
+      ]
+    },
+    {
+      "id": "hebby-energy",
+      "title": "Hebby Energy",
+      "subtitle": "Thematic TVC, CG Environment + Live Action",
+      "type": "CGI / TVC",
+      "year": 2025,
+      "role": "CG Environment, Set Extension, Compositing",
+      "client": "Hebby Energy",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "TVC",
+        "VFX",
+        "Compositing"
+      ],
+      "cover_color": "#C49A6C",
+      "film": "/media/hebby-energy/film.mp4",
+      "featured_image": "/media/hebby-energy/film-poster.jpg",
+      "loop": "/media/hebby-energy/loop.mp4",
+      "stills": [
+        "/media/hebby-energy/still-1.jpg",
+        "/media/hebby-energy/still-2.jpg",
+        "/media/hebby-energy/still-3.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A 70 second action TVC. Live action was shot against green screen and placed into a CG desert quarry set with vehicles, towers and dust."
+        }
+      ]
+    },
+    {
+      "id": "wellnk-security-camera",
+      "title": "Wellnk-iot Security Camera",
+      "subtitle": "Product Explainer Animation",
+      "type": "CGI / Product Explainer",
+      "year": 2026,
+      "role": "Product Modeling, Animation, Lighting & Rendering, Compositing",
+      "client": "Wellnk-iot",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Explainer",
+        "Animation"
+      ],
+      "cover_color": "#111111",
+      "film": "/media/wellnk-security-camera/film.mp4",
+      "featured_image": "/media/wellnk-security-camera/film-poster.jpg",
+      "loop": "/media/wellnk-security-camera/loop.mp4",
+      "stills": [
+        "/media/wellnk-security-camera/still-1.jpg",
+        "/media/wellnk-security-camera/still-2.jpg",
+        "/media/wellnk-security-camera/still-3.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio."
+        }
+      ]
+    },
+    {
       "id": "bkash-eid-festival",
       "title": "Bkash Eid Festival",
       "subtitle": "CGI Advertisement Campaign",
@@ -165,44 +385,52 @@ export const projectsData = {
       ]
     },
     {
-      "id": "shahjalal-snacks-rebranding",
-      "title": "Shahjalal Snacks Rebranding",
-      "subtitle": "Product Launch CGI Animation",
-      "type": "CGI / Branding Animation",
-      "year": 2025,
-      "role": "Animation Lead, Organic Product Modeling, Keyframe Animation, Compositing & Video Editing",
-      "client": "Shahjalal Snacks",
-      "location": "Dhaka, Bangladesh",
+      "id": "center-animation-game-dev",
+      "title": "Center for Animation, Game Dev & eSport",
+      "subtitle": "Architectural Conceptual Animation",
+      "type": "Architecture / Animation",
+      "year": 2023,
+      "role": "Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing",
+      "client": "Academic / Competition",
+      "location": "Bangladesh",
       "status": "Completed",
-      "link": "https://youtu.be/R_NjxhITZdw",
+      "link": "https://youtu.be/45pP7vBZ1aI",
       "tags": [
-        "CGI",
-        "Branding",
-        "Food Visualization",
+        "Architecture",
+        "BIM",
         "Animation",
-        "Compositing"
+        "Cultural",
+        "Conceptual"
       ],
-      "cover_color": "#D4522A",
-      "featured_image": "https://img.youtube.com/vi/R_NjxhITZdw/maxresdefault.jpg",
+      "cover_color": "#1A3A5C",
+      "featured_image": "/media/center-animation-game-dev/film-poster.jpg",
       "slides": [
         {
-          "image": "https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg",
-          "title": "Brand Relaunch",
-          "subtitle": "Signature Campaign",
-          "description": "Led the full animation and conceptualization of this brand relaunch — featuring organic food product modeling and dynamic keyframe animation for a signature campaign."
+          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
+          "title": "Creative Hub",
+          "subtitle": "Digital Industries",
+          "description": "An architectural concept for a dedicated center serving the digital creative industries — designed as a hub for animation studios, game developers, and eSport facilities."
         },
         {
-          "image": "https://img.youtube.com/vi/R_NjxhITZdw/maxresdefault.jpg",
-          "title": "Organic Modeling",
-          "subtitle": "Tactile Qualities",
-          "description": "Conceptualized and led the complete animation strategy for Shahjalal Snacks' brand relaunch. Built detailed organic food product models using Blender's sculpting and geometry nodes tools, ensuring textures and materials conveyed authentic tactile qualities."
+          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg",
+          "title": "Architectural Identity",
+          "subtitle": "Spatial Arrangements",
+          "description": "Designed and animated a comprehensive architectural proposal for a Center dedicated to the digital creative economy. The design language reflects the digital nature of its occupants: dynamic, layered, and expressive."
         },
         {
-          "image": "https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg",
-          "title": "Dynamic Animation",
-          "subtitle": "Flavor Demonstrations",
-          "description": "Designed and executed complex keyframe animation sequences for product reveals, flavor demonstrations, and brand identity moments. Final output was composited with motion typography."
+          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
+          "title": "Cinematic Film",
+          "subtitle": "Human Experience",
+          "description": "As both Project Architect and Animation Director, I built the full BIM model and then translated it into a cinematic architectural film using Blender, Lumion, and After Effects. The animation follows the human experience through the building."
         }
+      ],
+      "film": "/media/center-animation-game-dev/film.mp4",
+      "loop": "/media/center-animation-game-dev/loop.mp4",
+      "stills": [
+        "/media/center-animation-game-dev/still-1.jpg",
+        "/media/center-animation-game-dev/still-2.jpg",
+        "/media/center-animation-game-dev/still-3.jpg",
+        "/media/center-animation-game-dev/still-4.jpg"
       ]
     },
     {
@@ -224,7 +452,7 @@ export const projectsData = {
         "Conceptual"
       ],
       "cover_color": "#8B2020",
-      "featured_image": "https://img.youtube.com/vi/9aYZlVenmEo/maxresdefault.jpg",
+      "featured_image": "/media/crimson-strata/film-poster.jpg",
       "slides": [
         {
           "image": "https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg",
@@ -244,46 +472,43 @@ export const projectsData = {
           "subtitle": "Cinematic Walkthrough",
           "description": "BIM modeling in Revit established the technical documentation while Blender handled the cinematic animation, capturing the building's spatial qualities through carefully choreographed camera sequences."
         }
+      ],
+      "film": "/media/crimson-strata/film.mp4",
+      "loop": "/media/crimson-strata/loop.mp4",
+      "stills": [
+        "/media/crimson-strata/still-1.jpg",
+        "/media/crimson-strata/still-2.jpg",
+        "/media/crimson-strata/still-3.jpg"
       ]
     },
     {
-      "id": "center-animation-game-dev",
-      "title": "Center for Animation, Game Dev & eSport",
-      "subtitle": "Architectural Conceptual Animation",
+      "id": "riverside-concept",
+      "title": "Riverside Concept",
+      "subtitle": "Architectural Concept Animation",
       "type": "Architecture / Animation",
-      "year": 2023,
-      "role": "Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing",
-      "client": "Academic / Competition",
+      "year": 2026,
+      "role": "Concept Animation, 3D Modeling, Diagram Animation, Compositing",
+      "client": "Academic / Personal",
       "location": "Bangladesh",
       "status": "Completed",
-      "link": "https://youtu.be/45pP7vBZ1aI",
       "tags": [
         "Architecture",
-        "BIM",
         "Animation",
-        "Cultural",
-        "Conceptual"
+        "Diagram"
       ],
-      "cover_color": "#1A3A5C",
-      "featured_image": "https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg",
+      "cover_color": "#DADAD5",
+      "film": "/media/riverside-concept/film.mp4",
+      "featured_image": "/media/riverside-concept/film-poster.jpg",
+      "loop": "/media/riverside-concept/loop.mp4",
+      "stills": [
+        "/media/riverside-concept/still-1.jpg",
+        "/media/riverside-concept/still-2.jpg",
+        "/media/riverside-concept/still-3.jpg"
+      ],
       "slides": [
         {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
-          "title": "Creative Hub",
-          "subtitle": "Digital Industries",
-          "description": "An architectural concept for a dedicated center serving the digital creative industries — designed as a hub for animation studios, game developers, and eSport facilities."
-        },
-        {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg",
-          "title": "Architectural Identity",
-          "subtitle": "Spatial Arrangements",
-          "description": "Designed and animated a comprehensive architectural proposal for a Center dedicated to the digital creative economy. The design language reflects the digital nature of its occupants: dynamic, layered, and expressive."
-        },
-        {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
-          "title": "Cinematic Film",
-          "subtitle": "Human Experience",
-          "description": "As both Project Architect and Animation Director, I built the full BIM model and then translated it into a cinematic architectural film using Blender, Lumion, and After Effects. The animation follows the human experience through the building."
+          "title": "Brief",
+          "description": "A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting."
         }
       ]
     },
@@ -318,7 +543,8 @@ export const projectsData = {
           "subtitle": "Brand Aesthetic",
           "description": "Served as Architectural Consultant and Lead 3D Artist for Saladology's debut event campaign. Look development involved extensive material research and reference gathering to establish the fresh, premium aesthetic."
         }
-      ]
+      ],
+      "hidden": true
     }
   ]
 };

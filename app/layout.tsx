@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Space_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,30 +8,25 @@ const inter = Inter({
   weight: ["400", "500", "600", "700"],
 });
 
-const spaceMono = Space_Mono({
-  variable: "--font-space-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
-
 const description =
-  "Portfolio of Nitol Vincent Rozario (NVR): architect, 3D generalist and CGI artist based in Dhaka, Bangladesh.";
+  "Portfolio of Nitol Vincent Rozario (NVR): 3D artist for film, ads and products, based near Berlin. CG sets, product animation, explainers and VFX.";
 
 export const metadata: Metadata = {
-  title: "NVR — Nitol Rozario, Architect & 3D Generalist",
+  title: "Nitol Rozario — 3D Artist",
   description,
   keywords: [
-    "architecture",
-    "3D generalist",
+    "3D artist",
     "CGI",
-    "visualization",
+    "product animation",
+    "VFX",
     "Blender",
-    "Bangladesh",
+    "Unreal Engine",
+    "Berlin",
     "portfolio",
   ],
   authors: [{ name: "Nitol Vincent Rozario" }],
   openGraph: {
-    title: "NVR — Nitol Rozario, Architect & 3D Generalist",
+    title: "Nitol Rozario — 3D Artist",
     description,
     type: "website",
   },
@@ -43,7 +38,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${spaceMono.variable}`}>
+    <html lang="en" className={inter.variable}>
       <body>{children}</body>
     </html>
   );

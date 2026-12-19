@@ -1,7 +1,7 @@
 import { projectsData } from "../data/projects";
 
 export interface ProjectSlide {
-  image: string;
+  image?: string;
   title?: string;
   subtitle?: string;
   description?: string;
@@ -22,10 +22,17 @@ export interface Project {
   cover_color: string;
   featured_image?: string;
   slides?: ProjectSlide[];
+  /** Self-hosted final film, e.g. /media/<id>/film.mp4 */
+  film?: string;
+  /** Short muted loop shown on the home page */
+  loop?: string;
+  stills?: string[];
+  extra_films?: { src: string; poster?: string; title: string }[];
+  hidden?: boolean;
 }
 
 export function getProjects(): Project[] {
-  return projectsData.projects as Project[];
+  return (projectsData.projects as Project[]).filter((p) => !p.hidden);
 }
 
 export function getProjectById(id: string): Project | undefined {

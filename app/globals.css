@@ -2,7 +2,6 @@
 
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-space-mono), ui-monospace, monospace;
 }
 
 :root {
@@ -18,7 +17,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 48px;
+    scroll-padding-top: 72px;
   }
   body {
     margin: 0;
@@ -42,12 +41,11 @@
   }
 }
 
-/* Small uppercase mono label used across the site */
+/* Small label used across the site */
 .label {
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
-  text-transform: uppercase;
+  color: var(--muted-dark);
 }
 
 /* ─── NVR intro ─────────────────────────────────────────── */
@@ -108,12 +106,14 @@
 }
 
 /* Image hover on project bands */
-.zoom img {
+.zoom img,
+.zoom video {
   transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .zoom:hover {
   opacity: 1;
 }
-.zoom:hover img {
+.zoom:hover img,
+.zoom:hover video {
   transform: scale(1.02);
 }

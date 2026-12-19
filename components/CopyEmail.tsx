@@ -17,7 +17,7 @@ export default function CopyEmail({ email }: { email: string }) {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }}
-      className="min-h-11 cursor-pointer border-0 bg-[color:var(--red)] px-[22px] text-[13px] font-semibold uppercase tracking-[0.06em] text-[color:var(--ink)] hover:opacity-90"
+      className="min-h-10 cursor-pointer rounded-full border border-white/30 bg-transparent px-5 text-[14px] text-[color:var(--paper)] hover:border-white/60"
     >
       {copied ? "Email copied" : "Copy email"}
     </button>
