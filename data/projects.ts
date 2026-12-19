@@ -56,8 +56,8 @@ export const projectsData = {
       "title": "Shahjalal Snacks Rebranding",
       "subtitle": "Product Launch CGI Animation",
       "type": "CGI / Branding Animation",
-      "year": 2025,
-      "role": "Animation Lead, Organic Product Modeling, Keyframe Animation, Compositing & Video Editing",
+      "year": 2024,
+      "role": "3D Scanning, Product Modeling, Keyframe Animation, Staging, Lighting & Rendering, Video Editing",
       "client": "Shahjalal Snacks",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",
@@ -111,10 +111,12 @@ export const projectsData = {
       "film": "/media/shahjalal-snacks-rebranding/film.mp4",
       "loop": "/media/shahjalal-snacks-rebranding/loop.mp4",
       "stills": [
-        "/media/shahjalal-snacks-rebranding/still-1.jpg",
-        "/media/shahjalal-snacks-rebranding/still-2.jpg",
-        "/media/shahjalal-snacks-rebranding/still-3.jpg",
-        "/media/shahjalal-snacks-rebranding/still-4.jpg"
+        "/media/shahjalal-snacks-rebranding/render-1.jpg",
+        "/media/shahjalal-snacks-rebranding/render-2.jpg",
+        "/media/shahjalal-snacks-rebranding/render-3.jpg",
+        "/media/shahjalal-snacks-rebranding/render-4.jpg",
+        "/media/shahjalal-snacks-rebranding/render-5.jpg",
+        "/media/shahjalal-snacks-rebranding/render-6.jpg"
       ]
     },
     {
@@ -490,10 +492,99 @@ export const projectsData = {
           ]
         },
         {
+          "title": "From plate to final",
+          "subtitle": "Breakdown",
+          "featured": true,
+          "description": "Bluescreen plates, Photoshop clean plates and matte paintings, the CG plane in Blender, and the 3D cabin set.",
+          "figures": [
+            {
+              "src": "/media/bkash-tour-travel/bluescreen.jpg",
+              "alt": "bKash Tour breakdown bluescreen"
+            },
+            {
+              "src": "/media/bkash-tour-travel/clouds-matte.jpg",
+              "alt": "bKash Tour breakdown clouds matte"
+            },
+            {
+              "src": "/media/bkash-tour-travel/plane-blender.jpg",
+              "alt": "bKash Tour breakdown plane blender"
+            },
+            {
+              "src": "/media/bkash-tour-travel/cabin-set.jpg",
+              "alt": "bKash Tour breakdown cabin set"
+            }
+          ]
+        },
+        {
           "subtitle": "My part",
           "title": "Set extensions and the CG airplane",
           "description": "I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions."
         }
+      ]
+    },
+    {
+      "id": "bkash-eid-festival",
+      "title": "bKash Eid Offers",
+      "subtitle": "Hybrid 3D and GenAI shopping environment",
+      "type": "CGI / VFX / TVC",
+      "year": 2026,
+      "role": "3D Tracking, Environment Modeling, AI Asset Creation, Digital Set Dressing, Rotoscoping, Post-processing",
+      "client": "bKash Limited",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/e-Pf023WtUg",
+      "tags": [
+        "CGI",
+        "VFX",
+        "Rotoscoping",
+        "GenAI"
+      ],
+      "cover_color": "#C8A96E",
+      "featured_image": "/media/bkash-eid-festival/poster.jpg",
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TVC for bKash's Eid offers. The cast was shot on set and composited into shopping streets and malls built with a hybrid 3D and GenAI workflow."
+        },
+        {
+          "title": "Greenscreen to digital set",
+          "subtitle": "Breakdown",
+          "featured": true,
+          "description": "The cast was shot on greenscreen, tracked, and rotoscoped, then placed into shops blocked out and rendered in Blender, with AI-generated assets for set dressing.",
+          "figures": [
+            {
+              "src": "/media/bkash-eid-festival/greenscreen.jpg",
+              "alt": "bKash Eid breakdown greenscreen"
+            },
+            {
+              "src": "/media/bkash-eid-festival/set-blocking.jpg",
+              "alt": "bKash Eid breakdown set blocking"
+            },
+            {
+              "src": "/media/bkash-eid-festival/shop-render.jpg",
+              "alt": "bKash Eid breakdown shop render"
+            },
+            {
+              "src": "/media/bkash-eid-festival/roto.jpg",
+              "alt": "bKash Eid breakdown roto"
+            }
+          ]
+        },
+        {
+          "subtitle": "Workflow",
+          "title": "Hybrid 3D and GenAI",
+          "description": "The environments were modeled in Blender, then several generated texture projections were merged over the meshes and animated to make seamless sets and transitions. It cut production time a lot."
+        },
+        {
+          "subtitle": "Compositing",
+          "title": "Rotoscoping",
+          "description": "I rotoscoped the cast out of the live-action plates so they could be placed into the digital environments. The end card is a 3D city built in Blender."
+        }
+      ],
+      "stills": [
+        "/media/bkash-eid-festival/still-1.jpg",
+        "/media/bkash-eid-festival/still-2.jpg",
+        "/media/bkash-eid-festival/still-3.jpg"
       ]
     },
     {
@@ -688,6 +779,78 @@ export const projectsData = {
       ]
     },
     {
+      "id": "saladology-debut",
+      "title": "Saladology",
+      "subtitle": "3D restaurant and smart farm animation",
+      "type": "CGI / Animation",
+      "year": 2025,
+      "role": "Character Mocap & Cleanup",
+      "client": "Saladology",
+      "location": "London, UK",
+      "status": "Completed",
+      "link": "https://youtu.be/4deI5Zl_28c",
+      "tags": [
+        "CGI",
+        "Animation",
+        "Motion Capture"
+      ],
+      "cover_color": "#4A8C5C",
+      "featured_image": "/media/saladology-debut/poster.jpg",
+      "stills": [
+        "/media/saladology-debut/still-1.jpg",
+        "/media/saladology-debut/still-2.jpg",
+        "/media/saladology-debut/still-3.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A 3D animation for a restaurant pitch in London. The restaurant interior was modeled from the blueprint and filled with animated staff and guests. The smart farm exterior was built with Blender GIS data."
+        },
+        {
+          "subtitle": "My part",
+          "title": "Character mocap and cleanup",
+          "description": "I worked on the character motion capture and cleaned up the animation for the people in the restaurant and farm scenes."
+        }
+      ]
+    },
+    {
+      "id": "rockefeller-warehouse",
+      "title": "Rockefeller Warehouse Pitch",
+      "subtitle": "CG drone shots for a development pitch",
+      "type": "CGI / Architectural Visualization",
+      "year": 2025,
+      "role": "3D Environment, Drone Camera Animation, Rendering",
+      "client": "Real estate pitch",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Architecture",
+        "Environment"
+      ],
+      "cover_color": "#3E4A4F",
+      "film": "/media/rockefeller-warehouse/film.mp4",
+      "featured_image": "/media/rockefeller-warehouse/poster.jpg",
+      "loop": "/media/rockefeller-warehouse/loop.mp4",
+      "stills": [
+        "/media/rockefeller-warehouse/still-1.jpg",
+        "/media/rockefeller-warehouse/still-2.jpg"
+      ],
+      "extra_films": [
+        {
+          "src": "/media/rockefeller-warehouse/aerial-2.mp4",
+          "poster": "/media/rockefeller-warehouse/aerial-2-poster.jpg",
+          "title": "Drone shot 2"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "Two aerial drone shots of a proposed warehouse, set into a full CG suburban landscape with roads, trees and neighbouring buildings, for a development pitch."
+        }
+      ]
+    },
+    {
       "id": "center-animation-game-dev",
       "title": "Center for Game Development, Animation & Esports",
       "subtitle": "Architecture thesis with a parametric facade built in Geometry Nodes",
@@ -783,12 +946,12 @@ export const projectsData = {
     {
       "id": "crimson-strata",
       "title": "Crimson Strata",
-      "subtitle": "Mixed-Use Urban Habitat — Architectural Concept",
+      "subtitle": "Mixed-use residential condominium",
       "type": "Architecture / Animation",
-      "year": 2024,
-      "role": "Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing",
+      "year": 2025,
+      "role": "Design, Spatial Planning, 3D Modeling, 3D Environment, Rendering & Post-processing",
       "client": "Academic / Personal",
-      "location": "Bangladesh",
+      "location": "Dhanmondi, Dhaka",
       "status": "Completed",
       "link": "https://youtu.be/9aYZlVenmEo",
       "tags": [
@@ -802,9 +965,21 @@ export const projectsData = {
       "featured_image": "/media/crimson-strata/ext-1.jpg",
       "slides": [
         {
-          "title": "Urban Habitat",
-          "subtitle": "Stratified Living",
-          "description": "A conceptual mixed-use urban habitat exploring stratified living — layering residential, commercial, and green space across a vertical urban form."
+          "title": "Brief",
+          "description": "A mixed-use residential condominium in Dhanmondi, Dhaka, on a 35,000 sq ft site. Shops and shared facilities sit on the lower floors and homes on the upper floors, and the fragmented form, terraces, courtyards and rooftop amenities bring in light, air and room to meet."
+        },
+        {
+          "title": "Form generation",
+          "subtitle": "Design process",
+          "featured": true,
+          "stack": true,
+          "description": "Eight steps from the site volume to the final form, each one answering Dhaka's dense context and tropical climate.",
+          "figures": [
+            {
+              "src": "/media/crimson-strata/form-generation.jpg",
+              "alt": "Crimson Strata form generation in eight steps"
+            }
+          ]
         },
         {
           "title": "Interiors",
@@ -851,6 +1026,53 @@ export const projectsData = {
       ]
     },
     {
+      "id": "oasis-tale",
+      "title": "Oasis Tale",
+      "subtitle": "Hospice for the terminally ill, shortlisted in a Buildner competition",
+      "type": "Architecture / Visualization",
+      "year": 2026,
+      "role": "3D Modeling, Environment Creation (Urban & Rural), Rendering & Post-processing",
+      "client": "Buildner competition (shortlist)",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "tags": [
+        "Architecture",
+        "Visualization"
+      ],
+      "cover_color": "#8A7A55",
+      "featured_image": "/media/oasis-tale/aerial.jpg",
+      "stills": [
+        "/media/oasis-tale/aerial.jpg",
+        "/media/oasis-tale/site.jpg",
+        "/media/oasis-tale/garden.jpg",
+        "/media/oasis-tale/mound.jpg",
+        "/media/oasis-tale/pavilion.jpg",
+        "/media/oasis-tale/library.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A hospice that puts dignity, community and emotional well-being next to clinical care. Rural patients who come to Dhaka for treatment find the city's noise and crowds isolating, so the design is a sunken sanctuary that recreates the landscape and rhythms of a Bengal village inside a protected delta garden."
+        },
+        {
+          "title": "A village under the city",
+          "subtitle": "Environment",
+          "featured": true,
+          "description": "The urban block and the rural village were both built as full 3D environments, so the garden reads as a calm world cut into the dense city.",
+          "figures": [
+            {
+              "src": "/media/oasis-tale/site.jpg",
+              "alt": "Oasis Tale site"
+            },
+            {
+              "src": "/media/oasis-tale/garden.jpg",
+              "alt": "Oasis Tale garden"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "riverside-concept",
       "title": "RiverView Hotel",
       "subtitle": "Architectural Concept Animation",
@@ -882,115 +1104,126 @@ export const projectsData = {
       ]
     },
     {
-      "id": "rockefeller-warehouse",
-      "title": "Rockefeller Warehouse Pitch",
-      "subtitle": "CG drone shots for a development pitch",
-      "type": "CGI / Architectural Visualization",
-      "year": 2025,
-      "role": "3D Environment, Drone Camera Animation, Rendering",
-      "client": "Real estate pitch",
-      "location": "Remote",
+      "id": "tesla-expo-showroom",
+      "title": "Expo Showroom for Tesla",
+      "subtitle": "Sustainable showroom concept",
+      "type": "Architecture / Visualization",
+      "year": 2021,
+      "role": "Design, 3D Modeling, Rendering",
+      "client": "Academic studio project",
+      "location": "Bangladesh",
       "status": "Completed",
       "tags": [
-        "CGI",
         "Architecture",
-        "Environment"
+        "Visualization"
       ],
-      "cover_color": "#3E4A4F",
-      "film": "/media/rockefeller-warehouse/film.mp4",
-      "featured_image": "/media/rockefeller-warehouse/poster.jpg",
-      "loop": "/media/rockefeller-warehouse/loop.mp4",
+      "cover_color": "#B8BFC2",
+      "featured_image": "/media/tesla-expo-showroom/front.jpg",
       "stills": [
-        "/media/rockefeller-warehouse/still-1.jpg",
-        "/media/rockefeller-warehouse/still-2.jpg"
-      ],
-      "extra_films": [
-        {
-          "src": "/media/rockefeller-warehouse/aerial-2.mp4",
-          "poster": "/media/rockefeller-warehouse/aerial-2-poster.jpg",
-          "title": "Drone shot 2"
-        }
+        "/media/tesla-expo-showroom/front.jpg",
+        "/media/tesla-expo-showroom/lake.jpg",
+        "/media/tesla-expo-showroom/aerial.jpg",
+        "/media/tesla-expo-showroom/interior.jpg",
+        "/media/tesla-expo-showroom/night.jpg",
+        "/media/tesla-expo-showroom/plan.jpg"
       ],
       "slides": [
         {
           "title": "Brief",
-          "description": "Two aerial drone shots of a proposed warehouse, set into a full CG suburban landscape with roads, trees and neighbouring buildings, for a development pitch."
+          "description": "An expo showroom that promotes the Tesla brand through sustainable form and design, with renewable energy generation built into a ring-shaped pavilion around a central courtyard."
+        },
+        {
+          "title": "Form generation",
+          "subtitle": "Design process",
+          "featured": true,
+          "stack": true,
+          "description": "The ring is cut, lifted and opened step by step to bring light into the central courtyard and showroom floor.",
+          "figures": [
+            {
+              "src": "/media/tesla-expo-showroom/form.jpg",
+              "alt": "Tesla showroom form"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "bkash-eid-festival",
-      "title": "bKash Eid Offers",
-      "subtitle": "Hybrid 3D and GenAI shopping environment",
-      "type": "CGI / VFX / TVC",
-      "year": 2025,
-      "role": "3D Environments, Animation & Layout, Rotoscoping",
-      "client": "bKash Limited",
+      "id": "kampung-library",
+      "title": "Kampung Community Library",
+      "subtitle": "Community library inspired by Kampung villages",
+      "type": "Architecture / Visualization",
+      "year": 2021,
+      "role": "Design, 3D Modeling, Rendering",
+      "client": "Academic studio project",
+      "location": "Singapore (concept)",
+      "status": "Completed",
+      "tags": [
+        "Architecture",
+        "Visualization"
+      ],
+      "cover_color": "#9AA29A",
+      "featured_image": "/media/kampung-library/campus.jpg",
+      "stills": [
+        "/media/kampung-library/campus.jpg",
+        "/media/kampung-library/lawn.jpg",
+        "/media/kampung-library/entrance.jpg",
+        "/media/kampung-library/plaza.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "Rapid urbanization and new housing have worn away the traditional Kampung village spirit in Singapore. This library brings back the character of Kampung architecture through community-oriented spaces."
+        },
+        {
+          "title": "Plan and sections",
+          "subtitle": "Drawings",
+          "featured": true,
+          "stack": true,
+          "description": "Ground floor plan, north elevation and section.",
+          "figures": [
+            {
+              "src": "/media/kampung-library/plan.jpg",
+              "alt": "Kampung library plan"
+            },
+            {
+              "src": "/media/kampung-library/elevation.jpg",
+              "alt": "Kampung library elevation"
+            },
+            {
+              "src": "/media/kampung-library/section.jpg",
+              "alt": "Kampung library section"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ana-apartments",
+      "title": "Ana Apartments Interior",
+      "subtitle": "Apartment interior design and visualization",
+      "type": "Architecture / Visualization",
+      "year": 2022,
+      "role": "Interior Design, 3D Modeling, Rendering",
+      "client": "Interior design project",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",
-      "link": "https://youtu.be/e-Pf023WtUg",
       "tags": [
-        "CGI",
-        "VFX",
-        "Rotoscoping",
-        "GenAI"
+        "Architecture",
+        "Visualization"
       ],
-      "cover_color": "#C8A96E",
-      "featured_image": "/media/bkash-eid-festival/poster.jpg",
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A TVC for bKash's Eid offers. The cast was shot on set and composited into shopping streets and malls built with a hybrid 3D and GenAI workflow."
-        },
-        {
-          "subtitle": "Workflow",
-          "title": "Hybrid 3D and GenAI",
-          "description": "The environments were modeled in Blender, then several generated texture projections were merged over the meshes and animated to make seamless sets and transitions. It cut production time a lot."
-        },
-        {
-          "subtitle": "Compositing",
-          "title": "Rotoscoping",
-          "description": "I rotoscoped the cast out of the live-action plates so they could be placed into the digital environments. The end card is a 3D city built in Blender."
-        }
-      ],
+      "cover_color": "#D9D2C5",
+      "featured_image": "/media/ana-apartments/living.jpg",
       "stills": [
-        "/media/bkash-eid-festival/still-1.jpg",
-        "/media/bkash-eid-festival/still-2.jpg",
-        "/media/bkash-eid-festival/still-3.jpg"
-      ]
-    },
-    {
-      "id": "saladology-debut",
-      "title": "Saladology",
-      "subtitle": "3D restaurant and smart farm animation",
-      "type": "CGI / Animation",
-      "year": 2025,
-      "role": "Character Mocap & Cleanup",
-      "client": "Saladology",
-      "location": "London, UK",
-      "status": "Completed",
-      "link": "https://youtu.be/4deI5Zl_28c",
-      "tags": [
-        "CGI",
-        "Animation",
-        "Motion Capture"
-      ],
-      "cover_color": "#4A8C5C",
-      "featured_image": "/media/saladology-debut/poster.jpg",
-      "stills": [
-        "/media/saladology-debut/still-1.jpg",
-        "/media/saladology-debut/still-2.jpg",
-        "/media/saladology-debut/still-3.jpg"
+        "/media/ana-apartments/living.jpg",
+        "/media/ana-apartments/kitchen.jpg",
+        "/media/ana-apartments/stair.jpg",
+        "/media/ana-apartments/double-height.jpg",
+        "/media/ana-apartments/bedroom.jpg"
       ],
       "slides": [
         {
           "title": "Brief",
-          "description": "A 3D animation for a restaurant pitch in London. The restaurant interior was modeled from the blueprint and filled with animated staff and guests. The smart farm exterior was built with Blender GIS data."
-        },
-        {
-          "subtitle": "My part",
-          "title": "Character mocap and cleanup",
-          "description": "I worked on the character motion capture and cleaned up the animation for the people in the restaurant and farm scenes."
+          "description": "A bright apartment interior with a double-height living space, a library stair and warm wood details, designed and rendered as a full set of interior views."
         }
       ]
     },
