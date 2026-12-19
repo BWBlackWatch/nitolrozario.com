@@ -7,6 +7,8 @@ export interface ProjectSlide {
   description?: string;
   /** Process images shown under the text */
   figures?: { src: string; alt: string }[];
+  /** Show this step right after the Brief instead of in Process */
+  featured?: boolean;
 }
 
 export interface Project {

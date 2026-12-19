@@ -382,6 +382,7 @@ export const projectsData = {
         {
           "subtitle": "Geometry Nodes",
           "title": "Parametric facade",
+          "featured": true,
           "description": "I built the facade screen as a custom Geometry Nodes setup in Blender. One node group drives every surface of the tower and arena, opening or closing each panel based on its height and angle. That way the exposure can be tuned across the whole building from a few inputs instead of modeling panels by hand.",
           "figures": [
             {

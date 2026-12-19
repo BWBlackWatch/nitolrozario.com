@@ -37,7 +37,8 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
   const videoId = youTubeId(p.link);
   const slides = p.slides ?? [];
   const brief = slides[0]?.description;
-  const stills = slides.slice(1);
+  const featured = slides.slice(1).filter((s) => s.featured);
+  const stills = slides.slice(1).filter((s) => !s.featured);
 
   const facts: [string, string][] = [
     ["Client", p.client],
@@ -109,6 +110,34 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
               </p>
             </section>
           )}
+
+          {featured.map((s, i) => (
+            <section key={i} aria-label={s.title} className="pb-8 pt-4">
+              <div className="mb-8 border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
+                {s.subtitle}
+              </div>
+              <div className="flex flex-col gap-4 md:flex-row md:gap-8">
+                <h2 className="heading m-0 text-[25px] md:flex-[0_0_280px] md:text-[31px]">
+                  {s.title}
+                </h2>
+                {s.description && (
+                  <p className="m-0 max-w-[620px] flex-1 text-[17px] leading-[1.6] text-[#c9c9c4]">
+                    {s.description}
+                  </p>
+                )}
+              </div>
+              <div className="mt-10 flex flex-col gap-4">
+                {s.figures?.map((f) => (
+                  <img
+                    key={f.src}
+                    src={f.src}
+                    alt={f.alt}
+                    className="block w-full rounded-[2px] bg-white"
+                  />
+                ))}
+              </div>
+            </section>
+          ))}
 
           {(p.extra_films?.length ?? 0) > 0 && (
             <section aria-label="More films" className="pt-12">
