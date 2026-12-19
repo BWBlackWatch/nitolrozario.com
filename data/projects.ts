@@ -726,7 +726,8 @@ export const projectsData = {
           "subtitle": "Form Language",
           "description": "The animation work required careful planning of camera choreography, vehicle motion dynamics, and environmental integration. Lighting was designed to showcase the vehicle's form language and premium finish."
         }
-      ]
+      ],
+      "hidden": true
     }
   ]
 };
