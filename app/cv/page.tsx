@@ -38,7 +38,7 @@ const experience = [
     role: "Design Executive",
     org: "Olik Studio",
     when: "Jan 2025 – Jan 2026",
-    where: "Full-time · Remote (Dhaka, Bangladesh)",
+    where: "Full-time, remote (Dhaka, Bangladesh)",
     points: [
       "Produced 3D product animations and technical explainer videos for industrial brands",
       "Rigged and keyframe-animated objects for cinematic productions and advertisements",
@@ -97,7 +97,7 @@ const languages: [string, string][] = [
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="grid gap-4 border-t border-[color:var(--line-dark)] py-10 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10">
-      <h2 className="label m-0 font-normal">{title}</h2>
+      <h2 className="m-0 text-[15px] font-normal text-[color:var(--muted-dark)]">{title}</h2>
       <div className="min-w-0">{children}</div>
     </section>
   );
@@ -110,12 +110,12 @@ export default function CvPage() {
       <SiteHeader />
       <main className="mx-auto max-w-[1100px] px-5 pb-24 pt-12 md:px-10 md:pt-16">
         <header className="pb-10">
-          <h1 className="m-0 text-[36px] font-semibold leading-[1.08] tracking-[-0.03em] md:text-[52px]">
+          <h1 className="display m-0 text-[clamp(44px,6vw,76px)]">
             Nitol Vincent Rozario
           </h1>
           <p className="m-0 mt-3 text-[20px]">3D Generalist & CGI Artist</p>
           <p className="m-0 mt-1 text-[16px] text-[color:var(--muted-dark)]">
-            Advertising, product & technical animation · GenAI & motion capture
+            Advertising, product and technical animation, GenAI and motion capture
           </p>
           <p className="m-0 mt-4 max-w-[680px] text-[15px] text-[color:var(--muted-dark)]">
             Based near Berlin (Brandenburg an der Havel). Open to Werkstudent and
@@ -155,7 +155,7 @@ export default function CvPage() {
             {experience.map((e) => (
               <article key={e.org + e.role}>
                 <div className="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-between md:gap-6">
-                  <h3 className="m-0 text-[18px] font-medium">
+                  <h3 className="heading m-0 text-[20px]">
                     {e.role}, <span className="text-[color:var(--muted-dark)]">{e.org}</span>
                   </h3>
                   <span className="label flex-none">{e.when}</span>
@@ -177,7 +177,7 @@ export default function CvPage() {
             {education.map((e) => (
               <article key={e.role}>
                 <div className="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-between md:gap-6">
-                  <h3 className="m-0 text-[18px] font-medium">{e.role}</h3>
+                  <h3 className="heading m-0 text-[20px]">{e.role}</h3>
                   <span className="label flex-none">{e.when}</span>
                 </div>
                 <p className="m-0 mt-1 text-[15px] text-[color:var(--muted-dark)]">{e.org}</p>
@@ -188,20 +188,11 @@ export default function CvPage() {
         </Section>
 
         <Section title="Skills">
-          <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
-            {skills.map((s) => (
-              <li
-                key={s}
-                className="rounded-full border border-[color:var(--line-dark)] px-3 py-1 text-[14px]"
-              >
-                {s}
-              </li>
-            ))}
-          </ul>
+          <p className="m-0 max-w-[60ch] text-[16px] leading-[1.7]">{skills.join(", ")}</p>
         </Section>
 
         <Section title="Tools">
-          <p className="m-0 text-[16px]">{cvTools.join(" · ")}</p>
+          <p className="m-0 text-[16px]">{cvTools.join(", ")}</p>
         </Section>
 
         <Section title="Languages">
@@ -217,7 +208,7 @@ export default function CvPage() {
 
         <Section title="Work">
           <Link href="/#work" className="text-[16px] underline underline-offset-4">
-            See selected projects →
+            See the projects
           </Link>
         </Section>
       </main>

@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
-  --ink: #0b0b0b;
-  --paper: #f2f2ef;
-  --red: #ff3b1f;
-  --muted-dark: #9a9a95;
-  --muted-light: #5e5e5a;
-  --line-dark: #262626;
-  --line-light: #cfcfca;
+  /* Palette: film black, warm off-white, one grey for secondary text */
+  --ink: #000000;
+  --paper: #ecebe6;
+  --muted-dark: #8e8d88;
+  --line-dark: #222222;
+  --frame: #141414;
 }
 
 @layer base {
@@ -24,8 +23,8 @@
     background: var(--ink);
     color: var(--paper);
     font-family: var(--font-sans);
-    font-size: 15px;
-    line-height: 1.55;
+    font-size: 16px;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
   a {
@@ -36,16 +35,32 @@
     opacity: 0.75;
   }
   ::selection {
-    background: var(--red);
+    background: var(--paper);
     color: var(--ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--paper);
+    outline-offset: 3px;
   }
 }
 
-/* Small label used across the site */
+/* Type scale (major third, 16px base): 13 / 16 / 20 / 25 / 31 / 39 / 61 / clamp display */
 .label {
   font-size: 13px;
   line-height: 1.5;
   color: var(--muted-dark);
+}
+.display {
+  font-stretch: 115%;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+}
+.heading {
+  font-stretch: 110%;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 
 /* ─── NVR intro ─────────────────────────────────────────── */
@@ -71,6 +86,7 @@
   font-size: 20vw;
   line-height: 1;
   font-weight: 600;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 @media (max-width: 760px) {
   .intro-letters {
@@ -105,15 +121,8 @@
   }
 }
 
-/* Image hover on project bands */
-.zoom img,
-.zoom video {
-  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.zoom:hover {
+
+/* Project cards: the film preview is the hover feedback, so no dimming */
+a.group:hover {
   opacity: 1;
-}
-.zoom:hover img,
-.zoom:hover video {
-  transform: scale(1.02);
 }

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProjects, getProjectById } from "@/lib/getProjects";
-import { pad2, youTubeId } from "@/lib/site";
+import { youTubeId } from "@/lib/site";
 import Film from "@/components/Film";
 import Footer from "@/components/Footer";
 import SiteHeader from "@/components/SiteHeader";
@@ -53,18 +53,15 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
         <main>
           <section className="pb-12 pt-12 md:pt-16">
             <Link href="/#work" className="text-[13px] text-[color:var(--muted-dark)]">
-              ← All work
+              All work
             </Link>
             <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-8">
               <div>
-                <h1 className="m-0 text-[34px] font-semibold leading-[1.08] tracking-[-0.03em] md:text-[52px]">
+                <h1 className="display m-0 text-[clamp(44px,6vw,76px)]">
                   {p.title}
                 </h1>
                 <p className="m-0 mt-2 text-[17px] text-[color:var(--muted-dark)]">{p.subtitle}</p>
               </div>
-              <span className="text-[13px] text-[color:var(--muted-dark)]">
-                {pad2(index + 1)} / {pad2(projects.length)}
-              </span>
             </div>
           </section>
 
@@ -95,7 +92,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
               <span>{p.film || videoId ? "Final film" : p.subtitle}</span>
               {p.link && !p.film && (
                 <a href={p.link} target="_blank" rel="noopener noreferrer">
-                  Watch on YouTube ↗
+                  Watch on YouTube
                 </a>
               )}
             </figcaption>
@@ -116,7 +113,6 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
             <section aria-label="More films" className="pt-12">
               <div className="mb-6 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
                 <span>More films</span>
-                <span>{p.extra_films!.length}</span>
               </div>
               <div className="grid gap-8 md:grid-cols-2">
                 {p.extra_films!.map((f) => (
@@ -135,7 +131,6 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
             <section aria-label="Stills" className="pt-12">
               <div className="mb-6 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
                 <span>Stills</span>
-                <span>{p.stills!.length}</span>
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {p.stills!.map((src, i) => (
@@ -158,7 +153,6 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
               <div className="mb-8 flex justify-between border-t border-[color:var(--line-dark)] pt-4 text-[13px] text-[color:var(--muted-dark)]">
                 <span>Process</span>
                 <span>
-                  {stills.length} {stills.length === 1 ? "note" : "notes"}
                 </span>
               </div>
               <div className="flex flex-col gap-16">
@@ -169,7 +163,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                   >
                     <div className="md:flex-[0_0_280px]">
                       <p className="m-0 text-[13px] text-[color:var(--muted-dark)]">
-                        {pad2(i + 1)} {s.subtitle}
+                        {s.subtitle}
                       </p>
                       {s.title && (
                         <h3 className="m-0 mt-1 text-[17px] font-medium">{s.title}</h3>
@@ -192,7 +186,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
           >
             <span className="text-[13px] text-[color:var(--muted-dark)]">Next project</span>
             <span className="text-[24px] font-medium tracking-[-0.02em] md:text-[32px]">
-              {pad2(((index + 1) % projects.length) + 1)} {next.title} →
+              {next.title}
             </span>
           </Link>
         </main>
