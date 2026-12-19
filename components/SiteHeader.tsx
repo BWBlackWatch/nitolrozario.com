@@ -11,6 +11,7 @@ export default function SiteHeader() {
         <nav aria-label="Main" className="flex gap-6 text-[14px] md:gap-8">
           <Link href="/#work">Work</Link>
           <Link href="/#about">About</Link>
+          <Link href="/cv">CV</Link>
           <Link href="/#contact">Contact</Link>
         </nav>
       </div>

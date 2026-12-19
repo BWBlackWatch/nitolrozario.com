@@ -15,7 +15,7 @@ const skills = [
   "Architectural visualization",
 ];
 
-const tools = ["Blender", "Unreal Engine 5", "Substance", "After Effects", "DaVinci Resolve"];
+const tools = ["Blender", "Unreal Engine", "Gaea", "After Effects", "DaVinci Resolve"];
 
 export default function HomePage() {
   const projects = getProjects();
