@@ -170,11 +170,22 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                         <h3 className="m-0 mt-1 text-[17px] font-medium">{s.title}</h3>
                       )}
                     </div>
-                    {s.description && (
-                      <p className="m-0 max-w-[620px] flex-1 leading-[1.6] text-[#c9c9c4]">
-                        {s.description}
-                      </p>
-                    )}
+                    <div className="min-w-0 flex-1">
+                      {s.description && (
+                        <p className="m-0 max-w-[620px] leading-[1.6] text-[#c9c9c4]">
+                          {s.description}
+                        </p>
+                      )}
+                      {s.figures?.map((f) => (
+                        <img
+                          key={f.src}
+                          src={f.src}
+                          alt={f.alt}
+                          loading="lazy"
+                          className="mt-6 block w-full rounded-[2px] bg-white"
+                        />
+                      ))}
+                    </div>
                   </article>
                 ))}
               </div>

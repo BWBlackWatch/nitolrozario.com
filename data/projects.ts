@@ -334,51 +334,93 @@ export const projectsData = {
     },
     {
       "id": "center-animation-game-dev",
-      "title": "Center for Animation, Game Dev & eSport",
-      "subtitle": "Architectural Conceptual Animation",
-      "type": "Architecture / Animation",
+      "title": "Center for Game Development, Animation & Esports",
+      "subtitle": "Architecture thesis with a parametric facade built in Geometry Nodes",
+      "type": "Architecture / Parametric Design / Animation",
       "year": 2023,
-      "role": "Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing",
-      "client": "Academic / Competition",
-      "location": "Bangladesh",
+      "role": "Architect & Designer, Parametric Modeling (Geometry Nodes), BIM Modeling, 3D Animation, Compositing & Editing",
+      "client": "Architecture Thesis",
+      "location": "Purbachal, Dhaka",
       "status": "Completed",
       "link": "https://youtu.be/45pP7vBZ1aI",
       "tags": [
         "Architecture",
-        "BIM",
-        "Animation",
-        "Cultural",
-        "Conceptual"
+        "Geometry Nodes",
+        "Parametric Design",
+        "Blender",
+        "Animation"
       ],
       "cover_color": "#1A3A5C",
-      "featured_image": "/media/center-animation-game-dev/film-poster.jpg",
+      "featured_image": "/media/center-animation-game-dev/render-tower.jpg",
       "slides": [
         {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
-          "title": "Creative Hub",
-          "subtitle": "Digital Industries",
-          "description": "An architectural concept for a dedicated center serving the digital creative industries — designed as a hub for animation studios, game developers, and eSport facilities."
+          "title": "Brief",
+          "description": "A mixed-use center on a 6-acre site in Purbachal, Dhaka, where games and animation are created, consumed and celebrated under one roof: studios and offices, a training center, and an esports arena."
         },
         {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/maxresdefault.jpg",
-          "title": "Architectural Identity",
-          "subtitle": "Spatial Arrangements",
-          "description": "Designed and animated a comprehensive architectural proposal for a Center dedicated to the digital creative economy. The design language reflects the digital nature of its occupants: dynamic, layered, and expressive."
+          "subtitle": "Concept",
+          "title": "Bits and Biome",
+          "description": "The tower is stacked from blocks that stand for digital bits. The arena is triangulated, because game engines work in triangles. The tower sweeps down to cradle the arena, so the whole site reads as one digital ecosystem.",
+          "figures": [
+            {
+              "src": "/media/center-animation-game-dev/process-8.jpg",
+              "alt": "Concept sketches: prospect, diffused light, biomorphic pattern and the tower cradling the arena"
+            }
+          ]
         },
         {
-          "image": "https://img.youtube.com/vi/45pP7vBZ1aI/hqdefault.jpg",
-          "title": "Cinematic Film",
-          "subtitle": "Human Experience",
-          "description": "As both Project Architect and Animation Director, I built the full BIM model and then translated it into a cinematic architectural film using Blender, Lumion, and After Effects. The animation follows the human experience through the building."
+          "subtitle": "Form",
+          "title": "Form generation",
+          "description": "Separate masses for each function were unified into one sweeping form, then refined to express the concept.",
+          "figures": [
+            {
+              "src": "/media/center-animation-game-dev/process-10.jpg",
+              "alt": "Form generation sketches, from separate masses to one unified form"
+            }
+          ]
+        },
+        {
+          "subtitle": "Geometry Nodes",
+          "title": "Parametric facade",
+          "description": "I built the facade screen as a custom Geometry Nodes setup in Blender. One node group drives every surface of the tower and arena, opening or closing each panel based on its height and angle. That way the exposure can be tuned across the whole building from a few inputs instead of modeling panels by hand.",
+          "figures": [
+            {
+              "src": "/media/center-animation-game-dev/process-11.jpg",
+              "alt": "The same model with 100% exposed, 0% exposed and modulated facade panels"
+            },
+            {
+              "src": "/media/center-animation-game-dev/process-12.jpg",
+              "alt": "The Geometry Nodes group that controls the facade modulation, next to the resulting model"
+            }
+          ]
+        },
+        {
+          "subtitle": "Structure",
+          "title": "Structural system",
+          "description": "A stepped core with outrigger belt trusses carries the tower, and a three-frequency geodesic space frame forms the arena dome.",
+          "figures": [
+            {
+              "src": "/media/center-animation-game-dev/process-13.jpg",
+              "alt": "Structural diagram: stepped core, outrigger trusses and the geodesic dome space frame"
+            }
+          ]
+        },
+        {
+          "subtitle": "Film",
+          "title": "Cinematic walkthrough",
+          "description": "I turned the BIM model into an architectural film with Blender, Lumion and After Effects, following people through the building."
         }
       ],
       "film": "/media/center-animation-game-dev/film.mp4",
       "loop": "/media/center-animation-game-dev/loop.mp4",
       "stills": [
-        "/media/center-animation-game-dev/still-1.jpg",
-        "/media/center-animation-game-dev/still-2.jpg",
-        "/media/center-animation-game-dev/still-3.jpg",
-        "/media/center-animation-game-dev/still-4.jpg"
+        "/media/center-animation-game-dev/render-arena.jpg",
+        "/media/center-animation-game-dev/render-tower.jpg",
+        "/media/center-animation-game-dev/render-dome.jpg",
+        "/media/center-animation-game-dev/render-atrium.jpg",
+        "/media/center-animation-game-dev/render-office.jpg",
+        "/media/center-animation-game-dev/render-training.jpg",
+        "/media/center-animation-game-dev/still-1.jpg"
       ]
     },
     {

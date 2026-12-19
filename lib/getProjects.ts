@@ -5,6 +5,8 @@ export interface ProjectSlide {
   title?: string;
   subtitle?: string;
   description?: string;
+  /** Process images shown under the text */
+  figures?: { src: string; alt: string }[];
 }
 
 export interface Project {
