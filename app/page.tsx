@@ -1,191 +1,157 @@
 import Link from "next/link";
 import { getProjects } from "@/lib/getProjects";
-import { pad2, site } from "@/lib/site";
+import { site } from "@/lib/site";
+import SiteHeader from "@/components/SiteHeader";
 import Intro from "@/components/Intro";
-import TopBar from "@/components/TopBar";
 import CopyEmail from "@/components/CopyEmail";
 import Footer from "@/components/Footer";
 import LoopMedia from "@/components/LoopMedia";
 
+const skills = [
+  "Product animation",
+  "CG environments & set extension",
+  "Technical explainers",
+  "VFX & compositing",
+  "Architectural visualization",
+];
+
+const tools = ["Blender", "Unreal Engine 5", "Substance", "After Effects", "DaVinci Resolve"];
+
 export default function HomePage() {
   const projects = getProjects();
-  const total = pad2(projects.length);
   const lead = projects[0];
-  const dots = projects.map((p, i) => ({
-    id: `p${pad2(i + 1)}`,
-    label: `${pad2(i + 1)} ${p.title}`,
-  }));
 
   return (
     <>
       <Intro />
-      <TopBar dots={dots} />
+      <SiteHeader />
 
       <main>
-        {/* Lead film */}
-        <section id="top" data-band="Latest work" className="relative">
-          <Link
-            href={`/work/${lead.id}`}
-            aria-label={`${lead.title}, open project`}
-            className="zoom relative block aspect-video max-h-[88vh] w-full overflow-hidden bg-[#2a2826]"
-          >
-            <LoopMedia loop={lead.loop} poster={lead.featured_image} eager />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"
-            />
-            <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-4 md:p-8">
-              <div className="flex flex-col gap-1.5">
-                <span className="label text-[#b8b8b3]">
-                  Latest · {lead.title} · {lead.year}
-                </span>
-                <span className="text-[36px] font-bold leading-[0.95] tracking-[-0.04em] md:text-[56px]">
-                  Nitol Rozario.
-                  <br />
-                  3D artist for film, ads and products.
-                </span>
-              </div>
-              <svg
-                aria-hidden="true"
-                className="hidden flex-none sm:block"
-                width="56"
-                height="56"
-                viewBox="0 0 56 56"
+        {/* Hero */}
+        <section className="relative h-[78vh] min-h-[460px] w-full overflow-hidden bg-[#141414]">
+          <LoopMedia loop={lead.loop} poster={lead.featured_image} eager />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/10"
+          />
+          <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1440px] px-5 pb-10 md:px-10 md:pb-14">
+            <h1 className="m-0 max-w-[900px] text-[40px] font-semibold leading-[1.05] tracking-[-0.03em] md:text-[64px]">
+              Nitol Rozario
+            </h1>
+            <p className="m-0 mt-3 max-w-[640px] text-[18px] leading-[1.45] text-[#d6d6d1] md:text-[22px]">
+              3D artist for product animation, CG environments and VFX.
+              Based near Berlin.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3 text-[14px]">
+              <Link
+                href="/#work"
+                className="rounded-full bg-[color:var(--paper)] px-5 py-2.5 font-medium text-[color:var(--ink)]"
               >
-                <circle cx="28" cy="28" r="27" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                <path d="M23 19l14 9-14 9z" fill="currentColor" />
-              </svg>
+                See work
+              </Link>
+              <Link
+                href="/#contact"
+                className="rounded-full border border-white/40 px-5 py-2.5"
+              >
+                Get in touch
+              </Link>
             </div>
-          </Link>
+          </div>
         </section>
 
-        {/* Alternating project bands */}
-        <div id="work">
-          {projects.map((p, i) => {
-            const light = i % 2 === 0;
-            const no = pad2(i + 1);
-            const muted = light ? "var(--muted-light)" : "var(--muted-dark)";
-            const line = light ? "var(--line-light)" : "var(--line-dark)";
-            const facts: [string, string][] = [
-              ["Client", p.client],
-              ["Role", p.role],
-              ["Type", p.type],
-              ["Year", String(p.year)],
-            ];
-            return (
-              <section
-                key={p.id}
-                id={`p${no}`}
-                data-band={`${no} ${p.title}`}
-                className={`flex flex-col gap-7 px-4 py-14 md:items-center md:gap-16 md:px-8 md:py-24 ${
-                  i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-                }`}
-                style={{
-                  background: light ? "var(--paper)" : "var(--ink)",
-                  color: light ? "var(--ink)" : "var(--paper)",
-                }}
-              >
-                <Link
-                  href={`/work/${p.id}`}
-                  aria-label={`${p.title}, open project`}
-                  className="zoom relative block aspect-video w-full overflow-hidden md:w-auto md:flex-[1_1_58%]"
+        {/* Work grid */}
+        <section
+          id="work"
+          aria-labelledby="work-h"
+          className="mx-auto max-w-[1440px] px-5 pb-24 pt-16 md:px-10 md:pt-24"
+        >
+          <div className="mb-8 flex items-baseline justify-between">
+            <h2 id="work-h" className="m-0 text-[28px] font-semibold tracking-[-0.02em]">
+              Selected work
+            </h2>
+            <span className="label">{projects.length} projects</span>
+          </div>
+          <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
+            {projects.map((p) => (
+              <Link key={p.id} href={`/work/${p.id}`} className="zoom group block">
+                <div
+                  className="relative aspect-video overflow-hidden rounded-[4px]"
                   style={{ background: p.cover_color }}
                 >
-                  <LoopMedia loop={p.loop} poster={p.featured_image} />
-                </Link>
-                <div className="flex w-full flex-col gap-7 md:w-auto md:flex-[1_1_42%]">
-                  <div className="flex flex-col gap-2.5">
-                    <span className="label" style={{ color: muted }}>
-                      {no} / {total}
-                    </span>
-                    <h2 className="m-0 text-[36px] font-bold leading-none tracking-[-0.04em] md:text-[48px]">
-                      {p.title}
-                    </h2>
-                    <p className="m-0 text-[17px]" style={{ color: muted }}>
-                      {p.subtitle}
-                    </p>
-                  </div>
-                  <dl className="label m-0 border-t" style={{ borderColor: line }}>
-                    {facts.map(([k, v]) => (
-                      <div
-                        key={k}
-                        className="grid grid-cols-[110px_minmax(0,1fr)] gap-4 border-b py-2.5"
-                        style={{ borderColor: line }}
-                      >
-                        <dt style={{ color: muted }}>{k}</dt>
-                        <dd className="m-0">{v}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                  <Link
-                    href={`/work/${p.id}`}
-                    className="label underline underline-offset-4"
-                  >
-                    View project →
-                  </Link>
+                  <LoopMedia loop={p.loop} poster={p.featured_image} hover />
                 </div>
-              </section>
-            );
-          })}
-        </div>
-
-        {/* Index */}
-        <section
-          id="index"
-          data-band="Index"
-          aria-labelledby="idx"
-          className="px-4 pt-[120px] md:px-8"
-        >
-          <div className="label flex justify-between pb-3">
-            <h2 id="idx" className="m-0 text-[12px] font-normal">
-              Index
-            </h2>
-            <span className="text-[color:var(--muted-dark)]">
-              {projects.length} projects
-            </span>
+                <div className="mt-3 flex items-baseline justify-between gap-4">
+                  <h3 className="m-0 text-[17px] font-medium">{p.title}</h3>
+                  <span className="label flex-none">{p.year}</span>
+                </div>
+                <p className="label m-0 mt-0.5">{p.type}</p>
+              </Link>
+            ))}
           </div>
-          {projects.map((p, i) => (
-            <Link
-              key={p.id}
-              href={`/work/${p.id}`}
-              className="grid grid-cols-[32px_minmax(0,1fr)_auto] gap-4 border-t border-[color:var(--line-dark)] py-3 md:grid-cols-[56px_minmax(0,1fr)_220px_64px]"
-            >
-              <span className="label text-[color:var(--muted-dark)]">{pad2(i + 1)}</span>
-              <span>{p.title}</span>
-              <span className="hidden text-[color:var(--muted-dark)] md:block">{p.type}</span>
-              <span className="label text-right text-[color:var(--muted-dark)]">{p.year}</span>
-            </Link>
-          ))}
-          <div className="border-t border-[color:var(--line-dark)]" />
         </section>
 
         {/* About */}
         <section
-          id="info"
-          data-band="About"
-          aria-labelledby="inf"
-          className="flex flex-col gap-3 px-4 py-[120px] md:flex-row md:gap-8 md:px-8"
+          id="about"
+          aria-labelledby="about-h"
+          className="border-t border-[color:var(--line-dark)]"
         >
-          <h2 id="inf" className="label m-0 font-normal md:flex-[0_0_280px]">
-            About
-          </h2>
-          <div className="flex max-w-[640px] flex-1 flex-col gap-5">
-            <p className="m-0 text-[22px] leading-[1.4]">
-              I&rsquo;m Nitol Vincent Rozario, a 3D artist trained as an
-              architect, now based near Berlin. I build CG sets, product
-              animation, technical explainers and VFX for ad campaigns and
-              brands from Bangladesh to Canada, and I&rsquo;m studying
-              Interactive Media (M.Sc.) at TH Brandenburg. Open to full-time
-              and Werkstudent roles in Berlin, Potsdam or remote.
-            </p>
-            <div className="flex flex-wrap items-center gap-3">
-              <CopyEmail email={site.email} />
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-20 md:grid-cols-[280px_minmax(0,1fr)] md:px-10 md:py-28">
+            <h2 id="about-h" className="m-0 text-[28px] font-semibold tracking-[-0.02em]">
+              About
+            </h2>
+            <div className="flex max-w-[720px] flex-col gap-10">
+              <p className="m-0 text-[20px] leading-[1.5] md:text-[22px]">
+                I&rsquo;m Nitol Vincent Rozario, a 3D artist trained as an
+                architect. I build CG sets, product animation, technical
+                explainers and VFX for ad campaigns and brands from Bangladesh
+                to Canada. I&rsquo;m now studying Interactive Media (M.Sc.) at
+                TH Brandenburg and I&rsquo;m open to full-time and Werkstudent
+                roles in Berlin, Potsdam or remote.
+              </p>
+              <div className="grid gap-8 sm:grid-cols-2">
+                <div>
+                  <h3 className="label m-0 mb-3 font-normal">What I do</h3>
+                  <ul className="m-0 list-none p-0 leading-[1.9]">
+                    {skills.map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h3 className="label m-0 mb-3 font-normal">Tools</h3>
+                  <ul className="m-0 list-none p-0 leading-[1.9]">
+                    {tools.map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section
+          id="contact"
+          aria-labelledby="contact-h"
+          className="border-t border-[color:var(--line-dark)]"
+        >
+          <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
+            <h2
+              id="contact-h"
+              className="m-0 max-w-[900px] text-[36px] font-semibold leading-[1.1] tracking-[-0.03em] md:text-[56px]"
+            >
+              Let&rsquo;s work together.
+            </h2>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href={`mailto:${site.email}`}
-                className="font-mono text-[13px] text-[color:var(--muted-dark)]"
+                className="text-[18px] underline underline-offset-4 md:text-[22px]"
               >
                 {site.email}
               </a>
+              <CopyEmail email={site.email} />
             </div>
           </div>
         </section>

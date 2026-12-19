@@ -6,6 +6,7 @@ import { getProjects, getProjectById } from "@/lib/getProjects";
 import { pad2, youTubeId } from "@/lib/site";
 import Film from "@/components/Film";
 import Footer from "@/components/Footer";
+import SiteHeader from "@/components/SiteHeader";
 
 export const dynamicParams = false;
 
@@ -46,31 +47,21 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
 
   return (
     <>
+      <SiteHeader />
       <div className="mx-auto max-w-[1200px] px-5 md:px-8">
-        <header className="flex flex-wrap items-center justify-between gap-3 py-7">
-          <Link href="/" className="text-[18px] font-semibold tracking-[-0.03em]">
-            NVR
-          </Link>
-          <nav aria-label="Main" className="flex gap-7">
-            <Link href="/#work">Work</Link>
-            <Link href="/#info" className="text-[color:var(--muted-dark)]">
-              About
-            </Link>
-            <Link href="/#info" className="text-[color:var(--muted-dark)]">
-              Contact
-            </Link>
-          </nav>
-        </header>
 
         <main>
-          <section className="pb-12 pt-16 md:pt-24">
+          <section className="pb-12 pt-12 md:pt-16">
             <Link href="/#work" className="text-[13px] text-[color:var(--muted-dark)]">
               ← All work
             </Link>
             <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-8">
-              <h1 className="m-0 text-[34px] font-medium leading-[1.08] tracking-[-0.03em] md:text-[56px]">
-                {p.title}
-              </h1>
+              <div>
+                <h1 className="m-0 text-[34px] font-semibold leading-[1.08] tracking-[-0.03em] md:text-[52px]">
+                  {p.title}
+                </h1>
+                <p className="m-0 mt-2 text-[17px] text-[color:var(--muted-dark)]">{p.subtitle}</p>
+              </div>
               <span className="text-[13px] text-[color:var(--muted-dark)]">
                 {pad2(index + 1)} / {pad2(projects.length)}
               </span>
