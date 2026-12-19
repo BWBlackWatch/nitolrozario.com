@@ -179,6 +179,64 @@ export const projectsData = {
       ]
     },
     {
+      "id": "shrabon-rebellion",
+      "title": "Shrabon Rebellion",
+      "subtitle": "Stylized 3D Animated Short — Selected Scenes",
+      "type": "Animated Short Film",
+      "year": 2026,
+      "role": "Solo — Direction, 3D Modeling, Environment, Animation, Shading, Lighting & Rendering",
+      "client": "Personal",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "tags": [
+        "3D Animation",
+        "Stylized Shading",
+        "Direction",
+        "Environment",
+        "Blender"
+      ],
+      "cover_color": "#6B1218",
+      "film": "/media/shrabon-rebellion/film.mp4",
+      "featured_image": "/media/shrabon-rebellion/film-poster.jpg",
+      "loop": "/media/shrabon-rebellion/loop.mp4",
+      "stills": [
+        "/media/shrabon-rebellion/still-1.jpg",
+        "/media/shrabon-rebellion/still-2.jpg",
+        "/media/shrabon-rebellion/still-3.jpg",
+        "/media/shrabon-rebellion/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A self-directed stylized 3D animated short, built solo from blockout and modeling through animation, graphic shading, lighting and final render. This reel collects selected scenes alongside raw viewport passes."
+        },
+        {
+          "title": "Viewport to final",
+          "subtitle": "Look development breakdown",
+          "featured": true,
+          "description": "Comparing the raw 3D viewport blockouts against the final graphic-shaded renders across the prison corridor and night street sequences.",
+          "figures": [
+            {
+              "src": "/media/shrabon-rebellion/corridor-clay.jpg",
+              "alt": "Shrabon Rebellion prison corridor viewport blockout"
+            },
+            {
+              "src": "/media/shrabon-rebellion/corridor-final.jpg",
+              "alt": "Shrabon Rebellion prison corridor final stylized render"
+            },
+            {
+              "src": "/media/shrabon-rebellion/truck-clay.jpg",
+              "alt": "Shrabon Rebellion police pickup night scene viewport blockout"
+            },
+            {
+              "src": "/media/shrabon-rebellion/truck-final.jpg",
+              "alt": "Shrabon Rebellion police pickup night scene final stylized render"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "funtastic-energy-biscuit",
       "title": "Funtastic Hebby Energy Biscuits",
       "subtitle": "Comedic TVC, fully CG desert set and virtual production",
