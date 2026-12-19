@@ -6,6 +6,8 @@ import Intro from "@/components/Intro";
 import CopyEmail from "@/components/CopyEmail";
 import Footer from "@/components/Footer";
 import LoopMedia from "@/components/LoopMedia";
+import PersonalWork, { type Artwork } from "@/components/PersonalWork";
+import { projectsData } from "@/data/projects";
 
 const services = [
   "Product animation",
@@ -84,6 +86,23 @@ export default function HomePage() {
             {rest.map((p) => (
               <Card key={p.id} p={p} />
             ))}
+          </div>
+        </section>
+
+        {/* Personal work */}
+        <section
+          id="personal"
+          aria-labelledby="personal-h"
+          className="border-t border-[color:var(--line-dark)]"
+        >
+          <div className="mx-auto max-w-[1440px] px-5 pb-20 pt-20 md:px-10 md:pt-28">
+            <h2 id="personal-h" className="heading m-0 text-[31px] md:text-[39px]">
+              Personal work
+            </h2>
+            <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
+              Environments and characters I make for myself.
+            </p>
+            <PersonalWork items={(projectsData as { personal?: Artwork[] }).personal ?? []} />
           </div>
         </section>
 

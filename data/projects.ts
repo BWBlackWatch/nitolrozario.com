@@ -89,6 +89,23 @@ export const projectsData = {
           "title": "Dynamic Animation",
           "subtitle": "Flavor Demonstrations",
           "description": "Designed and executed complex keyframe animation sequences for product reveals, flavor demonstrations, and brand identity moments. Final output was composited with motion typography."
+        },
+        {
+          "title": "Product range",
+          "subtitle": "Packaging line-up",
+          "featured": true,
+          "stack": true,
+          "description": "The full rebranded snack range, and the product catalog of every item.",
+          "figures": [
+            {
+              "src": "/media/shahjalal-snacks-rebranding/lineup.jpg",
+              "alt": "Shahjalal rebranded packaging line-up"
+            },
+            {
+              "src": "/media/shahjalal-snacks-rebranding/catalog.jpg",
+              "alt": "Shahjalal snack catalog"
+            }
+          ]
         }
       ],
       "film": "/media/shahjalal-snacks-rebranding/film.mp4",
@@ -329,36 +346,103 @@ export const projectsData = {
           "title": "Environments",
           "description": "The terrain was made in Gaea and re-textured in Blender. The sci-fi interiors were kitbashed with collection instances, and the aircraft were animated on curves with geometry-node micro animation."
         }
-      ]
+      ],
+      "loop": "/media/vue-gaming-tv/loop.mp4"
     },
     {
-      "id": "wellnk-security-camera",
-      "title": "Wellnk-iot Security Camera",
-      "subtitle": "Product Explainer Animation",
-      "type": "CGI / Product Explainer",
-      "year": 2026,
-      "role": "Product Modeling, Animation, Lighting & Rendering, Compositing",
-      "client": "Wellnk-iot",
+      "id": "hestiaguard-camera",
+      "title": "HestiaGuard Solar Security Camera",
+      "subtitle": "Product demo for a 4G solar-powered camera",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "HestiaGuard",
       "location": "Remote",
       "status": "Completed",
       "tags": [
         "CGI",
-        "Product Explainer",
-        "Animation"
+        "Product Animation",
+        "Blender"
       ],
-      "cover_color": "#111111",
-      "film": "/media/wellnk-security-camera/film.mp4",
-      "featured_image": "/media/wellnk-security-camera/film-poster.jpg",
-      "loop": "/media/wellnk-security-camera/loop.mp4",
+      "cover_color": "#1E1E1E",
+      "film": "/media/hestiaguard-camera/film.mp4",
+      "featured_image": "/media/hestiaguard-camera/poster.jpg",
+      "loop": "/media/hestiaguard-camera/loop.mp4",
       "stills": [
-        "/media/wellnk-security-camera/still-1.jpg",
-        "/media/wellnk-security-camera/still-2.jpg",
-        "/media/wellnk-security-camera/still-3.jpg"
+        "/media/hestiaguard-camera/still-1.jpg",
+        "/media/hestiaguard-camera/still-2.jpg",
+        "/media/hestiaguard-camera/still-3.jpg",
+        "/media/hestiaguard-camera/still-4.jpg"
       ],
       "slides": [
         {
           "title": "Brief",
-          "description": "An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio."
+          "description": "A product demo for the HestiaGuard 4G LTE security camera: studio feature shots of the solar panel, 360° pan and lens, then the camera in real places like a farm, a building site and a driveway, with app and delivery scenes."
+        }
+      ]
+    },
+    {
+      "id": "sofa-frame",
+      "title": "Recliner Sofa Frame",
+      "subtitle": "Technical demo of a motorised lift frame",
+      "type": "CGI / Technical Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "Furniture manufacturer",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Technical Animation",
+        "Blender"
+      ],
+      "cover_color": "#3A2418",
+      "film": "/media/sofa-frame/film.mp4",
+      "featured_image": "/media/sofa-frame/poster.jpg",
+      "loop": "/media/sofa-frame/loop.mp4",
+      "stills": [
+        "/media/sofa-frame/still-1.jpg",
+        "/media/sofa-frame/still-2.jpg",
+        "/media/sofa-frame/still-3.jpg",
+        "/media/sofa-frame/still-4.jpg",
+        "/media/sofa-frame/still-5.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A dramatic technical film for a recliner lift frame. The steel frame is revealed from sparks and smoke, shown in an x-ray wireframe pass to explain the mechanism, then dressed in leather and fabric sofas to show the lift in action."
+        }
+      ]
+    },
+    {
+      "id": "topcon-lux",
+      "title": "Topcon IS-6500",
+      "subtitle": "Medical equipment product animation",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "Topcon",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Hard Surface"
+      ],
+      "cover_color": "#D9D9D6",
+      "film": "/media/topcon-lux/film.mp4",
+      "featured_image": "/media/topcon-lux/poster.jpg",
+      "loop": "/media/topcon-lux/loop.mp4",
+      "stills": [
+        "/media/topcon-lux/still-1.jpg",
+        "/media/topcon-lux/still-2.jpg",
+        "/media/topcon-lux/still-3.jpg",
+        "/media/topcon-lux/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A clean white-studio animation of the Topcon IS-6500 ophthalmic workstation, walking through the touchscreen console, the articulated arms and the lamp head in close detail."
         }
       ]
     },
@@ -393,9 +477,213 @@ export const projectsData = {
           "description": "A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set and placed into a 3D airplane cabin, a cloudscape and a hotel lobby."
         },
         {
+          "title": "Camera tracking",
+          "subtitle": "SynthEyes",
+          "featured": true,
+          "stack": true,
+          "description": "Every live-action shot was camera-tracked in SynthEyes so the CG cabin, plane and clouds lock to the footage.",
+          "figures": [
+            {
+              "src": "/media/bkash-tour-travel/camera-tracking.jpg",
+              "alt": "Camera tracking a cabin shot in SynthEyes"
+            }
+          ]
+        },
+        {
           "subtitle": "My part",
           "title": "Set extensions and the CG airplane",
           "description": "I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions."
+        }
+      ]
+    },
+    {
+      "id": "sunbit-dishwash",
+      "title": "Sunbit Magical Dishwash",
+      "subtitle": "TVC with CG product and liquid shots",
+      "type": "CGI / TVC",
+      "year": 2025,
+      "role": "CG Product Shots, Liquid & Particle FX, Compositing",
+      "client": "Sunbit",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "TVC",
+        "FX"
+      ],
+      "cover_color": "#3B8FC4",
+      "film": "/media/sunbit-dishwash/film.mp4",
+      "featured_image": "/media/sunbit-dishwash/poster.jpg",
+      "loop": "/media/sunbit-dishwash/loop.mp4",
+      "stills": [
+        "/media/sunbit-dishwash/still-1.jpg",
+        "/media/sunbit-dishwash/still-2.jpg",
+        "/media/sunbit-dishwash/still-3.jpg",
+        "/media/sunbit-dishwash/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TV commercial for Sunbit dishwashing liquid. Live-action kitchen scenes cut to CG product moments: the bottle with \"smart sparkling technology\", lemon and bubbles underwater, and grease breaking down."
+        }
+      ]
+    },
+    {
+      "id": "wellnk-security-camera",
+      "title": "Wellnk-iot Security Camera",
+      "subtitle": "Product Explainer Animation",
+      "type": "CGI / Product Explainer",
+      "year": 2026,
+      "role": "Product Modeling, Animation, Lighting & Rendering, Compositing",
+      "client": "Wellnk-iot",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Explainer",
+        "Animation"
+      ],
+      "cover_color": "#111111",
+      "film": "/media/wellnk-security-camera/film.mp4",
+      "featured_image": "/media/wellnk-security-camera/film-poster.jpg",
+      "loop": "/media/wellnk-security-camera/loop.mp4",
+      "stills": [
+        "/media/wellnk-security-camera/still-1.jpg",
+        "/media/wellnk-security-camera/still-2.jpg",
+        "/media/wellnk-security-camera/still-3.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio."
+        }
+      ]
+    },
+    {
+      "id": "datacenter-rack",
+      "title": "Datacenter Rack PCB Installation",
+      "subtitle": "Exploded-view technical demo",
+      "type": "CGI / Technical Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "Hardware client",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Technical Animation",
+        "Hard Surface"
+      ],
+      "cover_color": "#2A2A2A",
+      "film": "/media/datacenter-rack/film.mp4",
+      "featured_image": "/media/datacenter-rack/poster.jpg",
+      "loop": "/media/datacenter-rack/loop.mp4",
+      "stills": [
+        "/media/datacenter-rack/still-1.jpg",
+        "/media/datacenter-rack/still-2.jpg",
+        "/media/datacenter-rack/still-3.jpg",
+        "/media/datacenter-rack/rack-render.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A technical animation showing how a PCB module slides into a rack power unit: the heatsink lid opens, screws come out, and the board is shown in an exploded view before everything locks back in place."
+        }
+      ]
+    },
+    {
+      "id": "diamotech-saw-blades",
+      "title": "DiamoTech Diamond Saw Blades",
+      "subtitle": "Product range animation",
+      "type": "CGI / Product Animation",
+      "year": 2024,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "DiamoTech",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Motion Graphics"
+      ],
+      "cover_color": "#1B2A8A",
+      "film": "/media/diamotech-saw-blades/film.mp4",
+      "featured_image": "/media/diamotech-saw-blades/poster.jpg",
+      "loop": "/media/diamotech-saw-blades/loop.mp4",
+      "stills": [
+        "/media/diamotech-saw-blades/still-1.jpg",
+        "/media/diamotech-saw-blades/still-2.jpg",
+        "/media/diamotech-saw-blades/still-3.jpg",
+        "/media/diamotech-saw-blades/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A product film for DiamoTech diamond saw blades. Each blade spins in on a dark stage with kinetic type for what it cuts (reinforced concrete, brick, ceramic and porcelain), ending on the full range."
+        }
+      ]
+    },
+    {
+      "id": "yw-leathers",
+      "title": "YW Leathers Automatic Belt",
+      "subtitle": "Product animation of a ratchet buckle",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "YW Leathers",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Hard Surface"
+      ],
+      "cover_color": "#111111",
+      "film": "/media/yw-leathers/film.mp4",
+      "featured_image": "/media/yw-leathers/poster.jpg",
+      "loop": "/media/yw-leathers/loop.mp4",
+      "stills": [
+        "/media/yw-leathers/still-1.jpg",
+        "/media/yw-leathers/still-2.jpg",
+        "/media/yw-leathers/still-3.jpg",
+        "/media/yw-leathers/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A black-and-white product film for a YW Leathers ratchet belt, showing the buckle in macro detail and a cutaway of the click mechanism that makes it five times more adjustable than a normal belt."
+        }
+      ]
+    },
+    {
+      "id": "anybpx-installation",
+      "title": "AnyBXP v2 Installation Guide",
+      "subtitle": "Step-by-step installation animation",
+      "type": "CGI / Technical Animation",
+      "year": 2025,
+      "role": "3D Modeling, Animation, Lighting & Rendering",
+      "client": "AnyBXP",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Technical Animation",
+        "Blender"
+      ],
+      "cover_color": "#CFCBC4",
+      "film": "/media/anybpx-installation/film.mp4",
+      "featured_image": "/media/anybpx-installation/poster.jpg",
+      "loop": "/media/anybpx-installation/loop.mp4",
+      "stills": [
+        "/media/anybpx-installation/still-1.jpg",
+        "/media/anybpx-installation/still-2.jpg",
+        "/media/anybpx-installation/still-3.jpg",
+        "/media/anybpx-installation/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "An installation guide for the AnyBXP v2 outdoor router: the mounting plate is levelled on the wall, the cable is connected, the unit is clicked in and screwed shut, and the status light comes on."
         }
       ]
     },
@@ -511,22 +799,39 @@ export const projectsData = {
         "Conceptual"
       ],
       "cover_color": "#8B2020",
-      "featured_image": "/media/crimson-strata/film-poster.jpg",
+      "featured_image": "/media/crimson-strata/ext-1.jpg",
       "slides": [
         {
-          "image": "https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg",
           "title": "Urban Habitat",
           "subtitle": "Stratified Living",
           "description": "A conceptual mixed-use urban habitat exploring stratified living — layering residential, commercial, and green space across a vertical urban form."
         },
         {
-          "image": "https://img.youtube.com/vi/9aYZlVenmEo/maxresdefault.jpg",
+          "title": "Interiors",
+          "subtitle": "Apartment renders",
+          "featured": true,
+          "description": "Living, dining and kitchen spaces inside the tower, rendered at full resolution.",
+          "figures": [
+            {
+              "src": "/media/crimson-strata/int-1.jpg",
+              "alt": "Crimson Strata interior render 1"
+            },
+            {
+              "src": "/media/crimson-strata/int-2.jpg",
+              "alt": "Crimson Strata interior render 2"
+            },
+            {
+              "src": "/media/crimson-strata/int-3.jpg",
+              "alt": "Crimson Strata interior render 3"
+            }
+          ]
+        },
+        {
           "title": "Vertical Urbanism",
           "subtitle": "Architectural Design",
           "description": "Crimson Strata is an architectural conceptual project exploring the theme of vertical urbanism and layered living typologies. As Project Architect and Animation Lead, I was responsible for the complete design workflow."
         },
         {
-          "image": "https://img.youtube.com/vi/9aYZlVenmEo/hqdefault.jpg",
           "title": "BIM & Visualization",
           "subtitle": "Cinematic Walkthrough",
           "description": "BIM modeling in Revit established the technical documentation while Blender handled the cinematic animation, capturing the building's spatial qualities through carefully choreographed camera sequences."
@@ -535,9 +840,82 @@ export const projectsData = {
       "film": "/media/crimson-strata/film.mp4",
       "loop": "/media/crimson-strata/loop.mp4",
       "stills": [
-        "/media/crimson-strata/still-1.jpg",
-        "/media/crimson-strata/still-2.jpg",
-        "/media/crimson-strata/still-3.jpg"
+        "/media/crimson-strata/ext-1.jpg",
+        "/media/crimson-strata/ext-2.jpg",
+        "/media/crimson-strata/ext-3.jpg",
+        "/media/crimson-strata/ext-4.jpg",
+        "/media/crimson-strata/ext-5.jpg",
+        "/media/crimson-strata/ext-6.jpg",
+        "/media/crimson-strata/ext-7.jpg",
+        "/media/crimson-strata/ext-8.jpg"
+      ]
+    },
+    {
+      "id": "riverside-concept",
+      "title": "RiverView Hotel",
+      "subtitle": "Architectural Concept Animation",
+      "type": "Architecture / Animation",
+      "year": 2026,
+      "role": "Concept Animation, 3D Modeling, Diagram Animation, Compositing",
+      "client": "Academic / Personal",
+      "location": "Bangladesh",
+      "status": "Completed",
+      "tags": [
+        "Architecture",
+        "Animation",
+        "Diagram"
+      ],
+      "cover_color": "#DADAD5",
+      "film": "/media/riverside-concept/film.mp4",
+      "featured_image": "/media/riverside-concept/film-poster.jpg",
+      "loop": "/media/riverside-concept/loop.mp4",
+      "stills": [
+        "/media/riverside-concept/still-1.jpg",
+        "/media/riverside-concept/still-2.jpg",
+        "/media/riverside-concept/still-3.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting."
+        }
+      ]
+    },
+    {
+      "id": "rockefeller-warehouse",
+      "title": "Rockefeller Warehouse Pitch",
+      "subtitle": "CG drone shots for a development pitch",
+      "type": "CGI / Architectural Visualization",
+      "year": 2025,
+      "role": "3D Environment, Drone Camera Animation, Rendering",
+      "client": "Real estate pitch",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Architecture",
+        "Environment"
+      ],
+      "cover_color": "#3E4A4F",
+      "film": "/media/rockefeller-warehouse/film.mp4",
+      "featured_image": "/media/rockefeller-warehouse/poster.jpg",
+      "loop": "/media/rockefeller-warehouse/loop.mp4",
+      "stills": [
+        "/media/rockefeller-warehouse/still-1.jpg",
+        "/media/rockefeller-warehouse/still-2.jpg"
+      ],
+      "extra_films": [
+        {
+          "src": "/media/rockefeller-warehouse/aerial-2.mp4",
+          "poster": "/media/rockefeller-warehouse/aerial-2-poster.jpg",
+          "title": "Drone shot 2"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "Two aerial drone shots of a proposed warehouse, set into a full CG suburban landscape with roads, trees and neighbouring buildings, for a development pitch."
+        }
       ]
     },
     {
@@ -579,37 +957,6 @@ export const projectsData = {
         "/media/bkash-eid-festival/still-1.jpg",
         "/media/bkash-eid-festival/still-2.jpg",
         "/media/bkash-eid-festival/still-3.jpg"
-      ]
-    },
-    {
-      "id": "riverside-concept",
-      "title": "Riverside Concept",
-      "subtitle": "Architectural Concept Animation",
-      "type": "Architecture / Animation",
-      "year": 2026,
-      "role": "Concept Animation, 3D Modeling, Diagram Animation, Compositing",
-      "client": "Academic / Personal",
-      "location": "Bangladesh",
-      "status": "Completed",
-      "tags": [
-        "Architecture",
-        "Animation",
-        "Diagram"
-      ],
-      "cover_color": "#DADAD5",
-      "film": "/media/riverside-concept/film.mp4",
-      "featured_image": "/media/riverside-concept/film-poster.jpg",
-      "loop": "/media/riverside-concept/loop.mp4",
-      "stills": [
-        "/media/riverside-concept/still-1.jpg",
-        "/media/riverside-concept/still-2.jpg",
-        "/media/riverside-concept/still-3.jpg"
-      ],
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting."
-        }
       ]
     },
     {
@@ -685,7 +1032,8 @@ export const projectsData = {
           "subtitle": "VFX Integration",
           "description": "Led the full rotoscoping pipeline, managing a team workflow to extract and reintegrate all talent elements with high-quality edge detail preservation and motion consistency."
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "ride-secure-evie",
@@ -728,6 +1076,66 @@ export const projectsData = {
         }
       ],
       "hidden": true
+    }
+  ],
+  "personal": [
+    {
+      "title": "Breach",
+      "image": "/media/personal/breach.jpg",
+      "breakdown": "/media/personal/breach-clay.jpg"
+    },
+    {
+      "title": "KinG",
+      "image": "/media/personal/king.jpg",
+      "breakdown": "/media/personal/king-blockout.jpg"
+    },
+    {
+      "title": "Night Light",
+      "image": "/media/personal/night-light.jpg",
+      "breakdown": "/media/personal/night-light-clay.jpg"
+    },
+    {
+      "title": "Spire",
+      "image": "/media/personal/spire.jpg"
+    },
+    {
+      "title": "Dustbringer",
+      "image": "/media/personal/dustbringer.jpg",
+      "breakdown": "/media/personal/dustbringer-clay.jpg"
+    },
+    {
+      "title": "Surge",
+      "image": "/media/personal/surge.jpg",
+      "breakdown": "/media/personal/surge-clay.jpg"
+    },
+    {
+      "title": "Isle de float",
+      "image": "/media/personal/isle-de-float.jpg"
+    },
+    {
+      "title": "Ancient Egypt",
+      "image": "/media/personal/ancient-egypt.jpg"
+    },
+    {
+      "title": "Desolate",
+      "image": "/media/personal/desolate.jpg"
+    },
+    {
+      "title": "Gateway",
+      "image": "/media/personal/gateway.jpg"
+    },
+    {
+      "title": "Portal",
+      "image": "/media/personal/portal.jpg"
+    },
+    {
+      "title": "Astro",
+      "image": "/media/personal/astro.jpg"
+    },
+    {
+      "title": "Across Delta",
+      "image": "/media/personal/across-delta.jpg",
+      "video": "/media/personal/across-delta.mp4"
     }
   ]
 };
