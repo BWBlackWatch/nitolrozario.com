@@ -15,7 +15,7 @@ const experience = [
     role: "Lead of Design & Animation",
     org: "Fablecube Studios",
     when: "Feb 2026 – Present",
-    where: "Remote (Dhaka, Bangladesh)",
+    where: "Hybrid (Dhaka, Bangladesh)",
     note: "CGI and animation studio producing commercials and VFX for brands in Bangladesh and abroad.",
     points: [
       "Lead design and animation on CGI commercials for clients such as VUE, bKash and Akij",

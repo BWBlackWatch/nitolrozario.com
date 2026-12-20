@@ -18,7 +18,7 @@ const services = [
   "Architectural visualization",
 ];
 
-const tools = ["Blender", "Unreal Engine", "Gaea", "After Effects", "DaVinci Resolve"];
+const tools = ["Blender", "Gaea", "After Effects", "DaVinci Resolve"];
 
 function Card({ p, large = false }: { p: Project; large?: boolean }) {
   return (
