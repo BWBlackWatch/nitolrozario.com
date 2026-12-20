@@ -311,6 +311,31 @@ projects:
   slides:
   - title: Brief
     description: 'A product demo for the HestiaGuard 4G LTE security camera: studio feature shots of the solar panel, 360° pan and lens, then the camera in real places like a farm, a building site and a driveway, with app and delivery scenes.'
+- id: senring-pro
+  title: Senring Pro Smart Ring Teaser
+  subtitle: Product teaser for a smart ring, from hero spin to x-ray circuitry
+  type: CGI / Product Animation
+  year: 2024
+  role: 'Full project: 3D Modeling, Product Animation, Lighting, Rendering & Edit'
+  client: Senring
+  location: Remote
+  status: Completed
+  tags:
+  - CGI
+  - Product Animation
+  - Blender
+  cover_color: '#111111'
+  film: /media/senring-pro/film.mp4
+  featured_image: /media/senring-pro/film-poster.jpg
+  loop: /media/senring-pro/loop.mp4
+  stills:
+  - /media/senring-pro/still-1.jpg
+  - /media/senring-pro/still-2.jpg
+  - /media/senring-pro/still-3.jpg
+  - /media/senring-pro/still-4.jpg
+  slides:
+  - title: Brief
+    description: 'A short teaser for the Senring Pro smart ring: a hero spin of the polished ring, the four finishes (silver, rose gold, gold and black), a macro push into the sensor board, and an x-ray reveal of the circuitry inside. I made the whole piece, from modeling to the final edit.'
 - id: sofa-frame
   title: Recliner Sofa Frame
   subtitle: Technical demo of a motorised lift frame
