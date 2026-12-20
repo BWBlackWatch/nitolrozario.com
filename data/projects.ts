@@ -566,7 +566,6 @@ export const projectsData = {
       "tags": [
         "CGI",
         "Environment",
-        "Unreal Engine",
         "Concept Film"
       ],
       "cover_color": "#9FB7C9",

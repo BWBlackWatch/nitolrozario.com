@@ -86,7 +86,7 @@ const skills = [
   "Generative AI for 3D and video",
 ];
 
-const cvTools = ["Blender", "Unreal Engine", "Gaea", "After Effects", "DaVinci Resolve"];
+const cvTools = ["Blender", "Gaea", "After Effects", "DaVinci Resolve"];
 
 const languages: [string, string][] = [
   ["Bengali", "Native"],

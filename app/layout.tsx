@@ -27,7 +27,6 @@ export const metadata: Metadata = {
     "product animation",
     "VFX",
     "Blender",
-    "Unreal Engine",
     "Berlin",
     "portfolio",
   ],
