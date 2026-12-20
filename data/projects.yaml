@@ -2,172 +2,43 @@
 # film/loop/stills are optional; `link` (YouTube) is used when there is no film.
 # hidden: true keeps a project off the site.
 projects:
-- id: anybxp-router
-  title: AnyBXP Router Launch
-  subtitle: Product Launch CGI Animation
+- id: vue-gaming-tv
+  title: The VUE Gaming TV
+  subtitle: Cinematic gaming TV commercial
   type: CGI / Product Animation
   year: 2025
-  role: Hard Surface Modeling, Look Development, Animation, Lighting & Rendering
-  client: AnyBXP
-  location: Remote
+  role: Product Animation, Audio Showcase Scene, Character Mocap, Animation & Cleanup
+  client: The VUE
+  location: United Kingdom
   status: Completed
+  link: https://youtu.be/QKkRAUukR9w
   tags:
   - CGI
   - Product Animation
-  - Hard Surface
-  - Blender
-  cover_color: '#1A1626'
-  film: /media/anybxp-router/film.mp4
-  featured_image: /media/anybxp-router/film-poster.jpg
-  loop: /media/anybxp-router/loop.mp4
+  - Environment Design
+  cover_color: '#7A5A3A'
+  featured_image: /media/vue-gaming-tv/poster.jpg
   stills:
-  - /media/anybxp-router/still-1.jpg
-  - /media/anybxp-router/still-2.jpg
-  - /media/anybxp-router/still-3.jpg
-  extra_films:
-  - src: /media/anybxp-router/unboxing.mp4
-    poster: /media/anybxp-router/unboxing-poster.jpg
-    title: Unboxing film
+  - /media/vue-gaming-tv/still-1.jpg
+  - /media/vue-gaming-tv/still-2.jpg
+  - /media/vue-gaming-tv/still-3.jpg
+  - /media/vue-gaming-tv/still-4.jpg
+  - /media/vue-gaming-tv/still-5.jpg
+  - /media/vue-gaming-tv/still-6.jpg
+  - /media/vue-gaming-tv/still-7.jpg
   slides:
   - title: Brief
-    description: 'Launch films for the AnyBXP home router: a studio hero film that shows the design, ports and internals, and an unboxing film set in a warm living room.'
-  - title: Studio hero film
-    subtitle: Product reveal
-    description: Spotlit reveal, macro passes over the LED, ports and labels, and an exploded view of the board and housing.
-  - title: Unboxing film
-    subtitle: Lifestyle
-    description: A full interior set built around the packaging, so the router lands in a home context with the box, phone and accessories.
-- id: shahjalal-snacks-rebranding
-  title: Shahjalal Snacks Rebranding
-  subtitle: Product Launch CGI Animation
-  type: CGI / Branding Animation
-  year: 2024
-  role: 3D Scanning, Product Modeling, Keyframe Animation, Staging, Lighting & Rendering, Video Editing
-  client: Shahjalal Snacks
-  location: Dhaka, Bangladesh
-  status: Completed
-  link: https://youtu.be/R_NjxhITZdw
-  tags:
-  - CGI
-  - Branding
-  - Food Visualization
-  - Animation
-  - Compositing
-  cover_color: '#D4522A'
-  featured_image: /media/shahjalal-snacks-rebranding/film-poster.jpg
-  slides:
-  - image: https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg
-    title: Brand Relaunch
-    subtitle: Signature Campaign
-    description: Led the full animation and conceptualization of this brand relaunch — featuring organic food product modeling and dynamic keyframe animation for a signature campaign.
-  - image: https://img.youtube.com/vi/R_NjxhITZdw/maxresdefault.jpg
-    title: Organic Modeling
-    subtitle: Tactile Qualities
-    description: Conceptualized and led the complete animation strategy for Shahjalal Snacks' brand relaunch. Built detailed organic food product models using Blender's sculpting and geometry nodes tools, ensuring textures and materials conveyed authentic tactile qualities.
-  - image: https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg
-    title: Dynamic Animation
-    subtitle: Flavor Demonstrations
-    description: Designed and executed complex keyframe animation sequences for product reveals, flavor demonstrations, and brand identity moments. Final output was composited with motion typography.
-  - title: Product range
-    subtitle: Packaging line-up
-    featured: true
-    stack: true
-    description: The full rebranded snack range, and the product catalog of every item.
-    figures:
-    - src: /media/shahjalal-snacks-rebranding/lineup.jpg
-      alt: Shahjalal rebranded packaging line-up
-    - src: /media/shahjalal-snacks-rebranding/catalog.jpg
-      alt: Shahjalal snack catalog
-  film: /media/shahjalal-snacks-rebranding/film.mp4
-  loop: /media/shahjalal-snacks-rebranding/loop.mp4
-  stills:
-  - /media/shahjalal-snacks-rebranding/render-1.jpg
-  - /media/shahjalal-snacks-rebranding/render-2.jpg
-  - /media/shahjalal-snacks-rebranding/render-3.jpg
-  - /media/shahjalal-snacks-rebranding/render-4.jpg
-  - /media/shahjalal-snacks-rebranding/render-5.jpg
-  - /media/shahjalal-snacks-rebranding/render-6.jpg
-- id: wubblesnow-box
-  title: Wubblesnow Box
-  subtitle: Concept Film & Process Breakdown
-  type: CGI / Concept Film
-  year: 2024
-  role: Environment Design, 3D Modeling, Animation, Lighting & Rendering, Compositing
-  client: Wubblesnow Box
-  location: Remote
-  status: Completed
-  tags:
-  - CGI
-  - Environment
-  - Unreal Engine
-  - Concept Film
-  cover_color: '#9FB7C9'
-  film: /media/wubblesnow-box/film.mp4
-  featured_image: /media/wubblesnow-box/film-poster.jpg
-  loop: /media/wubblesnow-box/loop.mp4
-  stills:
-  - /media/wubblesnow-box/still-1.jpg
-  - /media/wubblesnow-box/still-2.jpg
-  - /media/wubblesnow-box/still-3.jpg
-  extra_films:
-  - src: /media/wubblesnow-box/ski.mp4
-    poster: /media/wubblesnow-box/ski-poster.jpg
-    title: Ski resort film
-  - src: /media/wubblesnow-box/breakdown.mp4
-    poster: /media/wubblesnow-box/breakdown-poster.jpg
-    title: Process breakdown
-  slides:
-  - title: Brief
-    description: A concept film for Wubblesnow Box, a container-based snow station for mountain resorts. It goes from orbit down to the slope, then walks guests through the boxes and onto the lifts.
-  - title: Orbit to slope
-    subtitle: Network film
-    description: Earth, cloud and mountain shots that connect each snow box in the network.
-  - title: Resort walkthrough
-    subtitle: Ski film
-    description: Crowds, lifts and a full alpine resort built and animated as one environment.
-  - title: Breakdown
-    subtitle: Process
-    description: 'Blockout to final: layout, modeling, lighting and the finished shots side by side.'
-- id: shrabon-rebellion
-  title: Shrabon Rebellion
-  subtitle: Stylized 3D Animated Short — Selected Scenes
-  type: Animated Short Film
-  year: 2026
-  role: Solo — Direction, 3D Modeling, Environment, Animation, Shading, Lighting & Rendering
-  client: Personal
-  location: Dhaka, Bangladesh
-  status: Completed
-  tags:
-  - 3D Animation
-  - Stylized Shading
-  - Direction
-  - Environment
-  - Blender
-  cover_color: '#6B1218'
-  film: /media/shrabon-rebellion/film.mp4
-  featured_image: /media/shrabon-rebellion/film-poster.jpg
-  loop: /media/shrabon-rebellion/loop.mp4
-  stills:
-  - /media/shrabon-rebellion/still-1.jpg
-  - /media/shrabon-rebellion/still-2.jpg
-  - /media/shrabon-rebellion/still-3.jpg
-  - /media/shrabon-rebellion/still-4.jpg
-  slides:
-  - title: Brief
-    description: 'A self-directed stylized 3D animated short, built solo from blockout and modeling through animation, graphic shading, lighting and final render. This reel collects selected scenes alongside raw viewport passes.'
-  - title: Viewport to final
-    subtitle: Look development breakdown
-    featured: true
-    description: 'Comparing the raw 3D viewport blockouts against the final graphic-shaded renders across the prison corridor and night street sequences.'
-    figures:
-    - src: /media/shrabon-rebellion/corridor-clay.jpg
-      alt: Shrabon Rebellion prison corridor viewport blockout
-    - src: /media/shrabon-rebellion/corridor-final.jpg
-      alt: Shrabon Rebellion prison corridor final stylized render
-    - src: /media/shrabon-rebellion/truck-clay.jpg
-      alt: Shrabon Rebellion police pickup night scene viewport blockout
-    - src: /media/shrabon-rebellion/truck-final.jpg
-      alt: Shrabon Rebellion police pickup night scene final stylized render
+    description: A cinematic commercial for VUE's new gaming TV, set in an original game world with no existing game titles. The world-building went so well that the client expanded the 30-second brief into a full 60-second commercial.
+  - subtitle: My part
+    title: Product animation and audio scene
+    description: I animated the TV product shots and made the audio showcase scene, with sound waves built in geometry nodes. I also helped with the character mocap, animation and cleanup.
+  - subtitle: Product
+    title: The television
+    description: The TV was modeled from scratch with clean quad topology, so it holds up in close-up detail shots.
+  - subtitle: World
+    title: Environments
+    description: The terrain was made in Gaea and re-textured in Blender. The sci-fi interiors were kitbashed with collection instances, and the aircraft were animated on curves with geometry-node micro animation.
+  loop: /media/vue-gaming-tv/loop.mp4
 - id: funtastic-energy-biscuit
   title: Funtastic Hebby Energy Biscuits
   subtitle: Comedic TVC, fully CG desert set and virtual production
@@ -241,43 +112,180 @@ projects:
       alt: 'Final frame: villagers on the set'
     - src: /media/funtastic-energy-biscuit/final-4.jpg
       alt: 'Final frame: hero with energy effects'
-- id: vue-gaming-tv
-  title: The VUE Gaming TV
-  subtitle: Cinematic gaming TV commercial
+- id: shrabon-rebellion
+  title: Shrabon Rebellion
+  subtitle: Stylized 3D Animated Short — Selected Scenes
+  type: Animated Short Film
+  year: 2026
+  role: Solo — Direction, 3D Modeling, Environment, Animation, Shading, Lighting & Rendering
+  client: Personal
+  location: Dhaka, Bangladesh
+  status: Completed
+  tags:
+  - 3D Animation
+  - Stylized Shading
+  - Direction
+  - Environment
+  - Blender
+  cover_color: '#6B1218'
+  film: /media/shrabon-rebellion/film.mp4
+  featured_image: /media/shrabon-rebellion/film-poster.jpg
+  loop: /media/shrabon-rebellion/loop.mp4
+  stills:
+  - /media/shrabon-rebellion/still-1.jpg
+  - /media/shrabon-rebellion/still-2.jpg
+  - /media/shrabon-rebellion/still-3.jpg
+  - /media/shrabon-rebellion/still-4.jpg
+  slides:
+  - title: Brief
+    description: A self-directed stylized 3D animated short, built solo from blockout and modeling through animation, graphic shading, lighting and final render. This reel collects selected scenes alongside raw viewport passes.
+  - title: Viewport to final
+    subtitle: Look development breakdown
+    featured: true
+    description: Comparing the raw 3D viewport blockouts against the final graphic-shaded renders across the prison corridor and night street sequences.
+    figures:
+    - src: /media/shrabon-rebellion/corridor-clay.jpg
+      alt: Shrabon Rebellion prison corridor viewport blockout
+    - src: /media/shrabon-rebellion/corridor-final.jpg
+      alt: Shrabon Rebellion prison corridor final stylized render
+    - src: /media/shrabon-rebellion/truck-clay.jpg
+      alt: Shrabon Rebellion police pickup night scene viewport blockout
+    - src: /media/shrabon-rebellion/truck-final.jpg
+      alt: Shrabon Rebellion police pickup night scene final stylized render
+- id: anybxp-router
+  title: AnyBXP Router Launch
+  subtitle: Product Launch CGI Animation
   type: CGI / Product Animation
   year: 2025
-  role: Product Animation, Audio Showcase Scene, Character Mocap, Animation & Cleanup
-  client: The VUE
-  location: United Kingdom
+  role: Hard Surface Modeling, Look Development, Animation, Lighting & Rendering
+  client: AnyBXP
+  location: Remote
   status: Completed
-  link: https://youtu.be/QKkRAUukR9w
   tags:
   - CGI
   - Product Animation
-  - Environment Design
-  cover_color: '#7A5A3A'
-  featured_image: /media/vue-gaming-tv/poster.jpg
+  - Hard Surface
+  - Blender
+  cover_color: '#1A1626'
+  film: /media/anybxp-router/film.mp4
+  featured_image: /media/anybxp-router/film-poster.jpg
+  loop: /media/anybxp-router/loop.mp4
   stills:
-  - /media/vue-gaming-tv/still-1.jpg
-  - /media/vue-gaming-tv/still-2.jpg
-  - /media/vue-gaming-tv/still-3.jpg
-  - /media/vue-gaming-tv/still-4.jpg
-  - /media/vue-gaming-tv/still-5.jpg
-  - /media/vue-gaming-tv/still-6.jpg
-  - /media/vue-gaming-tv/still-7.jpg
+  - /media/anybxp-router/still-1.jpg
+  - /media/anybxp-router/still-2.jpg
+  - /media/anybxp-router/still-3.jpg
+  extra_films:
+  - src: /media/anybxp-router/unboxing.mp4
+    poster: /media/anybxp-router/unboxing-poster.jpg
+    title: Unboxing film
   slides:
   - title: Brief
-    description: A cinematic commercial for VUE's new gaming TV, set in an original game world with no existing game titles. The world-building went so well that the client expanded the 30-second brief into a full 60-second commercial.
+    description: 'Launch films for the AnyBXP home router: a studio hero film that shows the design, ports and internals, and an unboxing film set in a warm living room.'
+  - title: Studio hero film
+    subtitle: Product reveal
+    description: Spotlit reveal, macro passes over the LED, ports and labels, and an exploded view of the board and housing.
+  - title: Unboxing film
+    subtitle: Lifestyle
+    description: A full interior set built around the packaging, so the router lands in a home context with the box, phone and accessories.
+- id: bkash-tour-travel
+  title: bKash Tour & Travel Offers
+  subtitle: Live-action TVC with CG airplane and cloudscape
+  type: CGI / VFX / TVC
+  year: 2025
+  role: Set Extensions, CG Airplane Scene, Rotoscoping, GenAI Video
+  client: bKash Limited
+  location: Dhaka, Bangladesh
+  status: Completed
+  link: https://youtu.be/L2p8qu4YknE
+  tags:
+  - CGI
+  - VFX
+  - Rotoscoping
+  - GenAI
+  cover_color: '#8FB3D9'
+  featured_image: /media/bkash-tour-travel/poster.jpg
+  stills:
+  - /media/bkash-tour-travel/still-1.jpg
+  - /media/bkash-tour-travel/still-2.jpg
+  - /media/bkash-tour-travel/still-3.jpg
+  - /media/bkash-tour-travel/still-4.jpg
+  slides:
+  - title: Brief
+    description: A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set and placed into a 3D airplane cabin, a cloudscape and a hotel lobby.
+  - title: Camera tracking
+    subtitle: SynthEyes
+    featured: true
+    stack: true
+    description: Every live-action shot was camera-tracked in SynthEyes so the CG cabin, plane and clouds lock to the footage.
+    figures:
+    - src: /media/bkash-tour-travel/camera-tracking.jpg
+      alt: Camera tracking a cabin shot in SynthEyes
+  - title: From plate to final
+    subtitle: Breakdown
+    featured: true
+    description: Bluescreen plates, Photoshop clean plates and matte paintings, the CG plane in Blender, and the 3D cabin set.
+    figures:
+    - src: /media/bkash-tour-travel/bluescreen.jpg
+      alt: bKash Tour breakdown bluescreen
+    - src: /media/bkash-tour-travel/clouds-matte.jpg
+      alt: bKash Tour breakdown clouds matte
+    - src: /media/bkash-tour-travel/plane-blender.jpg
+      alt: bKash Tour breakdown plane blender
+    - src: /media/bkash-tour-travel/cabin-set.jpg
+      alt: bKash Tour breakdown cabin set
   - subtitle: My part
-    title: Product animation and audio scene
-    description: I animated the TV product shots and made the audio showcase scene, with sound waves built in geometry nodes. I also helped with the character mocap, animation and cleanup.
-  - subtitle: Product
-    title: The television
-    description: The TV was modeled from scratch with clean quad topology, so it holds up in close-up detail shots.
-  - subtitle: World
-    title: Environments
-    description: The terrain was made in Gaea and re-textured in Blender. The sci-fi interiors were kitbashed with collection instances, and the aircraft were animated on curves with geometry-node micro animation.
-  loop: /media/vue-gaming-tv/loop.mp4
+    title: Set extensions and the CG airplane
+    description: I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions.
+- id: shahjalal-snacks-rebranding
+  title: Shahjalal Snacks Rebranding
+  subtitle: Product Launch CGI Animation
+  type: CGI / Branding Animation
+  year: 2024
+  role: 3D Scanning, Product Modeling, Keyframe Animation, Staging, Lighting & Rendering, Video Editing
+  client: Shahjalal Snacks
+  location: Dhaka, Bangladesh
+  status: Completed
+  link: https://youtu.be/R_NjxhITZdw
+  tags:
+  - CGI
+  - Branding
+  - Food Visualization
+  - Animation
+  - Compositing
+  cover_color: '#D4522A'
+  featured_image: /media/shahjalal-snacks-rebranding/film-poster.jpg
+  slides:
+  - image: https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg
+    title: Brand Relaunch
+    subtitle: Signature Campaign
+    description: Led the full animation and conceptualization of this brand relaunch — featuring organic food product modeling and dynamic keyframe animation for a signature campaign.
+  - image: https://img.youtube.com/vi/R_NjxhITZdw/maxresdefault.jpg
+    title: Organic Modeling
+    subtitle: Tactile Qualities
+    description: Conceptualized and led the complete animation strategy for Shahjalal Snacks' brand relaunch. Built detailed organic food product models using Blender's sculpting and geometry nodes tools, ensuring textures and materials conveyed authentic tactile qualities.
+  - image: https://img.youtube.com/vi/R_NjxhITZdw/hqdefault.jpg
+    title: Dynamic Animation
+    subtitle: Flavor Demonstrations
+    description: Designed and executed complex keyframe animation sequences for product reveals, flavor demonstrations, and brand identity moments. Final output was composited with motion typography.
+  - title: Product range
+    subtitle: Packaging line-up
+    featured: true
+    stack: true
+    description: The full rebranded snack range, and the product catalog of every item.
+    figures:
+    - src: /media/shahjalal-snacks-rebranding/lineup.jpg
+      alt: Shahjalal rebranded packaging line-up
+    - src: /media/shahjalal-snacks-rebranding/catalog.jpg
+      alt: Shahjalal snack catalog
+  film: /media/shahjalal-snacks-rebranding/film.mp4
+  loop: /media/shahjalal-snacks-rebranding/loop.mp4
+  stills:
+  - /media/shahjalal-snacks-rebranding/render-1.jpg
+  - /media/shahjalal-snacks-rebranding/render-2.jpg
+  - /media/shahjalal-snacks-rebranding/render-3.jpg
+  - /media/shahjalal-snacks-rebranding/render-4.jpg
+  - /media/shahjalal-snacks-rebranding/render-5.jpg
+  - /media/shahjalal-snacks-rebranding/render-6.jpg
 - id: hestiaguard-camera
   title: HestiaGuard Solar Security Camera
   subtitle: Product demo for a 4G solar-powered camera
@@ -354,55 +362,47 @@ projects:
   slides:
   - title: Brief
     description: A clean white-studio animation of the Topcon IS-6500 ophthalmic workstation, walking through the touchscreen console, the articulated arms and the lamp head in close detail.
-- id: bkash-tour-travel
-  title: bKash Tour & Travel Offers
-  subtitle: Live-action TVC with CG airplane and cloudscape
-  type: CGI / VFX / TVC
-  year: 2025
-  role: Set Extensions, CG Airplane Scene, Rotoscoping, GenAI Video
-  client: bKash Limited
-  location: Dhaka, Bangladesh
+- id: wubblesnow-box
+  title: Wubblesnow Box
+  subtitle: Concept Film & Process Breakdown
+  type: CGI / Concept Film
+  year: 2024
+  role: Environment Design, 3D Modeling, Animation, Lighting & Rendering, Compositing
+  client: Wubblesnow Box
+  location: Remote
   status: Completed
-  link: https://youtu.be/L2p8qu4YknE
   tags:
   - CGI
-  - VFX
-  - Rotoscoping
-  - GenAI
-  cover_color: '#8FB3D9'
-  featured_image: /media/bkash-tour-travel/poster.jpg
+  - Environment
+  - Unreal Engine
+  - Concept Film
+  cover_color: '#9FB7C9'
+  film: /media/wubblesnow-box/film.mp4
+  featured_image: /media/wubblesnow-box/film-poster.jpg
+  loop: /media/wubblesnow-box/loop.mp4
   stills:
-  - /media/bkash-tour-travel/still-1.jpg
-  - /media/bkash-tour-travel/still-2.jpg
-  - /media/bkash-tour-travel/still-3.jpg
-  - /media/bkash-tour-travel/still-4.jpg
+  - /media/wubblesnow-box/still-1.jpg
+  - /media/wubblesnow-box/still-2.jpg
+  - /media/wubblesnow-box/still-3.jpg
+  extra_films:
+  - src: /media/wubblesnow-box/ski.mp4
+    poster: /media/wubblesnow-box/ski-poster.jpg
+    title: Ski resort film
+  - src: /media/wubblesnow-box/breakdown.mp4
+    poster: /media/wubblesnow-box/breakdown-poster.jpg
+    title: Process breakdown
   slides:
   - title: Brief
-    description: A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set and placed into a 3D airplane cabin, a cloudscape and a hotel lobby.
-  - title: Camera tracking
-    subtitle: SynthEyes
-    featured: true
-    stack: true
-    description: Every live-action shot was camera-tracked in SynthEyes so the CG cabin, plane and clouds lock to the footage.
-    figures:
-    - src: /media/bkash-tour-travel/camera-tracking.jpg
-      alt: Camera tracking a cabin shot in SynthEyes
-  - title: From plate to final
-    subtitle: Breakdown
-    featured: true
-    description: Bluescreen plates, Photoshop clean plates and matte paintings, the CG plane in Blender, and the 3D cabin set.
-    figures:
-    - src: /media/bkash-tour-travel/bluescreen.jpg
-      alt: bKash Tour breakdown bluescreen
-    - src: /media/bkash-tour-travel/clouds-matte.jpg
-      alt: bKash Tour breakdown clouds matte
-    - src: /media/bkash-tour-travel/plane-blender.jpg
-      alt: bKash Tour breakdown plane blender
-    - src: /media/bkash-tour-travel/cabin-set.jpg
-      alt: bKash Tour breakdown cabin set
-  - subtitle: My part
-    title: Set extensions and the CG airplane
-    description: I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions.
+    description: A concept film for Wubblesnow Box, a container-based snow station for mountain resorts. It goes from orbit down to the slope, then walks guests through the boxes and onto the lifts.
+  - title: Orbit to slope
+    subtitle: Network film
+    description: Earth, cloud and mountain shots that connect each snow box in the network.
+  - title: Resort walkthrough
+    subtitle: Ski film
+    description: Crowds, lifts and a full alpine resort built and animated as one environment.
+  - title: Breakdown
+    subtitle: Process
+    description: 'Blockout to final: layout, modeling, lighting and the finished shots side by side.'
 - id: bkash-eid-festival
   title: bKash Eid Offers
   subtitle: Hybrid 3D and GenAI shopping environment
@@ -495,6 +495,68 @@ projects:
   slides:
   - title: Brief
     description: 'An explainer for the WK-BW5 solar cellular camera: product turntables, feature callouts, an app interface and a night scene that shows motion alerts and two-way audio.'
+- id: center-animation-game-dev
+  title: Center for Game Development, Animation & Esports
+  subtitle: Architecture thesis with a parametric facade built in Geometry Nodes
+  type: Architecture / Parametric Design / Animation
+  year: 2024
+  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
+  client: Architecture Thesis
+  location: Purbachal, Dhaka
+  status: Completed
+  link: https://youtu.be/45pP7vBZ1aI
+  tags:
+  - Architecture
+  - Geometry Nodes
+  - Parametric Design
+  - Blender
+  - Animation
+  cover_color: '#1A3A5C'
+  featured_image: /media/center-animation-game-dev/render-tower.jpg
+  slides:
+  - title: Brief
+    description: 'A mixed-use center on a 6-acre site in Purbachal, Dhaka, where games and animation are created, consumed and celebrated under one roof: studios and offices, a training center, and an esports arena.'
+  - subtitle: Concept
+    title: Bits and Biome
+    description: The tower is stacked from blocks that stand for digital bits. The arena is triangulated, because game engines work in triangles. The tower sweeps down to cradle the arena, so the whole site reads as one digital ecosystem.
+    figures:
+    - src: /media/center-animation-game-dev/process-8.jpg
+      alt: 'Concept sketches: prospect, diffused light, biomorphic pattern and the tower cradling the arena'
+  - subtitle: Form
+    title: Form generation
+    description: Separate masses for each function were unified into one sweeping form, then refined to express the concept.
+    figures:
+    - src: /media/center-animation-game-dev/process-10.jpg
+      alt: Form generation sketches, from separate masses to one unified form
+  - subtitle: Geometry Nodes
+    title: Parametric facade
+    featured: true
+    description: I built the facade screen as a custom Geometry Nodes setup in Blender. One node group drives every surface of the tower and arena, opening or closing each panel based on its height and angle. That way the exposure can be tuned across the whole building from a few inputs instead of modeling panels by hand.
+    figures:
+    - src: /media/center-animation-game-dev/process-11.jpg
+      alt: The same model with 100% exposed, 0% exposed and modulated facade panels
+    - src: /media/center-animation-game-dev/process-12.jpg
+      alt: The Geometry Nodes group that controls the facade modulation, next to the resulting model
+    stack: true
+  - subtitle: Structure
+    title: Structural system
+    description: A stepped core with outrigger belt trusses carries the tower, and a three-frequency geodesic space frame forms the arena dome.
+    figures:
+    - src: /media/center-animation-game-dev/process-13.jpg
+      alt: 'Structural diagram: stepped core, outrigger trusses and the geodesic dome space frame'
+  - subtitle: Film
+    title: Cinematic walkthrough
+    description: I turned the BIM model into an architectural film with Blender, Lumion and After Effects, following people through the building.
+  film: /media/center-animation-game-dev/film.mp4
+  loop: /media/center-animation-game-dev/loop.mp4
+  stills:
+  - /media/center-animation-game-dev/render-arena.jpg
+  - /media/center-animation-game-dev/render-tower.jpg
+  - /media/center-animation-game-dev/render-dome.jpg
+  - /media/center-animation-game-dev/render-atrium.jpg
+  - /media/center-animation-game-dev/render-office.jpg
+  - /media/center-animation-game-dev/render-training.jpg
+  - /media/center-animation-game-dev/still-1.jpg
 - id: datacenter-rack
   title: Datacenter Rack PCB Installation
   subtitle: Exploded-view technical demo
@@ -520,31 +582,6 @@ projects:
   slides:
   - title: Brief
     description: 'A technical animation showing how a PCB module slides into a rack power unit: the heatsink lid opens, screws come out, and the board is shown in an exploded view before everything locks back in place.'
-- id: diamotech-saw-blades
-  title: DiamoTech Diamond Saw Blades
-  subtitle: Product range animation
-  type: CGI / Product Animation
-  year: 2024
-  role: 3D Modeling, Animation, Lighting & Rendering
-  client: DiamoTech
-  location: Remote
-  status: Completed
-  tags:
-  - CGI
-  - Product Animation
-  - Motion Graphics
-  cover_color: '#1B2A8A'
-  film: /media/diamotech-saw-blades/film.mp4
-  featured_image: /media/diamotech-saw-blades/poster.jpg
-  loop: /media/diamotech-saw-blades/loop.mp4
-  stills:
-  - /media/diamotech-saw-blades/still-1.jpg
-  - /media/diamotech-saw-blades/still-2.jpg
-  - /media/diamotech-saw-blades/still-3.jpg
-  - /media/diamotech-saw-blades/still-4.jpg
-  slides:
-  - title: Brief
-    description: A product film for DiamoTech diamond saw blades. Each blade spins in on a dark stage with kinetic type for what it cuts (reinforced concrete, brick, ceramic and porcelain), ending on the full range.
 - id: yw-leathers
   title: YW Leathers Automatic Belt
   subtitle: Product animation of a ratchet buckle
@@ -570,6 +607,31 @@ projects:
   slides:
   - title: Brief
     description: A black-and-white product film for a YW Leathers ratchet belt, showing the buckle in macro detail and a cutaway of the click mechanism that makes it five times more adjustable than a normal belt.
+- id: diamotech-saw-blades
+  title: DiamoTech Diamond Saw Blades
+  subtitle: Product range animation
+  type: CGI / Product Animation
+  year: 2024
+  role: 3D Modeling, Animation, Lighting & Rendering
+  client: DiamoTech
+  location: Remote
+  status: Completed
+  tags:
+  - CGI
+  - Product Animation
+  - Motion Graphics
+  cover_color: '#1B2A8A'
+  film: /media/diamotech-saw-blades/film.mp4
+  featured_image: /media/diamotech-saw-blades/poster.jpg
+  loop: /media/diamotech-saw-blades/loop.mp4
+  stills:
+  - /media/diamotech-saw-blades/still-1.jpg
+  - /media/diamotech-saw-blades/still-2.jpg
+  - /media/diamotech-saw-blades/still-3.jpg
+  - /media/diamotech-saw-blades/still-4.jpg
+  slides:
+  - title: Brief
+    description: A product film for DiamoTech diamond saw blades. Each blade spins in on a dark stage with kinetic type for what it cuts (reinforced concrete, brick, ceramic and porcelain), ending on the full range.
 - id: anybpx-installation
   title: AnyBXP v2 Installation Guide
   subtitle: Step-by-step installation animation
@@ -648,68 +710,6 @@ projects:
   slides:
   - title: Brief
     description: Two aerial drone shots of a proposed warehouse, set into a full CG suburban landscape with roads, trees and neighbouring buildings, for a development pitch.
-- id: center-animation-game-dev
-  title: Center for Game Development, Animation & Esports
-  subtitle: Architecture thesis with a parametric facade built in Geometry Nodes
-  type: Architecture / Parametric Design / Animation
-  year: 2024
-  role: Project Architect & Designer, Animation Lead, BIM Modeling, 3D Animation, Compositing & Video Editing
-  client: Architecture Thesis
-  location: Purbachal, Dhaka
-  status: Completed
-  link: https://youtu.be/45pP7vBZ1aI
-  tags:
-  - Architecture
-  - Geometry Nodes
-  - Parametric Design
-  - Blender
-  - Animation
-  cover_color: '#1A3A5C'
-  featured_image: /media/center-animation-game-dev/render-tower.jpg
-  slides:
-  - title: Brief
-    description: 'A mixed-use center on a 6-acre site in Purbachal, Dhaka, where games and animation are created, consumed and celebrated under one roof: studios and offices, a training center, and an esports arena.'
-  - subtitle: Concept
-    title: Bits and Biome
-    description: The tower is stacked from blocks that stand for digital bits. The arena is triangulated, because game engines work in triangles. The tower sweeps down to cradle the arena, so the whole site reads as one digital ecosystem.
-    figures:
-    - src: /media/center-animation-game-dev/process-8.jpg
-      alt: 'Concept sketches: prospect, diffused light, biomorphic pattern and the tower cradling the arena'
-  - subtitle: Form
-    title: Form generation
-    description: Separate masses for each function were unified into one sweeping form, then refined to express the concept.
-    figures:
-    - src: /media/center-animation-game-dev/process-10.jpg
-      alt: Form generation sketches, from separate masses to one unified form
-  - subtitle: Geometry Nodes
-    title: Parametric facade
-    featured: true
-    description: I built the facade screen as a custom Geometry Nodes setup in Blender. One node group drives every surface of the tower and arena, opening or closing each panel based on its height and angle. That way the exposure can be tuned across the whole building from a few inputs instead of modeling panels by hand.
-    figures:
-    - src: /media/center-animation-game-dev/process-11.jpg
-      alt: The same model with 100% exposed, 0% exposed and modulated facade panels
-    - src: /media/center-animation-game-dev/process-12.jpg
-      alt: The Geometry Nodes group that controls the facade modulation, next to the resulting model
-    stack: true
-  - subtitle: Structure
-    title: Structural system
-    description: A stepped core with outrigger belt trusses carries the tower, and a three-frequency geodesic space frame forms the arena dome.
-    figures:
-    - src: /media/center-animation-game-dev/process-13.jpg
-      alt: 'Structural diagram: stepped core, outrigger trusses and the geodesic dome space frame'
-  - subtitle: Film
-    title: Cinematic walkthrough
-    description: I turned the BIM model into an architectural film with Blender, Lumion and After Effects, following people through the building.
-  film: /media/center-animation-game-dev/film.mp4
-  loop: /media/center-animation-game-dev/loop.mp4
-  stills:
-  - /media/center-animation-game-dev/render-arena.jpg
-  - /media/center-animation-game-dev/render-tower.jpg
-  - /media/center-animation-game-dev/render-dome.jpg
-  - /media/center-animation-game-dev/render-atrium.jpg
-  - /media/center-animation-game-dev/render-office.jpg
-  - /media/center-animation-game-dev/render-training.jpg
-  - /media/center-animation-game-dev/still-1.jpg
 - id: crimson-strata
   title: Crimson Strata
   subtitle: Mixed-use residential condominium

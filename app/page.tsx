@@ -6,6 +6,7 @@ import Intro from "@/components/Intro";
 import CopyEmail from "@/components/CopyEmail";
 import Footer from "@/components/Footer";
 import LoopMedia from "@/components/LoopMedia";
+import ShowreelButton from "@/components/ShowreelButton";
 import PersonalWork, { type Artwork } from "@/components/PersonalWork";
 import { projectsData } from "@/data/projects";
 
@@ -65,6 +66,7 @@ export default function HomePage() {
               3D artist for product films, CG environments and VFX, based near
               Berlin.
             </p>
+            <ShowreelButton src="/media/showreel.mp4" poster="/media/showreel-poster.jpg" />
           </div>
         </section>
 
