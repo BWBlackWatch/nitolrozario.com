@@ -24,17 +24,6 @@ const experience = [
     ],
   },
   {
-    role: "3D Generalist (Contract)",
-    org: "180RE Agency",
-    when: "Jun 2024 – Dec 2026",
-    where: "Remote (Toronto, Canada)",
-    points: [
-      "Developed large-scale CGI proof-of-concepts for fulfillment centers and logistics hubs for enterprise clients",
-      "Integrated photorealistic 3D renders into live-action drone footage for project proposals",
-      "Designed, rigged and animated automated warehouse machinery in virtual environments to validate logistics workflows before construction",
-    ],
-  },
-  {
     role: "Design Executive",
     org: "Olik Studio",
     when: "Jan 2025 – Jan 2026",
@@ -43,6 +32,17 @@ const experience = [
       "Produced 3D product animations and technical explainer videos for industrial brands",
       "Rigged and keyframe-animated objects for cinematic productions and advertisements",
       "Designed environments and spaces for in-house game development and 3D short films",
+    ],
+  },
+  {
+    role: "3D Generalist (Contract)",
+    org: "180RE Agency",
+    when: "Jun 2024 – Dec 2026",
+    where: "Remote (Toronto, Canada)",
+    points: [
+      "Developed large-scale CGI proof-of-concepts for fulfillment centers and logistics hubs for enterprise clients",
+      "Integrated photorealistic 3D renders into live-action drone footage for project proposals",
+      "Designed, rigged and animated automated warehouse machinery in virtual environments to validate logistics workflows before construction",
     ],
   },
   {
