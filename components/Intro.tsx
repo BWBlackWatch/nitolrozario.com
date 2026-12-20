@@ -4,9 +4,32 @@ import { useEffect, useState } from "react";
 
 type Phase = "start" | "in" | "out" | "leaving" | "done";
 
+const SEEN_KEY = "nvr-intro-seen";
+// Set once the intro has played, so moving between pages doesn't replay it.
+let playedThisVisit = false;
+
+function alreadySeen() {
+  if (playedThisVisit) return true;
+  try {
+    return sessionStorage.getItem(SEEN_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function markSeen() {
+  playedThisVisit = true;
+  try {
+    sessionStorage.setItem(SEEN_KEY, "1");
+  } catch {}
+}
+
 // Full-screen "NVR" letters that rise in, rise out, then the panel slides up.
 export default function Intro() {
-  const [phase, setPhase] = useState<Phase>("start");
+  const [phase, setPhase] = useState<Phase>(() =>
+    playedThisVisit ? "done" : "start",
+  );
+  const [replay, setReplay] = useState(false);
 
   useEffect(() => {
     const play = () => {
@@ -19,10 +42,19 @@ export default function Intro() {
       ];
       return () => timers.forEach(clearTimeout);
     };
-    let cancel = play();
+    // Play only on the first load of the site in this visit.
+    let cancel = () => {};
+    if (alreadySeen()) {
+      const t = setTimeout(() => setPhase("done"), 0);
+      cancel = () => clearTimeout(t);
+    } else {
+      markSeen();
+      cancel = play();
+    }
     const onReplay = () => {
       cancel();
       window.scrollTo({ top: 0 });
+      setReplay(true);
       cancel = play();
     };
     window.addEventListener("nvr:replay-intro", onReplay);
@@ -36,6 +68,7 @@ export default function Intro() {
 
   const cls = [
     "intro",
+    replay ? "is-replay" : "",
     phase === "in" ? "is-in" : "",
     phase === "out" || phase === "leaving" ? "is-out" : "",
     phase === "leaving" ? "is-leaving" : "",

@@ -45,7 +45,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${archivo.variable} ${inter.variable}`}>
+    <html
+      lang="en"
+      className={`${archivo.variable} ${inter.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        {/* Hide the NVR intro before first paint if it already played this visit. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(sessionStorage.getItem('nvr-intro-seen'))document.documentElement.classList.add('intro-seen')}catch(e){}",
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
