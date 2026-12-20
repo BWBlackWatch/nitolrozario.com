@@ -38,7 +38,7 @@ const experience = [
     role: "Design Executive",
     org: "Olik Studio",
     when: "Jan 2025 – Jan 2026",
-    where: "Full-time, remote (Dhaka, Bangladesh)",
+    where: "Full-time (Dhaka, Bangladesh)",
     points: [
       "Produced 3D product animations and technical explainer videos for industrial brands",
       "Rigged and keyframe-animated objects for cinematic productions and advertisements",
