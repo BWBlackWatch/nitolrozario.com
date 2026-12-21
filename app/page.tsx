@@ -147,8 +147,7 @@ export default function HomePage() {
               <p className="m-0 max-w-[60ch] text-[20px] leading-[1.55] md:text-[22px]">
                 I&rsquo;m Nitol Vincent Rozario, a 3D artist who trained as an
                 architect. I build CG sets, product animation, technical
-                explainers and VFX for ad campaigns and brands from Bangladesh
-                to Canada. I&rsquo;m now studying Interactive Media (M.Sc.) at TH
+                explainers and VFX for ad campaigns and brands. I&rsquo;m now studying Interactive Media (M.Sc.) at TH
                 Brandenburg, and I&rsquo;m open to full-time and Werkstudent
                 roles in Berlin, Potsdam or remote.
               </p>

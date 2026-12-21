@@ -37,7 +37,7 @@ const experience = [
   {
     role: "3D Generalist (Contract)",
     org: "180RE Agency",
-    when: "Jun 2024 – Dec 2026",
+    when: "Jun 2024 – Jan 2026",
     where: "Remote (Toronto, Canada)",
     points: [
       "Developed large-scale CGI proof-of-concepts for fulfillment centers and logistics hubs for enterprise clients",
