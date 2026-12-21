@@ -301,6 +301,7 @@ export const projectsData = {
       ],
       "cover_color": "#8FB3D9",
       "featured_image": "/media/bkash-tour-travel/poster.jpg",
+      "loop": "/media/bkash-tour-travel/loop.mp4",
       "stills": [
         "/media/bkash-tour-travel/still-1.jpg",
         "/media/bkash-tour-travel/still-2.jpg",
@@ -630,6 +631,7 @@ export const projectsData = {
       ],
       "cover_color": "#C8A96E",
       "featured_image": "/media/bkash-eid-festival/poster.jpg",
+      "loop": "/media/bkash-eid-festival/loop.mp4",
       "slides": [
         {
           "title": "Brief",
@@ -978,6 +980,7 @@ export const projectsData = {
       ],
       "cover_color": "#4A8C5C",
       "featured_image": "/media/saladology-debut/poster.jpg",
+      "loop": "/media/saladology-debut/loop.mp4",
       "stills": [
         "/media/saladology-debut/still-1.jpg",
         "/media/saladology-debut/still-2.jpg",
