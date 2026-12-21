@@ -8,6 +8,9 @@ export interface Artwork {
   /** Clay or blockout render shown next to the final image */
   breakdown?: string;
   video?: string;
+  /** Image size in pixels, so the grid keeps its height before images load */
+  width?: number;
+  height?: number;
 }
 
 // Masonry grid of personal artworks. A click opens the piece in a popup,
@@ -42,6 +45,8 @@ export default function PersonalWork({ items }: { items: Artwork[] }) {
               <img
                 src={a.image}
                 alt=""
+                width={a.width}
+                height={a.height}
                 loading="lazy"
                 className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
               />

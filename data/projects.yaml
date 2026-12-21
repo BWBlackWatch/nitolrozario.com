@@ -1004,32 +1004,58 @@ personal:
 - title: Breach
   image: /media/personal/breach.jpg
   breakdown: /media/personal/breach-clay.jpg
+  width: 1600
+  height: 683
 - title: KinG
   image: /media/personal/king.jpg
   breakdown: /media/personal/king-blockout.jpg
+  width: 1600
+  height: 707
 - title: Night Light
   image: /media/personal/night-light.jpg
   breakdown: /media/personal/night-light-clay.jpg
+  width: 1280
+  height: 1800
 - title: Spire
   image: /media/personal/spire.jpg
+  width: 1440
+  height: 1800
 - title: Dustbringer
   image: /media/personal/dustbringer.jpg
   breakdown: /media/personal/dustbringer-clay.jpg
+  width: 1350
+  height: 1800
 - title: Surge
   image: /media/personal/surge.jpg
   breakdown: /media/personal/surge-clay.jpg
+  width: 1600
+  height: 900
 - title: Isle de float
   image: /media/personal/isle-de-float.jpg
+  width: 1600
+  height: 1073
 - title: Ancient Egypt
   image: /media/personal/ancient-egypt.jpg
+  width: 1350
+  height: 1800
 - title: Desolate
   image: /media/personal/desolate.jpg
+  width: 1600
+  height: 900
 - title: Gateway
   image: /media/personal/gateway.jpg
+  width: 1600
+  height: 1379
 - title: Portal
   image: /media/personal/portal.jpg
+  width: 1462
+  height: 1800
 - title: Astro
   image: /media/personal/astro.jpg
+  width: 1000
+  height: 1200
 - title: Across Delta
   image: /media/personal/across-delta.jpg
   video: /media/personal/across-delta.mp4
+  width: 1600
+  height: 676
