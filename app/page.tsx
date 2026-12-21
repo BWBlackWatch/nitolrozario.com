@@ -14,7 +14,7 @@ import { projectsData } from "@/data/projects";
 // Link preview (WhatsApp, Messenger, LinkedIn) for the home page only.
 const shareTitle = "Nitol Vincent Rozario — 3D Artist";
 const shareDescription =
-  "3D artist for film, ads and products, based near Berlin. CG sets, product animation, explainers and VFX.";
+  "3D artist for film, ads and products, based in Berlin. CG sets, product animation, explainers and VFX.";
 
 export const metadata: Metadata = {
   openGraph: {
@@ -92,7 +92,7 @@ export default function HomePage() {
               Rozario
             </h1>
             <p className="m-0 mt-5 max-w-[34ch] text-[20px] leading-[1.4] md:text-[25px]">
-              3D artist for product films, CG environments and VFX, based near
+              3D artist for product films, CG environments and VFX, based in
               Berlin.
             </p>
             <ShowreelButton src="/media/showreel.mp4" poster="/media/showreel-poster.jpg" />

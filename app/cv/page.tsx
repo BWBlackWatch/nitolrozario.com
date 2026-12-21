@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "CV — Nitol Vincent Rozario",
   description:
-    "CV of Nitol Vincent Rozario, 3D generalist and CGI artist based near Berlin.",
+    "CV of Nitol Vincent Rozario, 3D generalist and CGI artist based in Berlin.",
 };
 
 const experience = [
@@ -118,7 +118,7 @@ export default function CvPage() {
             Advertising, product and technical animation, GenAI and motion capture
           </p>
           <p className="m-0 mt-4 max-w-[680px] text-[15px] text-[color:var(--muted-dark)]">
-            Based near Berlin (Brandenburg an der Havel). Open to Werkstudent and
+            Based in Berlin. Open to Werkstudent and
             full-time roles in Berlin, Potsdam or remote.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
@@ -140,7 +140,7 @@ export default function CvPage() {
 
         <Section title="Profile">
           <p className="m-0 max-w-[680px] text-[17px] leading-[1.6]">
-            I&rsquo;m a 3D generalist based near Berlin, working across
+            I&rsquo;m a 3D generalist based in Berlin, working across
             advertising, film and technical animation. I trained as an architect
             before moving into CGI, and that background still shapes how I handle
             space, light and composition. I work across the pipeline, from
