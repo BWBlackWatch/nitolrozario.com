@@ -19,6 +19,7 @@ const description =
   "Portfolio of Nitol Vincent Rozario (NVR): 3D artist for film, ads and products, based near Berlin. CG sets, product animation, explainers and VFX.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://nitolrozario.com"),
   title: "Nitol Vincent Rozario — 3D Artist",
   description,
   keywords: [
