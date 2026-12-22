@@ -1515,7 +1515,7 @@ export const projectsData = {
       "loop": "/media/funtastic-energy-biscuit/loop.mp4",
       "poster": "/media/funtastic-energy-biscuit/final-1.jpg",
       "length": "15s",
-      "role": "CG Environment, Set Extension, Vertical Edit",
+      "role": "CG Environment, Set Extension, Camera Tracking, Vertical Edit",
       "platforms": [
         {
           "name": "Facebook",
