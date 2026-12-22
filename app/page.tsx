@@ -123,7 +123,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Social reels */}
+        {/* Socials */}
         <section
           id="social"
           aria-labelledby="social-h"
@@ -131,7 +131,7 @@ export default function HomePage() {
         >
           <div className="mx-auto max-w-[1440px] px-5 pb-20 pt-20 md:px-10 md:pt-28">
             <h2 id="social-h" className="heading m-0 text-[31px] md:text-[39px]">
-              Social &amp; Motion
+              Socials
             </h2>
             <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
               Vertical cut-downs for bKash&apos;s Eid and Tour &amp; Travel campaigns, posted as Reels on
