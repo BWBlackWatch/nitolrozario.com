@@ -1511,12 +1511,22 @@ export const projectsData = {
   ],
   "social": [
     {
+      "title": "Funtastic Hebby Energy",
+      "link": "https://www.facebook.com/reel/1389571785526889",
+      "loop": "/media/funtastic-energy-biscuit/loop.mp4",
+      "poster": "/media/funtastic-energy-biscuit/final-1.jpg",
+      "length": "15s",
+      "plays": "129M",
+      "role": "CG Environment, Set Extension, Vertical Edit"
+    },
+    {
       "title": "bKash Eid Offers",
       "link": "https://www.facebook.com/reel/4414251318831268",
       "loop": "/media/social/reel-01.mp4",
       "poster": "/media/social/reel-01.jpg",
       "length": "10s",
-      "plays": "32M"
+      "plays": "32M",
+      "role": "AI Environments, Rotoscoping, Vertical Edit"
     },
     {
       "title": "bKash Tour & Travel",
@@ -1524,15 +1534,8 @@ export const projectsData = {
       "loop": "/media/social/reel-02.mp4",
       "poster": "/media/social/reel-02.jpg",
       "length": "36s",
-      "plays": "26M"
-    },
-    {
-      "title": "bKash Tour & Travel",
-      "link": "https://www.facebook.com/reel/2051303955628789",
-      "loop": "/media/social/reel-03.mp4",
-      "poster": "/media/social/reel-03.jpg",
-      "length": "36s",
-      "plays": "15M"
+      "plays": "41M",
+      "role": "CG Airplane, AI Environments, Tracking, Vertical Edit"
     },
     {
       "title": "bKash Tour & Travel",
@@ -1540,7 +1543,17 @@ export const projectsData = {
       "loop": "/media/social/reel-04.mp4",
       "poster": "/media/social/reel-04.jpg",
       "length": "34s",
-      "plays": "1.4M"
+      "plays": "1.4M",
+      "role": "CG Airplane, AI Environments, Tracking, Vertical Edit"
+    },
+    {
+      "title": "Shahjalal Snacks",
+      "link": "https://www.facebook.com/reel/301085709700529",
+      "loop": "/media/shahjalal-snacks-rebranding/loop.mp4",
+      "poster": "/media/shahjalal-snacks-rebranding/film-poster.jpg",
+      "length": "43s",
+      "plays": "856K",
+      "role": "Product Modeling, Animation, Rendering, Vertical Edit"
     },
     {
       "title": "bKash Tour & Travel",
@@ -1548,7 +1561,8 @@ export const projectsData = {
       "loop": "/media/social/reel-05.mp4",
       "poster": "/media/social/reel-05.jpg",
       "length": "22s",
-      "plays": "852K"
+      "plays": "852K",
+      "role": "CG Airplane, AI Environments, Tracking, Vertical Edit"
     },
     {
       "title": "bKash Eid Greeting",
@@ -1556,7 +1570,8 @@ export const projectsData = {
       "loop": "/media/social/reel-06.mp4",
       "poster": "/media/social/reel-06.jpg",
       "length": "10s",
-      "plays": "55K"
+      "plays": "55K",
+      "role": "AI Environments, Rotoscoping, Vertical Edit"
     }
   ]
 };

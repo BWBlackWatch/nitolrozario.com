@@ -49,7 +49,7 @@ const services = [
 
 const tools = ["Blender", "Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Higgsfield (Kling, Seedance)", "Nano Banana", "SynthEyes", "Gaea", "DaVinci Resolve"];
 
-type Reel = { title: string; link: string; loop: string; poster: string; length: string; plays: string };
+type Reel = { title: string; link: string; loop: string; poster: string; length: string; plays: string; role: string };
 
 function Card({ p, large = false }: { p: Project; large?: boolean }) {
   return (
@@ -134,10 +134,11 @@ export default function HomePage() {
               Socials
             </h2>
             <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
-              Vertical cut-downs for bKash&apos;s Eid and Tour &amp; Travel campaigns, posted as Reels on
-              bKash&apos;s official page. Together they&apos;ve been played over 75 million times.
+              Vertical versions of ads I worked on for Akij, bKash and Shahjalal. We made the main
+              films first, then edited these for the brands&apos; Facebook pages. Together they&apos;ve
+              been played over 200 million times.
             </p>
-            <ul className="m-0 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 sm:grid-cols-3 xl:grid-cols-6">
+            <ul className="m-0 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 sm:grid-cols-4">
               {((projectsData as { social?: Reel[] }).social ?? []).map((r) => (
                 <li key={r.link}>
                   <a href={r.link} target="_blank" rel="noopener noreferrer" className="group block">
@@ -145,6 +146,9 @@ export default function HomePage() {
                       <LoopMedia loop={r.loop} poster={r.poster} hover />
                     </div>
                     <h3 className="heading m-0 mt-3 text-[17px]">{r.title}</h3>
+                    <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
+                      {r.role}
+                    </p>
                     <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
                       {r.plays} plays · {r.length} · Watch on Facebook ↗
                     </p>
