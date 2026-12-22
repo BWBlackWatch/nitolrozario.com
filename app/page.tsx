@@ -49,7 +49,14 @@ const services = [
 
 const tools = ["Blender", "Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Higgsfield (Kling, Seedance)", "Nano Banana", "SynthEyes", "Gaea", "DaVinci Resolve"];
 
-type Reel = { title: string; link: string; loop: string; poster: string; length: string; plays: string; role: string };
+type Reel = {
+  title: string;
+  loop: string;
+  poster: string;
+  length: string;
+  role: string;
+  platforms: { name: string; plays: string; link: string }[];
+};
 
 function Card({ p, large = false }: { p: Project; large?: boolean }) {
   return (
@@ -135,24 +142,30 @@ export default function HomePage() {
             </h2>
             <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
               Vertical versions of ads I worked on for Akij, bKash and Shahjalal. We made the main
-              films first, then edited these for the brands&apos; Facebook pages. Together they&apos;ve
-              been played over 200 million times.
+              films first, then edited these for the brands&apos; social pages. Together they have over
+              300 million views across Facebook, TikTok and Instagram.
             </p>
             <ul className="m-0 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 sm:grid-cols-4">
               {((projectsData as { social?: Reel[] }).social ?? []).map((r) => (
-                <li key={r.link}>
-                  <a href={r.link} target="_blank" rel="noopener noreferrer" className="group block">
+                <li key={r.platforms[0].link}>
+                  <a href={r.platforms[0].link} target="_blank" rel="noopener noreferrer" className="group block">
                     <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--frame)]">
                       <LoopMedia loop={r.loop} poster={r.poster} hover />
                     </div>
                     <h3 className="heading m-0 mt-3 text-[17px]">{r.title}</h3>
-                    <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
-                      {r.role}
-                    </p>
-                    <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
-                      {r.plays} plays · {r.length} · Watch on Facebook ↗
-                    </p>
                   </a>
+                  <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
+                    {r.role} · {r.length}
+                  </p>
+                  <ul className="m-0 mt-2 list-none p-0 text-[14px]">
+                    {r.platforms.map((pl) => (
+                      <li key={pl.name}>
+                        <a href={pl.link} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                          {pl.name} · {pl.plays} views ↗
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
                 </li>
               ))}
             </ul>

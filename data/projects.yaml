@@ -1079,51 +1079,80 @@ personal:
   height: 676
 social:
 - title: Funtastic Hebby Energy
-  link: https://www.facebook.com/reel/1389571785526889
   loop: /media/funtastic-energy-biscuit/loop.mp4
   poster: /media/funtastic-energy-biscuit/final-1.jpg
   length: 15s
-  plays: 129M
   role: CG Environment, Set Extension, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 129M
+    link: https://www.facebook.com/reel/1389571785526889
+  - name: TikTok
+    plays: 7.4M
+    link: https://www.tiktok.com/@funtasticbiscuits/video/7512049137928441089
 - title: bKash Eid Offers
-  link: https://www.facebook.com/reel/4414251318831268
   loop: /media/social/reel-01.mp4
   poster: /media/social/reel-01.jpg
   length: 10s
-  plays: 32M
   role: AI Environments, Rotoscoping, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 32M
+    link: https://www.facebook.com/reel/4414251318831268
+  - name: TikTok
+    plays: 58.3M
+    link: https://www.tiktok.com/@bkash/video/7634844622853786901
 - title: bKash Tour & Travel
-  link: https://www.facebook.com/reel/800289495965653
   loop: /media/social/reel-02.mp4
   poster: /media/social/reel-02.jpg
   length: 36s
-  plays: 41M
   role: CG Airplane, AI Environments, Tracking, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 41M
+    link: https://www.facebook.com/reel/800289495965653
+  - name: TikTok
+    plays: 39.4M
+    link: https://www.tiktok.com/@bkash/video/7564730628328000776
+  - name: Instagram
+    plays: 15M
+    link: https://www.instagram.com/reel/DRwUdCSgGxU/
 - title: bKash Tour & Travel
-  link: https://www.facebook.com/reel/2567615020266026
   loop: /media/social/reel-04.mp4
   poster: /media/social/reel-04.jpg
   length: 34s
-  plays: 1.4M
   role: CG Airplane, AI Environments, Tracking, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 1.4M
+    link: https://www.facebook.com/reel/2567615020266026
 - title: Shahjalal Snacks
-  link: https://www.facebook.com/reel/301085709700529
   loop: /media/shahjalal-snacks-rebranding/loop.mp4
   poster: /media/shahjalal-snacks-rebranding/film-poster.jpg
   length: 43s
-  plays: 856K
   role: Product Modeling, Animation, Rendering, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 856K
+    link: https://www.facebook.com/reel/301085709700529
 - title: bKash Tour & Travel
-  link: https://www.facebook.com/reel/1081374900605403
   loop: /media/social/reel-05.mp4
   poster: /media/social/reel-05.jpg
   length: 22s
-  plays: 852K
   role: CG Airplane, AI Environments, Tracking, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 852K
+    link: https://www.facebook.com/reel/1081374900605403
 - title: bKash Eid Greeting
-  link: https://www.facebook.com/reel/1720858579333212
   loop: /media/social/reel-06.mp4
   poster: /media/social/reel-06.jpg
   length: 10s
-  plays: 55K
   role: AI Environments, Rotoscoping, Vertical Edit
+  platforms:
+  - name: Facebook
+    plays: 55K
+    link: https://www.facebook.com/reel/1720858579333212
+  - name: TikTok
+    plays: 29.8K
+    link: https://www.tiktok.com/@bkash/video/7618994615349169425
