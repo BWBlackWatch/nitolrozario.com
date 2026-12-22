@@ -1646,6 +1646,25 @@ export const projectsData = {
           "link": "https://www.tiktok.com/@bkash/video/7618994615349169425"
         }
       ]
+    },
+    {
+      "title": "bKash Eid, a few days left",
+      "loop": "/media/social/reel-11.mp4",
+      "poster": "/media/social/reel-11.jpg",
+      "length": "10s",
+      "role": "AI Environments, Rotoscoping, Vertical Edit",
+      "platforms": [
+        {
+          "name": "Facebook",
+          "plays": "28K",
+          "link": "https://www.facebook.com/reel/799957585964106"
+        },
+        {
+          "name": "TikTok",
+          "plays": "13.8K",
+          "link": "https://www.tiktok.com/@bkash/video/7616707614654598417"
+        }
+      ]
     }
   ]
 };
