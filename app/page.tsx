@@ -47,7 +47,7 @@ const services = [
   "Architectural visualization",
 ];
 
-const tools = ["Blender", "Gaea", "After Effects", "DaVinci Resolve"];
+const tools = ["Blender", "Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Higgsfield (Kling, Seedance)", "Nano Banana", "SynthEyes", "Gaea", "DaVinci Resolve"];
 
 function Card({ p, large = false }: { p: Project; large?: boolean }) {
   return (

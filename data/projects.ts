@@ -3,6 +3,162 @@
 export const projectsData = {
   "projects": [
     {
+      "id": "bkash-eid-festival",
+      "title": "bKash Eid Offers",
+      "subtitle": "Live-action TVC in AI-generated shopping environments",
+      "type": "CGI / VFX / TVC",
+      "year": 2026,
+      "role": "3D Tracking, Environment Modeling, 3D Blocking, AI Asset Creation, AI Environments, Digital Set Dressing, Rotoscoping, Post-processing",
+      "client": "bKash Limited",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/e-Pf023WtUg",
+      "tags": [
+        "CGI",
+        "VFX",
+        "Rotoscoping",
+        "GenAI",
+        "Higgsfield"
+      ],
+      "cover_color": "#C8A96E",
+      "featured_image": "/media/bkash-eid-festival/poster.jpg",
+      "loop": "/media/bkash-eid-festival/loop.mp4",
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TVC for bKash's Eid offers. The cast was shot on set and composited into shopping streets and malls made with AI, guided by 3D blocking."
+        },
+        {
+          "title": "Greenscreen to digital set",
+          "subtitle": "Breakdown",
+          "featured": true,
+          "description": "The cast was shot on greenscreen, tracked and rotoscoped, then placed into shops that were modeled and blocked out in 3D and generated with AI, with AI-generated assets for set dressing.",
+          "figures": [
+            {
+              "src": "/media/bkash-eid-festival/greenscreen.jpg",
+              "alt": "bKash Eid: Greenscreen plate"
+            },
+            {
+              "src": "/media/bkash-eid-festival/set-blocking.jpg",
+              "alt": "bKash Eid: 3D blocking of the shop"
+            },
+            {
+              "src": "/media/bkash-eid-festival/shop-render.jpg",
+              "alt": "bKash Eid: AI-generated shop"
+            },
+            {
+              "src": "/media/bkash-eid-festival/roto.jpg",
+              "alt": "bKash Eid: Rotoscoped cast"
+            }
+          ]
+        },
+        {
+          "title": "AI end card",
+          "subtitle": "Higgsfield",
+          "featured": true,
+          "stack": true,
+          "description": "The closing city shot was generated entirely with AI and animated in Higgsfield.",
+          "figures": [
+            {
+              "src": "/media/bkash-eid-festival/city.jpg",
+              "alt": "bKash Eid end card: AI-generated city animated in Higgsfield"
+            }
+          ]
+        },
+        {
+          "subtitle": "Workflow",
+          "title": "Hybrid 3D and AI",
+          "description": "I modeled and blocked the environments out in Blender to guide the AI generation, then merged several generated looks over the meshes and animated them into seamless sets and transitions. It cut production time a lot."
+        },
+        {
+          "subtitle": "Compositing",
+          "title": "Rotoscoping",
+          "description": "I rotoscoped the cast out of the live-action plates so they could be placed into the digital environments."
+        }
+      ],
+      "stills": [
+        "/media/bkash-eid-festival/still-1.jpg",
+        "/media/bkash-eid-festival/still-2.jpg",
+        "/media/bkash-eid-festival/still-3.jpg"
+      ]
+    },
+    {
+      "id": "bkash-tour-travel",
+      "title": "bKash Tour & Travel Offers",
+      "subtitle": "Live-action TVC with a CG airplane and AI-generated environments",
+      "type": "CGI / VFX / TVC",
+      "year": 2025,
+      "role": "Set Extensions, CG Airplane Scene, Camera Tracking, Rotoscoping, AI Environments (Nano Banana, Higgsfield), GenAI Video",
+      "client": "bKash Limited",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "link": "https://youtu.be/L2p8qu4YknE",
+      "tags": [
+        "CGI",
+        "VFX",
+        "Rotoscoping",
+        "GenAI",
+        "Higgsfield"
+      ],
+      "cover_color": "#8FB3D9",
+      "featured_image": "/media/bkash-tour-travel/poster.jpg",
+      "loop": "/media/bkash-tour-travel/loop.mp4",
+      "stills": [
+        "/media/bkash-tour-travel/still-1.jpg",
+        "/media/bkash-tour-travel/still-2.jpg",
+        "/media/bkash-tour-travel/still-3.jpg",
+        "/media/bkash-tour-travel/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set, rotoscoped and camera-tracked, then placed into a CG airplane scene and AI-generated environments."
+        },
+        {
+          "title": "Camera tracking",
+          "subtitle": "SynthEyes",
+          "featured": true,
+          "stack": true,
+          "description": "Every live-action shot was camera-tracked in SynthEyes so the cast locks into the CG and AI-generated environments.",
+          "figures": [
+            {
+              "src": "/media/bkash-tour-travel/camera-tracking.jpg",
+              "alt": "Camera tracking a cabin shot in SynthEyes"
+            }
+          ]
+        },
+        {
+          "title": "From plate to final",
+          "subtitle": "Breakdown",
+          "featured": true,
+          "description": "Bluescreen plates and Photoshop clean plates, 3D blocking that guides the AI generation, the CG plane in Blender, and the cabin made with Nano Banana and Higgsfield.",
+          "figures": [
+            {
+              "src": "/media/bkash-tour-travel/bluescreen.jpg",
+              "alt": "bKash Tour: Bluescreen plate"
+            },
+            {
+              "src": "/media/bkash-tour-travel/clouds-matte.jpg",
+              "alt": "bKash Tour: Cloudscape"
+            },
+            {
+              "src": "/media/bkash-tour-travel/plane-blender.jpg",
+              "alt": "bKash Tour: CG airplane in Blender"
+            },
+            {
+              "src": "/media/bkash-tour-travel/cabin-set.jpg",
+              "alt": "bKash Tour: 3D blocking for the AI cabin"
+            }
+          ]
+        },
+        {
+          "subtitle": "My part",
+          "title": "Set extensions, CG plane and AI environments",
+          "description": "I made the set extensions, built the CG airplane scene in Blender, tracked the camera on each shot and rotoscoped every character out of the plates. The cabin interior and the other environments were made with AI: 3D blocking guided the generation, then Nano Banana and Higgsfield created and animated them. I also made GenAI video from the composited footage for the transitions."
+        }
+      ]
+    },
+    {
       "id": "vue-gaming-tv",
       "title": "The VUE Gaming TV",
       "subtitle": "Cinematic gaming TV commercial",
@@ -55,10 +211,10 @@ export const projectsData = {
     {
       "id": "funtastic-energy-biscuit",
       "title": "Funtastic Hebby Energy Biscuits",
-      "subtitle": "Comedic TVC, fully CG desert set and virtual production",
+      "subtitle": "Comedic TVC with a CG desert set and virtual production",
       "type": "CGI / TVC",
       "year": 2025,
-      "role": "3D Scanning, Set Extension, CG Environment, Rotoscoping, Camera Tracking",
+      "role": "3D Scanning, Set Extension, CG Environment, AI-assisted Background, Rotoscoping, Camera Tracking",
       "client": "Akij Bakers Limited",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",
@@ -67,7 +223,8 @@ export const projectsData = {
         "CGI",
         "TVC",
         "Environment Design",
-        "Compositing"
+        "Compositing",
+        "GenAI"
       ],
       "cover_color": "#C49A6C",
       "featured_image": "/media/funtastic-energy-biscuit/final-1.jpg",
@@ -75,7 +232,7 @@ export const projectsData = {
       "slides": [
         {
           "title": "Brief",
-          "description": "A comedic TVC for Akij's new energy biscuit. The live-action cast was shot on greenscreen and placed into a fully digital desert world, a complete virtual production."
+          "description": "A comedic TVC for Akij's new energy biscuit, made by a team. The live-action cast was shot on greenscreen and placed into a digital desert world built in 3D, a complete virtual production. I did the environment work."
         },
         {
           "subtitle": "3D scanning",
@@ -105,7 +262,7 @@ export const projectsData = {
           "subtitle": "CG environment",
           "title": "Building the desert",
           "featured": true,
-          "description": "The landscape, set, vehicles and towers were built in 3D. The terrain was generated in Gaea, then laid out and rendered in Blender Cycles.",
+          "description": "The landscape, set, vehicles and towers were built in 3D. The terrain was generated in Gaea, then laid out and rendered in Blender Cycles, and I used AI-generated imagery to help build the background environment.",
           "figures": [
             {
               "src": "/media/funtastic-energy-biscuit/set-1.jpg",
@@ -129,7 +286,7 @@ export const projectsData = {
           "subtitle": "Set extension",
           "title": "From greenscreen to desert",
           "featured": true,
-          "description": "I camera-tracked and rotoscoped the greenscreen plates, then extended them into the CG desert.",
+          "description": "I camera-tracked and rotoscoped the greenscreen plates, then extended them into the CG desert. Some scene transitions were made with AI.",
           "figures": [
             {
               "src": "/media/funtastic-energy-biscuit/comp-1.jpg",
@@ -176,12 +333,45 @@ export const projectsData = {
       ]
     },
     {
+      "id": "sunbit-dishwash",
+      "title": "Sunbit Magical Dishwash",
+      "subtitle": "TVC with CG product shots and an AI grease-wipe effect",
+      "type": "CGI / TVC",
+      "year": 2025,
+      "role": "CG Product Shots, Liquid & Particle FX, AI-assisted Environments, AI Wipe Effect, Compositing",
+      "client": "Sunbit",
+      "location": "Remote",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "TVC",
+        "FX",
+        "GenAI"
+      ],
+      "cover_color": "#3B8FC4",
+      "film": "/media/sunbit-dishwash/film.mp4",
+      "featured_image": "/media/sunbit-dishwash/poster.jpg",
+      "loop": "/media/sunbit-dishwash/loop.mp4",
+      "stills": [
+        "/media/sunbit-dishwash/still-1.jpg",
+        "/media/sunbit-dishwash/still-2.jpg",
+        "/media/sunbit-dishwash/still-3.jpg",
+        "/media/sunbit-dishwash/still-4.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A TV commercial for Sunbit dishwashing liquid. Live-action kitchen scenes cut to CG product moments: the bottle with \"smart sparkling technology\", lemon and bubbles underwater, and grease breaking down. The wipe where the grease clears was made with AI, and I used AI to help create the environments."
+        }
+      ]
+    },
+    {
       "id": "shrabon-rebellion",
       "title": "Shrabon Rebellion",
       "subtitle": "Stylized 3D Animated Short — Selected Scenes",
       "type": "Animated Short Film",
       "year": 2026,
-      "role": "Solo — Direction, 3D Modeling, Environment, Animation, Shading, Lighting & Rendering",
+      "role": "Solo — Direction, AI Storyboarding, 3D Modeling, Environment, Animation, Shading, Lighting & Rendering",
       "client": "Personal",
       "location": "Dhaka, Bangladesh",
       "status": "Completed",
@@ -190,7 +380,8 @@ export const projectsData = {
         "Stylized Shading",
         "Direction",
         "Environment",
-        "Blender"
+        "Blender",
+        "GenAI"
       ],
       "cover_color": "#6B1218",
       "film": "/media/shrabon-rebellion/film.mp4",
@@ -205,7 +396,7 @@ export const projectsData = {
       "slides": [
         {
           "title": "Brief",
-          "description": "A self-directed stylized 3D animated short, built solo from blockout and modeling through animation, graphic shading, lighting and final render. This reel collects selected scenes alongside raw viewport passes."
+          "description": "A self-directed stylized 3D animated short, built solo from AI-assisted stylized storyboards and blockout through modeling, animation, graphic shading, lighting and final render. This reel collects selected scenes alongside raw viewport passes."
         },
         {
           "title": "Viewport to final",
@@ -228,6 +419,54 @@ export const projectsData = {
             {
               "src": "/media/shrabon-rebellion/truck-final.jpg",
               "alt": "Shrabon Rebellion police pickup night scene final stylized render"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oasis-tale",
+      "title": "Oasis Tale",
+      "subtitle": "Hospice for the terminally ill, shortlisted in a Buildner competition",
+      "type": "Architecture / Visualization",
+      "year": 2026,
+      "role": "3D Modeling, Environment Creation (Urban & Rural), Rendering, AI-enhanced Post-processing",
+      "client": "Buildner competition (shortlist)",
+      "location": "Dhaka, Bangladesh",
+      "status": "Completed",
+      "tags": [
+        "Architecture",
+        "Visualization",
+        "GenAI"
+      ],
+      "cover_color": "#8A7A55",
+      "featured_image": "/media/oasis-tale/aerial.jpg",
+      "stills": [
+        "/media/oasis-tale/aerial.jpg",
+        "/media/oasis-tale/site.jpg",
+        "/media/oasis-tale/garden.jpg",
+        "/media/oasis-tale/mound.jpg",
+        "/media/oasis-tale/pavilion.jpg",
+        "/media/oasis-tale/library.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A hospice that puts dignity, community and emotional well-being next to clinical care. Rural patients who come to Dhaka for treatment find the city's noise and crowds isolating, so the design is a sunken sanctuary that recreates the landscape and rhythms of a Bengal village inside a protected delta garden."
+        },
+        {
+          "title": "A village under the city",
+          "subtitle": "Environment",
+          "featured": true,
+          "description": "The urban block and the rural village were both built as full 3D environments, then enhanced with AI, so the garden reads as a calm world cut into the dense city.",
+          "figures": [
+            {
+              "src": "/media/oasis-tale/site.jpg",
+              "alt": "Oasis Tale site"
+            },
+            {
+              "src": "/media/oasis-tale/garden.jpg",
+              "alt": "Oasis Tale garden"
             }
           ]
         }
@@ -279,81 +518,6 @@ export const projectsData = {
           "title": "Unboxing film",
           "subtitle": "Lifestyle",
           "description": "A full interior set built around the packaging, so the router lands in a home context with the box, phone and accessories."
-        }
-      ]
-    },
-    {
-      "id": "bkash-tour-travel",
-      "title": "bKash Tour & Travel Offers",
-      "subtitle": "Live-action TVC with CG airplane and cloudscape",
-      "type": "CGI / VFX / TVC",
-      "year": 2025,
-      "role": "Set Extensions, CG Airplane Scene, Rotoscoping, GenAI Video",
-      "client": "bKash Limited",
-      "location": "Dhaka, Bangladesh",
-      "status": "Completed",
-      "link": "https://youtu.be/L2p8qu4YknE",
-      "tags": [
-        "CGI",
-        "VFX",
-        "Rotoscoping",
-        "GenAI"
-      ],
-      "cover_color": "#8FB3D9",
-      "featured_image": "/media/bkash-tour-travel/poster.jpg",
-      "loop": "/media/bkash-tour-travel/loop.mp4",
-      "stills": [
-        "/media/bkash-tour-travel/still-1.jpg",
-        "/media/bkash-tour-travel/still-2.jpg",
-        "/media/bkash-tour-travel/still-3.jpg",
-        "/media/bkash-tour-travel/still-4.jpg"
-      ],
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A TVC for bKash's seasonal offers for tourists and travelers. The cast was shot on set and placed into a 3D airplane cabin, a cloudscape and a hotel lobby."
-        },
-        {
-          "title": "Camera tracking",
-          "subtitle": "SynthEyes",
-          "featured": true,
-          "stack": true,
-          "description": "Every live-action shot was camera-tracked in SynthEyes so the CG cabin, plane and clouds lock to the footage.",
-          "figures": [
-            {
-              "src": "/media/bkash-tour-travel/camera-tracking.jpg",
-              "alt": "Camera tracking a cabin shot in SynthEyes"
-            }
-          ]
-        },
-        {
-          "title": "From plate to final",
-          "subtitle": "Breakdown",
-          "featured": true,
-          "description": "Bluescreen plates, Photoshop clean plates and matte paintings, the CG plane in Blender, and the 3D cabin set.",
-          "figures": [
-            {
-              "src": "/media/bkash-tour-travel/bluescreen.jpg",
-              "alt": "bKash Tour breakdown bluescreen"
-            },
-            {
-              "src": "/media/bkash-tour-travel/clouds-matte.jpg",
-              "alt": "bKash Tour breakdown clouds matte"
-            },
-            {
-              "src": "/media/bkash-tour-travel/plane-blender.jpg",
-              "alt": "bKash Tour breakdown plane blender"
-            },
-            {
-              "src": "/media/bkash-tour-travel/cabin-set.jpg",
-              "alt": "bKash Tour breakdown cabin set"
-            }
-          ]
-        },
-        {
-          "subtitle": "My part",
-          "title": "Set extensions and the CG airplane",
-          "description": "I made the set extensions and the CG airplane scene, with the plane, clouds and cabin interior modeled and rendered in Blender. I rotoscoped every shot and made GenAI video from the composited footage for the transitions."
         }
       ]
     },
@@ -609,104 +773,6 @@ export const projectsData = {
           "title": "Breakdown",
           "subtitle": "Process",
           "description": "Blockout to final: layout, modeling, lighting and the finished shots side by side."
-        }
-      ]
-    },
-    {
-      "id": "bkash-eid-festival",
-      "title": "bKash Eid Offers",
-      "subtitle": "Hybrid 3D and GenAI shopping environment",
-      "type": "CGI / VFX / TVC",
-      "year": 2026,
-      "role": "3D Tracking, Environment Modeling, AI Asset Creation, Digital Set Dressing, Rotoscoping, Post-processing",
-      "client": "bKash Limited",
-      "location": "Dhaka, Bangladesh",
-      "status": "Completed",
-      "link": "https://youtu.be/e-Pf023WtUg",
-      "tags": [
-        "CGI",
-        "VFX",
-        "Rotoscoping",
-        "GenAI"
-      ],
-      "cover_color": "#C8A96E",
-      "featured_image": "/media/bkash-eid-festival/poster.jpg",
-      "loop": "/media/bkash-eid-festival/loop.mp4",
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A TVC for bKash's Eid offers. The cast was shot on set and composited into shopping streets and malls built with a hybrid 3D and GenAI workflow."
-        },
-        {
-          "title": "Greenscreen to digital set",
-          "subtitle": "Breakdown",
-          "featured": true,
-          "description": "The cast was shot on greenscreen, tracked, and rotoscoped, then placed into shops blocked out and rendered in Blender, with AI-generated assets for set dressing.",
-          "figures": [
-            {
-              "src": "/media/bkash-eid-festival/greenscreen.jpg",
-              "alt": "bKash Eid breakdown greenscreen"
-            },
-            {
-              "src": "/media/bkash-eid-festival/set-blocking.jpg",
-              "alt": "bKash Eid breakdown set blocking"
-            },
-            {
-              "src": "/media/bkash-eid-festival/shop-render.jpg",
-              "alt": "bKash Eid breakdown shop render"
-            },
-            {
-              "src": "/media/bkash-eid-festival/roto.jpg",
-              "alt": "bKash Eid breakdown roto"
-            }
-          ]
-        },
-        {
-          "subtitle": "Workflow",
-          "title": "Hybrid 3D and GenAI",
-          "description": "The environments were modeled in Blender, then several generated texture projections were merged over the meshes and animated to make seamless sets and transitions. It cut production time a lot."
-        },
-        {
-          "subtitle": "Compositing",
-          "title": "Rotoscoping",
-          "description": "I rotoscoped the cast out of the live-action plates so they could be placed into the digital environments. The end card is a 3D city built in Blender."
-        }
-      ],
-      "stills": [
-        "/media/bkash-eid-festival/still-1.jpg",
-        "/media/bkash-eid-festival/still-2.jpg",
-        "/media/bkash-eid-festival/still-3.jpg"
-      ]
-    },
-    {
-      "id": "sunbit-dishwash",
-      "title": "Sunbit Magical Dishwash",
-      "subtitle": "TVC with CG product and liquid shots",
-      "type": "CGI / TVC",
-      "year": 2025,
-      "role": "CG Product Shots, Liquid & Particle FX, Compositing",
-      "client": "Sunbit",
-      "location": "Remote",
-      "status": "Completed",
-      "tags": [
-        "CGI",
-        "TVC",
-        "FX"
-      ],
-      "cover_color": "#3B8FC4",
-      "film": "/media/sunbit-dishwash/film.mp4",
-      "featured_image": "/media/sunbit-dishwash/poster.jpg",
-      "loop": "/media/sunbit-dishwash/loop.mp4",
-      "stills": [
-        "/media/sunbit-dishwash/still-1.jpg",
-        "/media/sunbit-dishwash/still-2.jpg",
-        "/media/sunbit-dishwash/still-3.jpg",
-        "/media/sunbit-dishwash/still-4.jpg"
-      ],
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A TV commercial for Sunbit dishwashing liquid. Live-action kitchen scenes cut to CG product moments: the bottle with \"smart sparkling technology\", lemon and bubbles underwater, and grease breaking down."
         }
       ]
     },
@@ -1115,53 +1181,6 @@ export const projectsData = {
         "/media/crimson-strata/ext-6.jpg",
         "/media/crimson-strata/ext-7.jpg",
         "/media/crimson-strata/ext-8.jpg"
-      ]
-    },
-    {
-      "id": "oasis-tale",
-      "title": "Oasis Tale",
-      "subtitle": "Hospice for the terminally ill, shortlisted in a Buildner competition",
-      "type": "Architecture / Visualization",
-      "year": 2026,
-      "role": "3D Modeling, Environment Creation (Urban & Rural), Rendering & Post-processing",
-      "client": "Buildner competition (shortlist)",
-      "location": "Dhaka, Bangladesh",
-      "status": "Completed",
-      "tags": [
-        "Architecture",
-        "Visualization"
-      ],
-      "cover_color": "#8A7A55",
-      "featured_image": "/media/oasis-tale/aerial.jpg",
-      "stills": [
-        "/media/oasis-tale/aerial.jpg",
-        "/media/oasis-tale/site.jpg",
-        "/media/oasis-tale/garden.jpg",
-        "/media/oasis-tale/mound.jpg",
-        "/media/oasis-tale/pavilion.jpg",
-        "/media/oasis-tale/library.jpg"
-      ],
-      "slides": [
-        {
-          "title": "Brief",
-          "description": "A hospice that puts dignity, community and emotional well-being next to clinical care. Rural patients who come to Dhaka for treatment find the city's noise and crowds isolating, so the design is a sunken sanctuary that recreates the landscape and rhythms of a Bengal village inside a protected delta garden."
-        },
-        {
-          "title": "A village under the city",
-          "subtitle": "Environment",
-          "featured": true,
-          "description": "The urban block and the rural village were both built as full 3D environments, so the garden reads as a calm world cut into the dense city.",
-          "figures": [
-            {
-              "src": "/media/oasis-tale/site.jpg",
-              "alt": "Oasis Tale site"
-            },
-            {
-              "src": "/media/oasis-tale/garden.jpg",
-              "alt": "Oasis Tale garden"
-            }
-          ]
-        }
       ]
     },
     {
