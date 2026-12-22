@@ -49,6 +49,8 @@ const services = [
 
 const tools = ["Blender", "Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Higgsfield (Kling, Seedance)", "Nano Banana", "SynthEyes", "Gaea", "DaVinci Resolve"];
 
+type Reel = { title: string; link: string; loop: string; poster: string; length: string; plays: string };
+
 function Card({ p, large = false }: { p: Project; large?: boolean }) {
   return (
     <Link href={`/work/${p.id}`} className="group block">
@@ -118,6 +120,38 @@ export default function HomePage() {
             {rest.map((p) => (
               <Card key={p.id} p={p} />
             ))}
+          </div>
+        </section>
+
+        {/* Social reels */}
+        <section
+          id="social"
+          aria-labelledby="social-h"
+          className="border-t border-[color:var(--line-dark)]"
+        >
+          <div className="mx-auto max-w-[1440px] px-5 pb-20 pt-20 md:px-10 md:pt-28">
+            <h2 id="social-h" className="heading m-0 text-[31px] md:text-[39px]">
+              Social &amp; Motion
+            </h2>
+            <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
+              Vertical cut-downs for bKash&apos;s Eid and Tour &amp; Travel campaigns, posted as Reels on
+              bKash&apos;s official page. Together they&apos;ve been played over 75 million times.
+            </p>
+            <ul className="m-0 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 sm:grid-cols-3 xl:grid-cols-6">
+              {((projectsData as { social?: Reel[] }).social ?? []).map((r) => (
+                <li key={r.link}>
+                  <a href={r.link} target="_blank" rel="noopener noreferrer" className="group block">
+                    <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--frame)]">
+                      <LoopMedia loop={r.loop} poster={r.poster} hover />
+                    </div>
+                    <h3 className="heading m-0 mt-3 text-[17px]">{r.title}</h3>
+                    <p className="m-0 mt-1 text-[14px] text-[color:var(--muted-dark)]">
+                      {r.plays} plays · {r.length} · Watch on Facebook ↗
+                    </p>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

@@ -1508,5 +1508,55 @@ export const projectsData = {
       "width": 1600,
       "height": 676
     }
+  ],
+  "social": [
+    {
+      "title": "bKash Eid Offers",
+      "link": "https://www.facebook.com/reel/4414251318831268",
+      "loop": "/media/social/reel-01.mp4",
+      "poster": "/media/social/reel-01.jpg",
+      "length": "10s",
+      "plays": "32M"
+    },
+    {
+      "title": "bKash Tour & Travel",
+      "link": "https://www.facebook.com/reel/800289495965653",
+      "loop": "/media/social/reel-02.mp4",
+      "poster": "/media/social/reel-02.jpg",
+      "length": "36s",
+      "plays": "26M"
+    },
+    {
+      "title": "bKash Tour & Travel",
+      "link": "https://www.facebook.com/reel/2051303955628789",
+      "loop": "/media/social/reel-03.mp4",
+      "poster": "/media/social/reel-03.jpg",
+      "length": "36s",
+      "plays": "15M"
+    },
+    {
+      "title": "bKash Tour & Travel",
+      "link": "https://www.facebook.com/reel/2567615020266026",
+      "loop": "/media/social/reel-04.mp4",
+      "poster": "/media/social/reel-04.jpg",
+      "length": "34s",
+      "plays": "1.4M"
+    },
+    {
+      "title": "bKash Tour & Travel",
+      "link": "https://www.facebook.com/reel/1081374900605403",
+      "loop": "/media/social/reel-05.mp4",
+      "poster": "/media/social/reel-05.jpg",
+      "length": "22s",
+      "plays": "852K"
+    },
+    {
+      "title": "bKash Eid Greeting",
+      "link": "https://www.facebook.com/reel/1720858579333212",
+      "loop": "/media/social/reel-06.mp4",
+      "poster": "/media/social/reel-06.jpg",
+      "length": "10s",
+      "plays": "55K"
+    }
   ]
 };
