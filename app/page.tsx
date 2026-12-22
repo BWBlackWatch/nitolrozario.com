@@ -141,9 +141,10 @@ export default function HomePage() {
               Socials &amp; Reels
             </h2>
             <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
-              Vertical versions of ads I worked on for Akij, bKash and Shahjalal. We made the main
-              films first, then edited these for the brands&apos; social pages. Together they have over
-              300 million views across Facebook, TikTok and Instagram.
+              Reels and videos for social media in vertical format.
+              <br />
+              Over 300 million views for clients like bKash, Akij and Shahjalal, across Facebook, TikTok
+              and Instagram.
             </p>
             <ul className="m-0 grid list-none grid-cols-2 gap-x-5 gap-y-10 p-0 sm:grid-cols-4">
               {((projectsData as { social?: Reel[] }).social ?? []).map((r) => (
