@@ -67,7 +67,7 @@ const education = [
   {
     role: "Bachelor of Architecture (BArch)",
     org: "Rajshahi University of Engineering & Technology (RUET), Bangladesh",
-    when: "2018 – 2022",
+    when: "2018 – Jan 2025",
   },
 ];
 

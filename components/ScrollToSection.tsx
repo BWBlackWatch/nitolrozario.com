@@ -9,7 +9,8 @@ export default function ScrollToSection({ id }: { id: string }) {
   useEffect(() => {
     let stopped = false;
     const go = () => {
-      if (!stopped) document.getElementById(id)?.scrollIntoView({ block: "start" });
+      // "instant" overrides the site's smooth scrolling, which would glide down the whole page.
+      if (!stopped) document.getElementById(id)?.scrollIntoView({ block: "start", behavior: "instant" });
     };
     const stop = () => {
       stopped = true;
