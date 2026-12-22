@@ -208,7 +208,7 @@ export default function CvPage() {
         </Section>
 
         <Section title="Work">
-          <Link href="/#work" className="text-[16px] underline underline-offset-4">
+          <Link href="/work" className="text-[16px] underline underline-offset-4">
             See the projects
           </Link>
         </Section>

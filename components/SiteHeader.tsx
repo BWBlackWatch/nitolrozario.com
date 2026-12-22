@@ -15,11 +15,11 @@ export default function SiteHeader() {
           {site.name}
         </Link>
         <nav aria-label="Main" className="flex gap-4 text-[15px] sm:gap-6 md:gap-9 items-center [&>a]:flex [&>a]:min-h-11 [&>a]:items-center">
-          <Link href="/#work" className="max-sm:!hidden">Work</Link>
-          <Link href="/#social" className="max-sm:!hidden">Reels</Link>
-          <Link href="/#about" className="max-sm:!hidden">About</Link>
+          <Link href="/work" className="max-sm:!hidden">Work</Link>
+          <Link href="/reels" className="max-sm:!hidden">Reels</Link>
+          <Link href="/about" className="max-sm:!hidden">About</Link>
           <Link href="/cv">CV</Link>
-          <Link href="/#contact" className="btn-accent">Contact</Link>
+          <Link href="/contact" className="btn-accent">Contact</Link>
         </nav>
       </div>
     </header>

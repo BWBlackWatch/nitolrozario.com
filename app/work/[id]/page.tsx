@@ -55,7 +55,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
 
         <main id="main">
           <section className="pb-12 pt-12 md:pt-16">
-            <Link href="/#work" className="text-[13px] text-[color:var(--muted-dark)]">
+            <Link href="/work" className="text-[13px] text-[color:var(--muted-dark)]">
               All work
             </Link>
             <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-8">

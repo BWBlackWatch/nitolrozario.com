@@ -25,9 +25,10 @@ function markSeen() {
 }
 
 // Full-screen "NVR" letters that rise in, rise out, then the panel slides up.
-export default function Intro() {
+export default function Intro({ skip = false }: { skip?: boolean }) {
+  // skip: a section link like /reels opens straight on that section.
   const [phase, setPhase] = useState<Phase>(() =>
-    playedThisVisit ? "done" : "start",
+    skip || playedThisVisit ? "done" : "start",
   );
   const [replay, setReplay] = useState(false);
 
@@ -44,7 +45,7 @@ export default function Intro() {
     };
     // Play only on the first load of the site in this visit.
     let cancel = () => {};
-    if (alreadySeen()) {
+    if (skip || alreadySeen()) {
       const t = setTimeout(() => setPhase("done"), 0);
       cancel = () => clearTimeout(t);
     } else {
@@ -62,7 +63,7 @@ export default function Intro() {
       cancel();
       window.removeEventListener("nvr:replay-intro", onReplay);
     };
-  }, []);
+  }, [skip]);
 
   if (phase === "done") return null;
 
