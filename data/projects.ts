@@ -1515,17 +1515,12 @@ export const projectsData = {
       "loop": "/media/funtastic-energy-biscuit/loop.mp4",
       "poster": "/media/funtastic-energy-biscuit/final-1.jpg",
       "length": "15s",
-      "role": "CG Environment, Set Extension, Camera Tracking, Vertical Edit",
+      "role": "CG Environment, Set Extension, Vertical Edit",
       "platforms": [
         {
           "name": "Facebook",
           "plays": "129M",
           "link": "https://www.facebook.com/reel/1389571785526889"
-        },
-        {
-          "name": "Facebook (city cut)",
-          "plays": "7.9M",
-          "link": "https://www.facebook.com/reel/1813708829353896"
         },
         {
           "name": "TikTok",
@@ -1574,6 +1569,20 @@ export const projectsData = {
           "name": "Instagram",
           "plays": "15M",
           "link": "https://www.instagram.com/reel/DRwUdCSgGxU/"
+        }
+      ]
+    },
+    {
+      "title": "Funtastic Hebby Energy, city cut",
+      "loop": "/media/social/reel-10.mp4",
+      "poster": "/media/social/reel-10.jpg",
+      "length": "15s",
+      "role": "3D, Camera Tracking, Vertical Edit",
+      "platforms": [
+        {
+          "name": "Facebook",
+          "plays": "7.9M",
+          "link": "https://www.facebook.com/reel/1813708829353896"
         }
       ]
     },
