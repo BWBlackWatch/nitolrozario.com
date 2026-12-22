@@ -21,6 +21,7 @@ const experience = [
       "Lead design and animation on CGI commercials for clients such as VUE, bKash and Akij",
       "Build 3D environments, set extensions and product shots, from modeling to final comp",
       "Use GenAI and AI-assisted motion capture to speed up production",
+      "Funtastic Hebby TVC (Akij): Bronze, Film Craft, 14th Commward. I created the CG environment",
     ],
   },
   {

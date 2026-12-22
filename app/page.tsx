@@ -63,6 +63,7 @@ function Card({ p, large = false }: { p: Project; large?: boolean }) {
         <span className="label flex-none">{p.year}</span>
       </div>
       <p className="m-0 mt-1 text-[15px] text-[color:var(--muted-dark)]">{p.subtitle}</p>
+      {p.award && <p className="label m-0 mt-2">Award: {p.award}</p>}
     </Link>
   );
 }

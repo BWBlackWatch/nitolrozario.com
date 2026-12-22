@@ -45,6 +45,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
     ["Role", p.role],
     ["Type", p.type],
     ["Year", String(p.year)],
+    ...(p.award ? ([["Award", p.award]] as [string, string][]) : []),
   ];
 
   return (

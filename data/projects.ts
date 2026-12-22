@@ -232,7 +232,7 @@ export const projectsData = {
       "slides": [
         {
           "title": "Brief",
-          "description": "A comedic TVC for Akij's new energy biscuit, made by a team. The live-action cast was shot on greenscreen and placed into a digital desert world built in 3D, a complete virtual production. I did the environment work."
+          "description": "A comedic TVC for Akij's new energy biscuit, made by a team. The live-action cast was shot on greenscreen and placed into a digital desert world built in 3D, a complete virtual production. I did the environment work. The TVC won Bronze in Film Craft at the 14th Commward."
         },
         {
           "subtitle": "3D scanning",
@@ -330,7 +330,8 @@ export const projectsData = {
             }
           ]
         }
-      ]
+      ],
+      "award": "Bronze, Film Craft, 14th Commward (2025)"
     },
     {
       "id": "sunbit-dishwash",

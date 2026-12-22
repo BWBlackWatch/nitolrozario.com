@@ -35,6 +35,8 @@ export interface Project {
   stills?: string[];
   extra_films?: { src: string; poster?: string; title: string }[];
   hidden?: boolean;
+  /** Award the project won, shown on its card and page */
+  award?: string;
 }
 
 export function getProjects(): Project[] {
