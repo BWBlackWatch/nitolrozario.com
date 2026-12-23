@@ -58,7 +58,7 @@ export default function HomeView({ section }: { section?: string }) {
   return (
     <>
       <Intro skip={!!section} />
-      {section && <ScrollToSection id={section} />}
+      {section && <ScrollToSection />}
       <SiteHeader />
 
       <main id="main">
