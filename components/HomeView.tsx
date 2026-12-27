@@ -121,6 +121,12 @@ export default function HomeView({ section }: { section?: string }) {
                   <Card key={p.id} p={p} />
                 ))}
               </div>
+              <div className="mt-16">
+                <PersonalWork
+                  items={(projectsData as { archviz_gallery?: Artwork[] }).archviz_gallery ?? []}
+                  captions={false}
+                />
+              </div>
             </div>
           </section>
         )}

@@ -15,7 +15,8 @@ export interface Artwork {
 
 // Masonry grid of personal artworks. A click opens the piece in a popup,
 // with its clay/blockout breakdown when there is one, or the film.
-export default function PersonalWork({ items }: { items: Artwork[] }) {
+// captions={false} hides the titles, which then only serve screen readers.
+export default function PersonalWork({ items, captions = true }: { items: Artwork[]; captions?: boolean }) {
   const [open, setOpen] = useState<Artwork | null>(null);
   const [showBreakdown, setShowBreakdown] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -31,7 +32,7 @@ export default function PersonalWork({ items }: { items: Artwork[] }) {
     <>
       <ul className="m-0 list-none columns-1 gap-8 p-0 sm:columns-2 xl:columns-3">
         {items.map((a) => (
-          <li key={a.title} className="mb-10 break-inside-avoid">
+          <li key={a.title} className={`${captions ? "mb-10" : "mb-8"} break-inside-avoid`}>
             <button
               type="button"
               onClick={() => {
@@ -58,10 +59,12 @@ export default function PersonalWork({ items }: { items: Artwork[] }) {
                 </span>
               )}
             </button>
-            <div className="mt-3 flex items-baseline justify-between gap-6">
-              <h3 className="heading m-0 text-[20px]">{a.title}</h3>
-              {a.breakdown && <span className="label flex-none">+ breakdown</span>}
-            </div>
+            {captions && (
+              <div className="mt-3 flex items-baseline justify-between gap-6">
+                <h3 className="heading m-0 text-[20px]">{a.title}</h3>
+                {a.breakdown && <span className="label flex-none">+ breakdown</span>}
+              </div>
+            )}
           </li>
         ))}
       </ul>
@@ -79,7 +82,7 @@ export default function PersonalWork({ items }: { items: Artwork[] }) {
           <div className="relative mx-auto flex max-h-[96dvh] w-[min(92vw,1400px)] flex-col">
             <div className="mb-3 flex items-center justify-between gap-4">
               <div className="flex min-w-0 items-center gap-5">
-                <p className="m-0 truncate text-[15px] text-[color:var(--paper)]">{open.title}</p>
+                {captions && <p className="m-0 truncate text-[15px] text-[color:var(--paper)]">{open.title}</p>}
                 {open.breakdown && (
                   <div className="flex gap-1 text-[14px]" role="group" aria-label="View">
                     {[
