@@ -655,6 +655,39 @@ export const projectsData = {
       ]
     },
     {
+      "id": "fday-furniture",
+      "title": "FDay Furniture Lineup",
+      "subtitle": "Product film for a range of bar stools and tables",
+      "type": "CGI / Product Animation",
+      "year": 2025,
+      "role": "3D Modeling, Product Animation, Lighting & Rendering",
+      "client": "FDay",
+      "status": "Completed",
+      "tags": [
+        "CGI",
+        "Product Animation",
+        "Blender"
+      ],
+      "cover_color": "#5A4632",
+      "film": "/media/fday-furniture/film.mp4",
+      "featured_image": "/media/fday-furniture/film-poster.jpg",
+      "loop": "/media/fday-furniture/loop.mp4",
+      "stills": [
+        "/media/fday-furniture/still-1.jpg",
+        "/media/fday-furniture/still-2.jpg",
+        "/media/fday-furniture/still-3.jpg",
+        "/media/fday-furniture/still-4.jpg",
+        "/media/fday-furniture/still-5.jpg",
+        "/media/fday-furniture/still-6.jpg"
+      ],
+      "slides": [
+        {
+          "title": "Brief",
+          "description": "A product film for FDay bar stools and tables. The stools appear in three surreal settings, on still water, on tree stumps and in the desert. Close-ups then show the seats, wood grains and marble tops, and on-screen dimensions give the table sizes. Rooms build up from line drawings into finished interiors, from a living room to a kitchen island and a high-rise window."
+        }
+      ]
+    },
+    {
       "id": "sofa-frame",
       "title": "Recliner Sofa Frame",
       "subtitle": "Technical demo of a motorised lift frame",
