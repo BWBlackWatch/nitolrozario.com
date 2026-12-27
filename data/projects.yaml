@@ -459,7 +459,7 @@ projects:
   subtitle: Product film for a range of bar stools and tables
   type: CGI / Product Animation
   year: 2025
-  role: 3D Modeling, Product Animation, Lighting & Rendering
+  role: 'Full project: 3D Modeling, Product Animation, Lighting, Rendering & Edit'
   client: FDay
   status: Completed
   tags:
@@ -479,7 +479,7 @@ projects:
   - /media/fday-furniture/still-6.jpg
   slides:
   - title: Brief
-    description: A product film for FDay bar stools and tables. The stools appear in three surreal settings, on still water, on tree stumps and in the desert. Close-ups then show the seats, wood grains and marble tops, and on-screen dimensions give the table sizes. Rooms build up from line drawings into finished interiors, from a living room to a kitchen island and a high-rise window.
+    description: A product film for FDay bar stools and tables. The stools appear in three surreal settings, on still water, on tree stumps and in the desert. Close-ups then show the seats, wood grains and marble tops, and on-screen dimensions give the table sizes. Rooms build up from line drawings into finished interiors, from a living room to a kitchen island and a high-rise window. I made the whole film, from modeling to the final edit.
 - id: sofa-frame
   title: Recliner Sofa Frame
   subtitle: Technical demo of a motorised lift frame
