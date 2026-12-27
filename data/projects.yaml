@@ -785,6 +785,7 @@ projects:
     title: Character mocap and cleanup
     description: I worked on the character motion capture and cleaned up the animation for the people in the restaurant and farm scenes.
 - id: rockefeller-warehouse
+  section: archviz
   title: Rockefeller Warehouse Pitch
   subtitle: CG drone shots for a development pitch
   type: CGI / Architectural Visualization
@@ -812,6 +813,7 @@ projects:
   - title: Brief
     description: Two aerial drone shots of a proposed warehouse, set into a full CG suburban landscape with roads, trees and neighbouring buildings, for a development pitch.
 - id: crimson-strata
+  section: archviz
   title: Crimson Strata
   subtitle: Mixed-use residential condominium
   type: Architecture / Animation
@@ -869,6 +871,7 @@ projects:
   - /media/crimson-strata/ext-7.jpg
   - /media/crimson-strata/ext-8.jpg
 - id: riverside-concept
+  section: archviz
   title: RiverView Hotel
   subtitle: Architectural Concept Animation
   type: Architecture / Animation
@@ -893,6 +896,7 @@ projects:
   - title: Brief
     description: 'A diagram film for a riverside building: from the globe to the site, then step by step massing moves, staggered layout, terraces, airflow and planting.'
 - id: tesla-expo-showroom
+  section: archviz
   title: Expo Showroom for Tesla
   subtitle: Sustainable showroom concept
   type: Architecture / Visualization
@@ -925,6 +929,7 @@ projects:
     - src: /media/tesla-expo-showroom/form.jpg
       alt: Tesla showroom form
 - id: kampung-library
+  section: archviz
   title: Kampung Community Library
   subtitle: Community library inspired by Kampung villages
   type: Architecture / Visualization
@@ -959,6 +964,7 @@ projects:
     - src: /media/kampung-library/section.jpg
       alt: Kampung library section
 - id: ana-apartments
+  section: archviz
   title: Ana Apartments Interior
   subtitle: Apartment interior design and visualization
   type: Architecture / Visualization

@@ -1100,6 +1100,7 @@ export const projectsData = {
     },
     {
       "id": "rockefeller-warehouse",
+      "section": "archviz",
       "title": "Rockefeller Warehouse Pitch",
       "subtitle": "CG drone shots for a development pitch",
       "type": "CGI / Architectural Visualization",
@@ -1137,6 +1138,7 @@ export const projectsData = {
     },
     {
       "id": "crimson-strata",
+      "section": "archviz",
       "title": "Crimson Strata",
       "subtitle": "Mixed-use residential condominium",
       "type": "Architecture / Animation",
@@ -1219,6 +1221,7 @@ export const projectsData = {
     },
     {
       "id": "riverside-concept",
+      "section": "archviz",
       "title": "RiverView Hotel",
       "subtitle": "Architectural Concept Animation",
       "type": "Architecture / Animation",
@@ -1250,6 +1253,7 @@ export const projectsData = {
     },
     {
       "id": "tesla-expo-showroom",
+      "section": "archviz",
       "title": "Expo Showroom for Tesla",
       "subtitle": "Sustainable showroom concept",
       "type": "Architecture / Visualization",
@@ -1294,6 +1298,7 @@ export const projectsData = {
     },
     {
       "id": "kampung-library",
+      "section": "archviz",
       "title": "Kampung Community Library",
       "subtitle": "Community library inspired by Kampung villages",
       "type": "Architecture / Visualization",
@@ -1344,6 +1349,7 @@ export const projectsData = {
     },
     {
       "id": "ana-apartments",
+      "section": "archviz",
       "title": "Ana Apartments Interior",
       "subtitle": "Apartment interior design and visualization",
       "type": "Architecture / Visualization",
