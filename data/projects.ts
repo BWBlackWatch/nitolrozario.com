@@ -1714,56 +1714,8 @@ export const projectsData = {
       "height": 941
     },
     {
-      "title": "Residential building with green walls",
-      "image": "/media/archviz/green-wall-residence.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Residential building, entrance",
-      "image": "/media/archviz/green-wall-entrance.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Brick house by the water",
-      "image": "/media/archviz/brick-house.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Brick house, living room",
-      "image": "/media/archviz/brick-house-interior.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
       "title": "Housing towers with hanging plants",
       "image": "/media/archviz/housing-towers.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Timber pavilion",
-      "image": "/media/archviz/timber-pavilion.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Thatched school",
-      "image": "/media/archviz/thatched-school.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Crimson Strata, garden terrace",
-      "image": "/media/archviz/crimson-strata-terrace.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "White house among trees",
-      "image": "/media/archviz/white-house.jpg",
       "width": 1672,
       "height": 941
     },
@@ -1774,26 +1726,20 @@ export const projectsData = {
       "height": 1795
     },
     {
-      "title": "Memorial plaza",
-      "image": "/media/archviz/memorial-plaza.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "White residential tower",
-      "image": "/media/archviz/white-tower.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
-      "title": "Apartment building at blue hour",
-      "image": "/media/archviz/yellow-frame-apartments.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
       "title": "Apartment tower above the trees",
       "image": "/media/archviz/apartment-tower.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Residential building with green walls",
+      "image": "/media/archviz/green-wall-residence.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Timber pavilion",
+      "image": "/media/archviz/timber-pavilion.jpg",
       "width": 1672,
       "height": 941
     },
@@ -1804,8 +1750,44 @@ export const projectsData = {
       "height": 941
     },
     {
+      "title": "Residential building, entrance",
+      "image": "/media/archviz/green-wall-entrance.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Thatched school",
+      "image": "/media/archviz/thatched-school.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Memorial plaza",
+      "image": "/media/archviz/memorial-plaza.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
       "title": "Apartment tower, roof garden",
       "image": "/media/archviz/apartment-tower-roof.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Brick house by the water",
+      "image": "/media/archviz/brick-house.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Crimson Strata, garden terrace",
+      "image": "/media/archviz/crimson-strata-terrace.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "White residential tower",
+      "image": "/media/archviz/white-tower.jpg",
       "width": 1672,
       "height": 941
     },
@@ -1814,6 +1796,24 @@ export const projectsData = {
       "image": "/media/archviz/sena-kalyan.jpg",
       "width": 896,
       "height": 1200
+    },
+    {
+      "title": "Brick house, living room",
+      "image": "/media/archviz/brick-house-interior.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "White house among trees",
+      "image": "/media/archviz/white-house.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Apartment building at blue hour",
+      "image": "/media/archviz/yellow-frame-apartments.jpg",
+      "width": 1672,
+      "height": 941
     }
   ]
 };

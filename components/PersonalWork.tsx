@@ -15,7 +15,8 @@ export interface Artwork {
 
 // Masonry grid of personal artworks. A click opens the piece in a popup,
 // with its clay/blockout breakdown when there is one, or the film.
-// captions={false}: a denser four column gallery with the titles hidden, for screen readers only.
+// captions={false}: an even four column grid with the titles hidden, for screen readers only.
+// Upright images take two rows there and are cropped to line up; the popup shows them whole.
 export default function PersonalWork({ items, captions = true }: { items: Artwork[]; captions?: boolean }) {
   const [open, setOpen] = useState<Artwork | null>(null);
   const [showBreakdown, setShowBreakdown] = useState(false);
@@ -27,12 +28,15 @@ export default function PersonalWork({ items, captions = true }: { items: Artwor
   }, [open]);
 
   const close = () => dialog.current?.close();
+  const upright = (a: Artwork) => !captions && (a.height ?? 0) > (a.width ?? 0);
 
   return (
     <>
-      <ul className={`m-0 list-none columns-1 p-0 sm:columns-2 ${captions ? "gap-8 xl:columns-3" : "gap-5 lg:columns-4"}`}>
+      <ul className={`m-0 list-none p-0 ${
+          captions ? "columns-1 gap-8 sm:columns-2 xl:columns-3" : "grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+        }`}>
         {items.map((a) => (
-          <li key={a.title} className={`${captions ? "mb-10" : "mb-5"} break-inside-avoid`}>
+          <li key={a.title} className={captions ? "mb-10 break-inside-avoid" : upright(a) ? "sm:row-span-2" : ""}>
             <button
               type="button"
               onClick={() => {
@@ -40,7 +44,7 @@ export default function PersonalWork({ items, captions = true }: { items: Artwor
                 setOpen(a);
               }}
               aria-label={`Open ${a.title}`}
-              className="group relative block w-full cursor-pointer overflow-hidden border-0 bg-[color:var(--frame)] p-0"
+              className={`group relative block w-full cursor-pointer overflow-hidden border-0 bg-[color:var(--frame)] p-0 ${upright(a) ? "h-full" : ""}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -49,7 +53,9 @@ export default function PersonalWork({ items, captions = true }: { items: Artwor
                 width={a.width}
                 height={a.height}
                 loading="lazy"
-                className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
+                className={`block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02] ${
+                  upright(a) ? "sm:absolute sm:inset-0 sm:h-full sm:object-cover" : ""
+                }`}
               />
               {a.video && (
                 <span className="absolute left-1/2 top-1/2 flex h-[60px] w-[60px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[color:var(--red)]">
