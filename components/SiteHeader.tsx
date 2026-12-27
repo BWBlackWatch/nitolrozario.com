@@ -16,13 +16,14 @@ export default function SiteHeader() {
         <SectionLink href="/" className="heading flex min-h-11 items-center whitespace-nowrap text-[15px] sm:text-[17px]">
           {site.name}
         </SectionLink>
-        <nav aria-label="Main" className="flex gap-4 text-[15px] sm:gap-6 md:gap-9 items-center [&>a]:flex [&>a]:min-h-11 [&>a]:items-center">
-          <SectionLink href="/work" section="work" className="max-sm:!hidden">Work</SectionLink>
+        <nav aria-label="Main" className="flex gap-4 text-[15px] sm:gap-6 lg:gap-9 items-center [&>a]:flex [&>a]:min-h-11 [&>a]:items-center">
+          <SectionLink href="/work" section="work" className="max-md:!hidden">Work</SectionLink>
+          <SectionLink href="/reels" section="social" className="max-md:!hidden">Reels</SectionLink>
           {getArchvizProjects().length > 0 && (
-            <SectionLink href="/archviz" section="archviz" className="max-sm:!hidden">Archviz</SectionLink>
+            <SectionLink href="/archviz" section="archviz" className="max-md:!hidden">Archviz</SectionLink>
           )}
-          <SectionLink href="/reels" section="social" className="max-sm:!hidden">Reels</SectionLink>
-          <SectionLink href="/about" section="about" className="max-sm:!hidden">About</SectionLink>
+          <SectionLink href="/arts" section="personal" className="max-md:!hidden">Arts</SectionLink>
+          <SectionLink href="/about" section="about" className="max-md:!hidden">About</SectionLink>
           <Link href="/cv">CV</Link>
           <SectionLink href="/contact" section="contact" className="btn-accent">Contact</SectionLink>
         </nav>

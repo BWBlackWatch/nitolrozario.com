@@ -105,32 +105,6 @@ export default function HomeView({ section }: { section?: string }) {
           </div>
         </section>
 
-        {/* Architectural visualizations */}
-        {archviz.length > 0 && (
-          <section
-            id="archviz"
-            aria-labelledby="archviz-h"
-            className="border-t border-[color:var(--line-dark)]"
-          >
-            <div className="mx-auto max-w-[1440px] px-5 pb-28 pt-20 md:px-10 md:pt-28">
-              <h2 id="archviz-h" className="heading m-0 mb-10 text-[31px] md:text-[39px]">
-                Architectural Visualizations
-              </h2>
-              <div className="grid gap-x-8 gap-y-14 sm:grid-cols-2 xl:grid-cols-3">
-                {archviz.map((p) => (
-                  <Card key={p.id} p={p} />
-                ))}
-              </div>
-              <div className="mt-16">
-                <PersonalWork
-                  items={(projectsData as { archviz_gallery?: Artwork[] }).archviz_gallery ?? []}
-                  captions={false}
-                />
-              </div>
-            </div>
-          </section>
-        )}
-
         {/* Socials */}
         <section
           id="social"
@@ -174,6 +148,32 @@ export default function HomeView({ section }: { section?: string }) {
           </div>
         </section>
 
+        {/* Architectural visualizations */}
+        {archviz.length > 0 && (
+          <section
+            id="archviz"
+            aria-labelledby="archviz-h"
+            className="border-t border-[color:var(--line-dark)]"
+          >
+            <div className="mx-auto max-w-[1440px] px-5 pb-28 pt-20 md:px-10 md:pt-28">
+              <h2 id="archviz-h" className="heading m-0 mb-10 text-[31px] md:text-[39px]">
+                Architectural Visualizations
+              </h2>
+              <div className="grid gap-x-8 gap-y-14 sm:grid-cols-2 xl:grid-cols-3">
+                {archviz.map((p) => (
+                  <Card key={p.id} p={p} />
+                ))}
+              </div>
+              <div className="mt-16">
+                <PersonalWork
+                  items={(projectsData as { archviz_gallery?: Artwork[] }).archviz_gallery ?? []}
+                  captions={false}
+                />
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Personal work */}
         <section
           id="personal"
@@ -182,7 +182,7 @@ export default function HomeView({ section }: { section?: string }) {
         >
           <div className="mx-auto max-w-[1440px] px-5 pb-20 pt-20 md:px-10 md:pt-28">
             <h2 id="personal-h" className="heading m-0 text-[31px] md:text-[39px]">
-              Personal work
+              Personal Artworks
             </h2>
             <p className="m-0 mb-10 mt-3 max-w-[60ch] text-[17px] text-[color:var(--muted-dark)]">
               Environments and characters I make for myself.
