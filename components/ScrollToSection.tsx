@@ -4,12 +4,13 @@ import { useEffect } from "react";
 
 const SECTIONS: Record<string, string> = {
   "/work": "work",
+  "/archviz": "archviz",
   "/reels": "social",
   "/about": "about",
   "/contact": "contact",
 };
 
-// On /work, /reels, /about and /contact: show the home page scrolled to that section.
+// On /work, /archviz, /reels, /about and /contact: show the home page scrolled to that section.
 // Images and videos above it can still change height while loading, so it re-aligns a
 // few times, and stops as soon as the visitor scrolls or clicks.
 export default function ScrollToSection() {

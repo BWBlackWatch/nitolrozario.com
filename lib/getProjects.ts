@@ -35,12 +35,23 @@ export interface Project {
   stills?: string[];
   extra_films?: { src: string; poster?: string; title: string }[];
   hidden?: boolean;
+  /** "archviz" lists the project under Architectural Visualizations instead of Work */
+  section?: "archviz";
   /** Award the project won, shown on its card and page */
   award?: string;
 }
 
 export function getProjects(): Project[] {
   return (projectsData.projects as Project[]).filter((p) => !p.hidden);
+}
+
+export function getWorkProjects(): Project[] {
+  return getProjects().filter((p) => p.section !== "archviz");
+}
+
+/** The Archviz section, its page and its menu link only show when this is not empty. */
+export function getArchvizProjects(): Project[] {
+  return getProjects().filter((p) => p.section === "archviz");
 }
 
 export function getProjectById(id: string): Project | undefined {

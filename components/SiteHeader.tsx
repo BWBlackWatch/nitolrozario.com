@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SectionLink from "@/components/SectionLink";
+import { getArchvizProjects } from "@/lib/getProjects";
 import { site } from "@/lib/site";
 
 export default function SiteHeader() {
@@ -17,6 +18,9 @@ export default function SiteHeader() {
         </SectionLink>
         <nav aria-label="Main" className="flex gap-4 text-[15px] sm:gap-6 md:gap-9 items-center [&>a]:flex [&>a]:min-h-11 [&>a]:items-center">
           <SectionLink href="/work" section="work" className="max-sm:!hidden">Work</SectionLink>
+          {getArchvizProjects().length > 0 && (
+            <SectionLink href="/archviz" section="archviz" className="max-sm:!hidden">Archviz</SectionLink>
+          )}
           <SectionLink href="/reels" section="social" className="max-sm:!hidden">Reels</SectionLink>
           <SectionLink href="/about" section="about" className="max-sm:!hidden">About</SectionLink>
           <Link href="/cv">CV</Link>
