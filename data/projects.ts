@@ -1744,12 +1744,6 @@ export const projectsData = {
       "height": 941
     },
     {
-      "title": "Apartment building at blue hour",
-      "image": "/media/archviz/yellow-frame-apartments.jpg",
-      "width": 1672,
-      "height": 941
-    },
-    {
       "title": "Timber pavilion",
       "image": "/media/archviz/timber-pavilion.jpg",
       "width": 1672,
@@ -1780,16 +1774,10 @@ export const projectsData = {
       "height": 941
     },
     {
-      "title": "Sena Kalyan residential complex",
-      "image": "/media/archviz/sena-kalyan.jpg",
-      "width": 896,
-      "height": 1200
-    },
-    {
-      "title": "White residential tower",
-      "image": "/media/archviz/white-tower.jpg",
-      "width": 1672,
-      "height": 941
+      "title": "Golpahar Housing Apartments",
+      "image": "/media/archviz/golpahar.jpg",
+      "width": 1487,
+      "height": 1795
     },
     {
       "title": "Memorial plaza",
@@ -1798,8 +1786,14 @@ export const projectsData = {
       "height": 941
     },
     {
-      "title": "Memorial plaza, wide view",
-      "image": "/media/archviz/memorial-plaza-wide.jpg",
+      "title": "White residential tower",
+      "image": "/media/archviz/white-tower.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "title": "Apartment building at blue hour",
+      "image": "/media/archviz/yellow-frame-apartments.jpg",
       "width": 1672,
       "height": 941
     },
@@ -1820,6 +1814,12 @@ export const projectsData = {
       "image": "/media/archviz/apartment-tower-roof.jpg",
       "width": 1672,
       "height": 941
+    },
+    {
+      "title": "Sena Kalyan residential complex",
+      "image": "/media/archviz/sena-kalyan.jpg",
+      "width": 896,
+      "height": 1200
     }
   ]
 };

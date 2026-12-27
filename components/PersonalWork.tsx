@@ -15,7 +15,7 @@ export interface Artwork {
 
 // Masonry grid of personal artworks. A click opens the piece in a popup,
 // with its clay/blockout breakdown when there is one, or the film.
-// captions={false} hides the titles, which then only serve screen readers.
+// captions={false}: a denser four column gallery with the titles hidden, for screen readers only.
 export default function PersonalWork({ items, captions = true }: { items: Artwork[]; captions?: boolean }) {
   const [open, setOpen] = useState<Artwork | null>(null);
   const [showBreakdown, setShowBreakdown] = useState(false);
@@ -30,9 +30,9 @@ export default function PersonalWork({ items, captions = true }: { items: Artwor
 
   return (
     <>
-      <ul className="m-0 list-none columns-1 gap-8 p-0 sm:columns-2 xl:columns-3">
+      <ul className={`m-0 list-none columns-1 p-0 sm:columns-2 ${captions ? "gap-8 xl:columns-3" : "gap-5 lg:columns-4"}`}>
         {items.map((a) => (
-          <li key={a.title} className={`${captions ? "mb-10" : "mb-8"} break-inside-avoid`}>
+          <li key={a.title} className={`${captions ? "mb-10" : "mb-5"} break-inside-avoid`}>
             <button
               type="button"
               onClick={() => {
