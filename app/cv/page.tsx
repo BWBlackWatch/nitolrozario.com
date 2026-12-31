@@ -7,43 +7,42 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "CV — Nitol Vincent Rozario",
   description:
-    "CV of Nitol Vincent Rozario, 3D generalist and CGI artist based in Berlin.",
+    "CV of Nitol Vincent Rozario, 3D generalist and creative content designer based in Berlin.",
 };
 
+// Text source: Nitol's final PDF CV. Keep the wording in step with it (the phone number stays off the site).
 const experience = [
   {
     role: "Lead of Design & Animation",
     org: "Fablecube Studios",
     when: "Feb 2026 – Present",
-    where: "Hybrid (Dhaka, Bangladesh)",
+    where: "Full-time · Dhaka, Bangladesh",
     note: "CGI and animation studio producing commercials and VFX for brands in Bangladesh and abroad.",
     points: [
-      "Lead design and animation on CGI commercials for clients such as VUE, bKash and Akij",
+      "Create CGI commercials for brand clients such as VUE, bKash and Akij",
       "Build 3D environments, set extensions and product shots, from modeling to final comp",
-      "Use GenAI and AI-assisted motion capture to speed up production",
-      "Funtastic Hebby TVC (Akij): Bronze, Film Craft, 14th Commward. I created the CG environment",
+      "Edited vertical reels for brand clients, reaching over 300 million views across Facebook, TikTok and Instagram",
+      "Use AI to speed up production: 3D previz to guide video generation (Higgsfield), plus body and facial motion capture",
     ],
   },
   {
     role: "Design Executive",
     org: "Olik Studio",
     when: "Jan 2025 – Jan 2026",
-    where: "Full-time (Dhaka, Bangladesh)",
+    where: "Full-time · Dhaka, Bangladesh",
     points: [
-      "Produced 3D product animations and technical explainer videos for industrial brands",
-      "Rigged and keyframe-animated objects for cinematic productions and advertisements",
-      "Designed environments and spaces for in-house game development and 3D short films",
+      "Produced technical explainer videos and 3D product animations that explain processes for industrial brands",
+      "Rigged and keyframe-animated objects for cinematic productions and advertisements, and designed environments for in-house game development and 3D short films",
     ],
   },
   {
-    role: "3D Generalist (Contract)",
-    org: "180RE Agency",
+    role: "3D Generalist",
+    org: "180RE AGENCY",
     when: "Jun 2024 – Jan 2026",
-    where: "Remote (Toronto, Canada)",
+    where: "Contract · Toronto, Ontario, Canada · Remote",
     points: [
-      "Developed large-scale CGI proof-of-concepts for fulfillment centers and logistics hubs for enterprise clients",
-      "Integrated photorealistic 3D renders into live-action drone footage for project proposals",
-      "Designed, rigged and animated automated warehouse machinery in virtual environments to validate logistics workflows before construction",
+      "Developed large-scale CGI proof-of-concepts for enterprise fulfillment centers and distribution hubs, integrating photorealistic 3D renders into live-action drone footage",
+      "Designed, rigged, and animated automated warehouse machinery within virtual environments to validate logistical workflows prior to construction",
     ],
   },
   {
@@ -51,48 +50,37 @@ const experience = [
     org: "Studio Dhaka Ltd.",
     when: "Apr 2023 – Jun 2023",
     points: [
-      "Worked with senior architects on massing, facade design and interior spatial planning",
-      "Built a custom asset library that cut project setup time by 20%",
+      "Collaborated with senior architects to refine massing, facade design, and interior spatial planning",
     ],
   },
 ];
 
 const education = [
   {
-    role: "M.Sc. Interactive Media",
-    org: "Technische Hochschule Brandenburg (Brandenburg University of Applied Sciences)",
+    role: "Master of Science, Interactive Media",
+    org: "Brandenburg University of Applied Sciences",
     when: "Sep 2026 – Present",
-    note: "Focus on real-time 3D, character animation and motion capture, Gaussian splatting, and interactive prototypes with Arduino.",
+    where: "Brandenburg an der Havel, Germany",
   },
   {
     role: "Bachelor of Architecture (BArch)",
-    org: "Rajshahi University of Engineering & Technology (RUET), Bangladesh",
+    org: "Rajshahi University of Engineering & Technology",
     when: "2018 – Jan 2025",
+    where: "Rajshahi, Bangladesh",
   },
 ];
 
-const skills = [
-  "3D animation",
-  "Keyframe animation",
-  "Rigging",
-  "3D modeling",
-  "Texturing",
-  "Lighting",
-  "Compositing",
-  "Visual effects",
-  "Motion graphics",
-  "Product visualization",
-  "Architectural visualization",
-  "Motion capture (full-body and facial, AI-assisted)",
-  "Generative AI for 3D and video",
+const skills: [string, string][] = [
+  ["3D", "3D Modeling, 3D Animation, Product Visualization, Environment Art, Set Extensions, Lighting, Motion Capture"],
+  ["Video & Design", "Video Editing, Motion Graphics, Compositing, Explainer Videos, Social Media Content, Advertising Campaigns, Graphic Design"],
+  ["AI", "Generative AI, AI-Assisted Design, MCP (connecting AI to creative tools), ComfyUI"],
+  ["Tools", "Blender, Photoshop, Illustrator, Premiere Pro, After Effects, Higgsfield (Kling, Seedance), Nano Banana, Claude, ChatGPT, Gaea, DaVinci Resolve"],
 ];
 
-const cvTools = ["Blender", "Photoshop", "Illustrator", "Premiere Pro", "After Effects", "Higgsfield (Kling, Seedance)", "Nano Banana", "SynthEyes", "Gaea", "DaVinci Resolve"];
-
 const languages: [string, string][] = [
-  ["Bengali", "Native"],
-  ["English", "Full professional"],
-  ["German", "Elementary (A1)"],
+  ["Bengali", "Native or bilingual proficiency"],
+  ["English", "Full professional proficiency (IELTS 8)"],
+  ["German", "Elementary (A1 completed, starting A2)"],
 ];
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -114,13 +102,9 @@ export default function CvPage() {
           <h1 className="display m-0 text-[clamp(44px,6vw,76px)]">
             Nitol Vincent Rozario
           </h1>
-          <p className="m-0 mt-3 text-[20px]">3D Generalist & CGI Artist</p>
+          <p className="m-0 mt-3 text-[20px]">3D Generalist & Creative Content Designer</p>
           <p className="m-0 mt-1 text-[16px] text-[color:var(--muted-dark)]">
-            Advertising, product and technical animation, GenAI and motion capture
-          </p>
-          <p className="m-0 mt-4 max-w-[680px] text-[15px] text-[color:var(--muted-dark)]">
-            Based in Berlin. Open to Werkstudent and
-            full-time roles in Berlin, Potsdam or remote.
+            Advertising, Product & Technical Animation · GenAI & Motion Capture
           </p>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
             <a href={`mailto:${site.email}`} className="underline underline-offset-4">
@@ -139,16 +123,21 @@ export default function CvPage() {
           </div>
         </header>
 
-        <Section title="Profile">
-          <p className="m-0 max-w-[680px] text-[17px] leading-[1.6]">
-            I&rsquo;m a 3D generalist based in Berlin, working across
-            advertising, film and technical animation. I trained as an architect
-            before moving into CGI, and that background still shapes how I handle
-            space, light and composition. I work across the pipeline, from
-            modeling and texturing to animation, rendering and compositing, and I
-            use GenAI and AI-assisted full-body and facial motion capture in 3D
-            and video production.
-          </p>
+        <Section title="About">
+          <div className="flex max-w-[680px] flex-col gap-4 text-[17px] leading-[1.6]">
+            <p className="m-0">
+              I&rsquo;m a 3D generalist and creative content designer based in
+              Berlin. I make TV commercials, social media reels and technical
+              explainer videos, from 3D modeling and animation to the final edit,
+              using AI where it helps. My training as an architect taught me to
+              understand what clients need, and it shapes how I approach design
+              and composition.
+            </p>
+            <p className="m-0">
+              I&rsquo;m doing an M.Sc. in Interactive Media at TH Brandenburg and
+              looking for working student or part-time roles.
+            </p>
+          </div>
         </Section>
 
         <Section title="Experience">
@@ -182,22 +171,46 @@ export default function CvPage() {
                   <span className="label flex-none">{e.when}</span>
                 </div>
                 <p className="m-0 mt-1 text-[15px] text-[color:var(--muted-dark)]">{e.org}</p>
-                {e.note && <p className="m-0 mt-3 text-[15px] text-[#c9c9c4]">{e.note}</p>}
+                <p className="label m-0 mt-1">{e.where}</p>
               </article>
             ))}
           </div>
         </Section>
 
-        <Section title="Skills">
-          <p className="m-0 max-w-[60ch] text-[16px] leading-[1.7]">{skills.join(", ")}</p>
+        <Section title="Award">
+          <article>
+            <div className="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-between md:gap-6">
+              <h3 className="heading m-0 text-[20px]">
+                Bronze, Film Craft, 14th Commward: Funtastic – Funtastic Hebby Energy
+              </h3>
+              <span className="label flex-none">Nov 2025</span>
+            </div>
+            <p className="m-0 mt-1 text-[15px] text-[color:var(--muted-dark)]">
+              Issued by Bangladesh Brand Forum (Commward) · TV commercial for Akij Bakers
+            </p>
+          </article>
         </Section>
 
-        <Section title="Tools">
-          <p className="m-0 text-[16px]">{cvTools.join(", ")}</p>
+        <Section title="Volunteering">
+          <h3 className="heading m-0 text-[20px]">Totally &ldquo;Democratic&rdquo; Art Community</h3>
+          <p className="m-0 mt-3 text-[15px] text-[#c9c9c4]">
+            Help arrange and organize quarterly meetups for the largest community of 3D artists in Bangladesh
+          </p>
+        </Section>
+
+        <Section title="Skills">
+          <dl className="m-0 grid gap-x-6 gap-y-3 text-[16px] leading-[1.6] md:grid-cols-[140px_minmax(0,1fr)]">
+            {skills.map(([group, list]) => (
+              <div key={group} className="md:contents">
+                <dt>{group}</dt>
+                <dd className="m-0 text-[color:var(--muted-dark)]">{list}</dd>
+              </div>
+            ))}
+          </dl>
         </Section>
 
         <Section title="Languages">
-          <dl className="m-0 grid max-w-[420px] grid-cols-[140px_minmax(0,1fr)] gap-y-2 text-[16px]">
+          <dl className="m-0 grid max-w-[560px] grid-cols-[140px_minmax(0,1fr)] gap-y-2 text-[16px]">
             {languages.map(([l, v]) => (
               <div key={l} className="contents">
                 <dt>{l}</dt>
