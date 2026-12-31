@@ -5,7 +5,7 @@ export default function DownloadCv() {
       <a
         href="/Nitol-Vincent-Rozario-CV.pdf"
         download
-        className="btn-outline inline-flex min-h-[44px] items-center gap-2.5 px-5 text-[16px] font-semibold"
+        className="btn-accent inline-flex min-h-[44px] items-center gap-2.5 px-5 text-[16px]"
       >
         <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8">
           <path d="M8 1.5v8.5M4 6.5l4 4 4-4M2 14h12" />

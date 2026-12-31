@@ -88,7 +88,7 @@ function Section({ title, label, children }: { title?: string; label?: string; c
   return (
     <section aria-label={label} className="grid gap-4 border-t border-[color:var(--line-dark)] py-10 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10">
       {title && <h2 className="m-0 text-[15px] font-normal text-[color:var(--muted-dark)]">{title}</h2>}
-      <div className="min-w-0 md:col-start-2">{children}</div>
+      <div className={`min-w-0 ${title ? "" : "md:col-span-2"}`}>{children}</div>
     </section>
   );
 }
@@ -128,7 +128,7 @@ export default function CvPage() {
         </header>
 
         <Section label="About">
-          <div className="justify-text flex flex-col gap-4 text-[17px] leading-[1.6]">
+          <div className="justify-text flex flex-col gap-4 text-[17px] md:text-[20px] leading-[1.6]">
             <p className="m-0">
               I&rsquo;m a 3D generalist and creative content designer based in
               Berlin. I make TV commercials, social media reels and technical

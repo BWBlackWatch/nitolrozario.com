@@ -138,7 +138,7 @@
 /* Project cards: the film preview is the hover feedback, so no dimming */
 
 
-/* The one solid accent button (header Contact). */
+/* The solid accent button (header Contact, Download CV). */
 .btn-accent {
   background: var(--red);
   color: var(--ink);
@@ -151,23 +151,10 @@
   background: #ff5a42;
 }
 
-/* Secondary button (Download CV). */
-.btn-outline {
-  border: 1px solid var(--paper);
-  border-radius: 2px;
-  transition: background-color 0.15s, color 0.15s;
-}
-.btn-outline:hover {
-  background: var(--paper);
-  color: var(--ink);
-  text-decoration: none;
-}
-
 /* Running text: straight right edge, except on narrow screens where it leaves big gaps. */
 @media (min-width: 768px) {
   .justify-text {
     text-align: justify;
-    text-wrap: pretty;
   }
 }
 
