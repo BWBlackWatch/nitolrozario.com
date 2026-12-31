@@ -106,7 +106,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
               <h2 className="m-0 text-[13px] font-medium text-[color:var(--muted-dark)] md:flex-[0_0_280px]">
                 Brief
               </h2>
-              <p className="m-0 max-w-[620px] flex-1 text-[20px] leading-[1.45]">
+              <p className="justify-text m-0 max-w-[620px] flex-1 text-[20px] leading-[1.45]">
                 {brief}
               </p>
             </section>
@@ -122,7 +122,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                   {s.title}
                 </h2>
                 {s.description && (
-                  <p className="m-0 max-w-[620px] flex-1 text-[17px] leading-[1.6] text-[#c9c9c4]">
+                  <p className="justify-text m-0 max-w-[620px] flex-1 text-[17px] leading-[1.6] text-[#c9c9c4]">
                     {s.description}
                   </p>
                 )}
@@ -207,7 +207,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[id]">) {
                     </div>
                     <div className="min-w-0 flex-1">
                       {s.description && (
-                        <p className="m-0 max-w-[620px] leading-[1.6] text-[#c9c9c4]">
+                        <p className="justify-text m-0 max-w-[620px] leading-[1.6] text-[#c9c9c4]">
                           {s.description}
                         </p>
                       )}

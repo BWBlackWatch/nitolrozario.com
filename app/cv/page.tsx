@@ -3,6 +3,7 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
+import DownloadCv from "@/components/DownloadCv";
 
 export const metadata: Metadata = {
   title: "CV — Nitol Vincent Rozario",
@@ -83,11 +84,11 @@ const languages: [string, string][] = [
   ["German", "Elementary (A1 completed, starting A2)"],
 ];
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({ title, label, children }: { title?: string; label?: string; children: React.ReactNode }) {
   return (
-    <section className="grid gap-4 border-t border-[color:var(--line-dark)] py-10 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10">
-      <h2 className="m-0 text-[15px] font-normal text-[color:var(--muted-dark)]">{title}</h2>
-      <div className="min-w-0">{children}</div>
+    <section aria-label={label} className="grid gap-4 border-t border-[color:var(--line-dark)] py-10 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10">
+      {title && <h2 className="m-0 text-[15px] font-normal text-[color:var(--muted-dark)]">{title}</h2>}
+      <div className="min-w-0 md:col-start-2">{children}</div>
     </section>
   );
 }
@@ -106,25 +107,28 @@ export default function CvPage() {
           <p className="m-0 mt-1 text-[16px] text-[color:var(--muted-dark)]">
             Advertising, Product & Technical Animation · GenAI & Motion Capture
           </p>
-          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
-            <a href={`mailto:${site.email}`} className="underline underline-offset-4">
-              {site.email}
-            </a>
-            {linkedin && (
-              <a
-                href={linkedin.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4"
-              >
-                linkedin.com/in/nitolrozario
+          <div className="mt-5 flex flex-col items-start gap-6 md:flex-row md:justify-between">
+            <div className="flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+              <a href={`mailto:${site.email}`} className="underline underline-offset-4">
+                {site.email}
               </a>
-            )}
+              {linkedin && (
+                <a
+                  href={linkedin.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  linkedin.com/in/nitolrozario
+                </a>
+              )}
+            </div>
+            <DownloadCv />
           </div>
         </header>
 
-        <Section title="About">
-          <div className="flex max-w-[680px] flex-col gap-4 text-[17px] leading-[1.6]">
+        <Section label="About">
+          <div className="justify-text flex flex-col gap-4 text-[17px] leading-[1.6]">
             <p className="m-0">
               I&rsquo;m a 3D generalist and creative content designer based in
               Berlin. I make TV commercials, social media reels and technical
@@ -135,7 +139,8 @@ export default function CvPage() {
             </p>
             <p className="m-0">
               I&rsquo;m doing an M.Sc. in Interactive Media at TH Brandenburg and
-              looking for working student or part-time roles.
+              looking for working student or{" "}
+              <span className="whitespace-nowrap">part-time</span> roles.
             </p>
           </div>
         </Section>
@@ -151,8 +156,8 @@ export default function CvPage() {
                   <span className="label flex-none">{e.when}</span>
                 </div>
                 {e.where && <p className="label m-0 mt-1">{e.where}</p>}
-                {e.note && <p className="m-0 mt-3 text-[15px] text-[#c9c9c4]">{e.note}</p>}
-                <ul className="m-0 mt-3 flex list-disc flex-col gap-1.5 pl-5 text-[15px] leading-[1.55] text-[#c9c9c4]">
+                {e.note && <p className="justify-text m-0 mt-3 text-[15px] text-[#c9c9c4]">{e.note}</p>}
+                <ul className="justify-text m-0 mt-3 flex list-disc flex-col gap-1.5 pl-5 text-[15px] leading-[1.55] text-[#c9c9c4]">
                   {e.points.map((p) => (
                     <li key={p}>{p}</li>
                   ))}
@@ -193,7 +198,7 @@ export default function CvPage() {
 
         <Section title="Volunteering">
           <h3 className="heading m-0 text-[20px]">Totally &ldquo;Democratic&rdquo; Art Community</h3>
-          <p className="m-0 mt-3 text-[15px] text-[#c9c9c4]">
+          <p className="justify-text m-0 mt-3 text-[15px] text-[#c9c9c4]">
             Help arrange and organize quarterly meetups for the largest community of 3D artists in Bangladesh
           </p>
         </Section>
@@ -221,9 +226,12 @@ export default function CvPage() {
         </Section>
 
         <Section title="Work">
-          <Link href="/work" className="text-[16px] underline underline-offset-4">
-            See the projects
-          </Link>
+          <div className="flex flex-col items-start gap-6 md:flex-row md:justify-between">
+            <Link href="/work" className="text-[16px] underline underline-offset-4">
+              See the projects
+            </Link>
+            <DownloadCv />
+          </div>
         </Section>
       </main>
       <Footer />

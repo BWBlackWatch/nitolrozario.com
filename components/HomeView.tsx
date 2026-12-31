@@ -192,44 +192,41 @@ export default function HomeView({ section }: { section?: string }) {
         </section>
 
         {/* About */}
-        <section id="about" aria-labelledby="about-h" className="border-t border-[color:var(--line-dark)]">
-          <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-24 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-16 md:px-10 md:py-32">
-            <h2 id="about-h" className="heading m-0 text-[31px] md:text-[39px]">
-              About
-            </h2>
-            <div className="flex flex-col gap-12">
-              <p className="m-0 max-w-[60ch] text-[20px] leading-[1.55] md:text-[22px]">
+        <section id="about" aria-label="About" className="border-t border-[color:var(--line-dark)]">
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-24 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-16 md:px-10 md:py-32">
+            <div className="flex flex-col gap-8">
+              <p className="justify-text m-0 text-[20px] leading-[1.55] md:text-[22px]">
                 I&rsquo;m Nitol Vincent Rozario, a 3D artist who trained as an
                 architect. I build CG sets, product animation, technical
                 explainers and VFX for ad campaigns and brands. I&rsquo;m now studying Interactive Media (M.Sc.) at TH
                 Brandenburg, and I&rsquo;m open to full-time and Werkstudent
                 roles in Berlin, Potsdam or remote.
               </p>
-              <div className="grid gap-10 sm:grid-cols-2">
-                <div>
-                  <h3 className="m-0 mb-3 text-[15px] font-normal text-[color:var(--muted-dark)]">
-                    What I do
-                  </h3>
-                  <ul className="m-0 list-none p-0 text-[17px] leading-[1.9]">
-                    {services.map((s) => (
-                      <li key={s}>{s}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="m-0 mb-3 text-[15px] font-normal text-[color:var(--muted-dark)]">
-                    Tools
-                  </h3>
-                  <ul className="m-0 list-none p-0 text-[17px] leading-[1.9]">
-                    {tools.map((s) => (
-                      <li key={s}>{s}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
               <Link href="/cv" className="self-start text-[17px] underline underline-offset-[6px]">
                 Read my CV
               </Link>
+            </div>
+            <div className="grid gap-10 sm:grid-cols-2">
+              <div>
+                <h3 className="m-0 mb-3 text-[15px] font-normal text-[color:var(--muted-dark)]">
+                  What I do
+                </h3>
+                <ul className="m-0 list-none p-0 text-[17px] leading-[1.9]">
+                  {services.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3 className="m-0 mb-3 text-[15px] font-normal text-[color:var(--muted-dark)]">
+                  Tools
+                </h3>
+                <ul className="m-0 list-none p-0 text-[17px] leading-[1.9]">
+                  {tools.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </section>
