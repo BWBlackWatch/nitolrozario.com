@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image-2.jpg",
         width: 1200,
         height: 630,
         alt: "Five projects by Nitol Vincent Rozario",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: shareTitle,
     description: shareDescription,
-    images: ["/og-image.jpg"],
+    images: ["/og-image-2.jpg"],
   },
 };
 
